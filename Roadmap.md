@@ -18,18 +18,29 @@
 
 ## Post Open-Source Plan
 
-* Controller onboarded to K8S
 * Controller services break-down
   - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
   - Infrastructure services (node manager, gs programming manager etc.)
   - Cache/Database services
+* Controller onboarded to K8S
+* Controller onboarded to Istio/Envoy
 * Integration and Deployment
   - Refactor deployment pipeline + ACA on physical host
   - Update deployment
+  - Controller grey release
 * Compatibility
-  - OVS
+  - OVS support 
+  - CNI plugin for Alcor
+  - OpenStack plugin
+* Feature development
+  - Deletion of VPC/Subnet/Endpoints
+  - Security group
+  - ACL
+  - Routing table
+  - QoS
+  - Load balancer
 * Monitoring
-  - Prometheus + Grafana
+  - NetData + Prometheus + Grafana
 * Design
   - Key innovation on host agent (compared to Neutron L2/L3 Agents)
   - Multipass control logic
