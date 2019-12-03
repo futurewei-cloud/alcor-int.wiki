@@ -7,7 +7,7 @@
   - Code clean up 
   - License statements
   - Code coverage
-* Design
+* Architecture design
   - Key system flows
   - Controller subsystem
   - Control agent subsystem (add architectural diagram)
@@ -32,17 +32,20 @@
   - OVS support 
   - CNI plugin for Alcor
   - OpenStack plugin
-* Feature development
+* Architecture design
+  - Key innovation on host agent (compared to Neutron L2/L3 Agents)
+  - Multipass control logic
+  - Rescue path (more details)
+  - Network monitoring (Prometheus + Grafana)
+* Feature design & development
   - Deletion of VPC/Subnet/Endpoints
   - Security group
   - ACL
   - Routing table
   - QoS
   - Load balancer
+  - IP Tagging
+  - Service Tagging
+  - Dual stack for IPv4/v6
 * Monitoring
   - NetData + Prometheus + Grafana
-* Design
-  - Key innovation on host agent (compared to Neutron L2/L3 Agents)
-  - Multipass control logic
-  - Rescue path (more details)
-  - Network monitoring (Prometheus + Grafana)
