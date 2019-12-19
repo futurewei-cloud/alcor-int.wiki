@@ -35,4 +35,10 @@ Setup steps on clean ubuntu 16.04 physical machine
 1. (optional) Modify the test code if needed: vim test_aca_mizar.py
 1. Execute the e2e test: python3.6 -W ignore -m unittest test_aca_mizar.py
 1. TBD on calling Alcor controller to program dataplane
-1. TBD on how to test connectivity
+
+### Sample commands to test connectivity:
+1. docker exec -it ephost_0 /bin/bash
+2. (to look at Alcor Control Agent and Mizar logs) tail -f /var/log/syslog
+3. (using ping) ip netns exec vpc-ns-99d9d709-8478-4b46-9f3f-2206b1023fd3 ping 10.0.0.7
+4. (install and use fping) apt-get install fping
+5. ip netns exec vpc-ns-99d9d709-8478-4b46-9f3f-2206b1023fd3 fping -g 10.0.0.7 10.0.0.15
