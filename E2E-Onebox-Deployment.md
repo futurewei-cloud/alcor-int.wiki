@@ -1,4 +1,4 @@
-== Deployment with one script
+## Deployment with one script
 
-== Step by step deployment
+## Step by step deployment
 
