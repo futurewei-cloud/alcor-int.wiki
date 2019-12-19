@@ -34,3 +34,5 @@ Setup steps on clean ubuntu 16.04 physical machine
 1. cd ~/dev/alcor-control-agent/test/e2e_tests
 1. (optional) Modify the test code if needed: vim test_aca_mizar.py
 1. Execute the e2e test: python3.6 -W ignore -m unittest test_aca_mizar.py
+1. TBD on calling Alcor controller to program dataplane
+1. TBD on how to test connectivity
