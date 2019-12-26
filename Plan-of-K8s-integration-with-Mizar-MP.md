@@ -1,6 +1,6 @@
-Plan:
-	1. Phase one host integration by 1/2 (low risk)
-	2. Phase two E2E integration by 1/9  (unknown risk)
+## Plan
+* Phase one host integration by 1/2 (low risk)
+* Phase two E2E integration by 1/9  (unknown risk)
 
 Work Items:
 	1. K8s cluster pre-configuration 
