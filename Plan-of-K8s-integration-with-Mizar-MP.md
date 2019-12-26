@@ -4,9 +4,9 @@
 
 ## Work Items
 * K8s cluster pre-configuration 
-		a. Download and build mizar and its dependency (done)
-		b. Load XDP program (done)
-		c. Kernel patch ( Action item: tested and integrated with K8s cluster pre-configuration flow)
+    -- Download and build mizar and its dependency (done)
+    -- Load XDP program (done)
+    -- Kernel patch ( Action item: tested and integrated with K8s cluster pre-configuration flow)
 * Mizar transit daemon deployment as K8s DaemonSet 
 		a. Status: deployment flow done and tested on AWS,  to be tested for on-premise SC machines
 * ACA deployment as K8s DaemonSet
@@ -15,7 +15,7 @@
 * Controller deployed with K8s
 		a. Challenge: to sort out the boostrap issue 
 
-Supported User Scenarios:
-	1. Users wants to upgrade existing K8s clusters and use Alcor/Mizar for container networking provisioning and connectivity
-	2. Users wants to create new K8s clusters with user-selected OS (eg. Debian GNU/Linux)  and install Alcor/Mizar for container networking provisioning and connectivity
-	3. Users wants to create new K8s clusters and tries out Alcor/Mizar (trial with the provided limited OS version)
+## Supported User Scenarios
+* Users wants to upgrade existing K8s clusters and use Alcor/Mizar for container networking provisioning and connectivity
+* Users wants to create new K8s clusters with user-selected OS (eg. Debian GNU/Linux)  and install Alcor/Mizar for container networking provisioning and connectivity
+* Users wants to create new K8s clusters and tries out Alcor/Mizar (trial with the provided limited OS version)
