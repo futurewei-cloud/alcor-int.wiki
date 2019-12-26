@@ -4,16 +4,16 @@
 
 ## Work Items
 * K8s cluster pre-configuration 
-1. Download and build mizar and its dependency (done)
-2. Load XDP program (done)
-3. Kernel patch ( Action item: tested and integrated with K8s cluster pre-configuration flow)
+  - Download and build mizar and its dependency (done)
+  - Load XDP program (done)
+  - Kernel patch ( Action item: tested and integrated with K8s cluster pre-configuration flow)
 * Mizar transit daemon deployment as K8s DaemonSet 
-1. Status: deployment flow done and tested on AWS,  to be tested for on-premise SC machines
+  - Status: deployment flow done and tested on AWS,  to be tested for on-premise SC machines
 * ACA deployment as K8s DaemonSet
-1. Status:  plan to research on DaemonSet usage pattern for other host agents (separate pod or on the same pod as Transit Daemon)
-2. Challenge: to shorten build time of ACA and its dependency (ep. gRPC)
+  - Status:  plan to research on DaemonSet usage pattern for other host agents (separate pod or on the same pod as Transit Daemon)
+  - Challenge: to shorten build time of ACA and its dependency (ep. gRPC)
 * Controller deployed with K8s
-1. Challenge: to sort out the boostrap issue 
+  - Challenge: to sort out the boostrap issue 
 
 ## Supported User Scenarios
 * Users wants to upgrade existing K8s clusters and use Alcor/Mizar for container networking provisioning and connectivity
