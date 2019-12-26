@@ -4,9 +4,9 @@
 
 ## Work Items
 * K8s cluster pre-configuration 
-    -- Download and build mizar and its dependency (done)
-    -- Load XDP program (done)
-    -- Kernel patch ( Action item: tested and integrated with K8s cluster pre-configuration flow)
+1. Download and build mizar and its dependency (done)
+2. Load XDP program (done)
+3. Kernel patch ( Action item: tested and integrated with K8s cluster pre-configuration flow)
 * Mizar transit daemon deployment as K8s DaemonSet 
 		a. Status: deployment flow done and tested on AWS,  to be tested for on-premise SC machines
 * ACA deployment as K8s DaemonSet
