@@ -7,7 +7,12 @@ Setup steps on clean ubuntu 16.04 physical machine
 ### Base machine setup
 1. Install git
 1. Install docker: https://docs.docker.com/install/linux/docker-ce/ubuntu/
-1. Clone and setup Alcor Control Agent + Mizar: https://github.com/futurewei-cloud/alcor-control-agent/blob/master/src/README.md (to be updated to mizar-mp)
+1. Clone and setup Alcor Control Agent + Mizar:
+   1. cd ~/dev
+   1. git clone --recurse-submodules https://github.com/futurewei-cloud/mizar-mp
+   1. git submodule update --init --recursive
+   1. cd ~/dev/mizar-mp/alcor-control-agent/build
+   1. ./build.sh
 1. Install python3.6 if  running Ubuntu 16.04: https://www.tecmint.com/install-python-in-ubuntu/
 1. python3.6 -m pip install netaddr
 1. python3.6 -m pip install docker
@@ -20,7 +25,7 @@ Install and run this Kafka Docker image: https://hub.docker.com/r/spotify/kafka/
 Default port 9092 for Kafka was used, you can change to another port if needed, but you will need to change the Alcor configuration file under alcor/src/resources/application.properties
 
 ### Controller Deployment
-1. cd ~/dev/alcor
+1. cd ~/dev/mizar-mp/controller (to be confirmed)
 1. ./scripts/build.sh
 1. ./scripts/deploy.sh
 
