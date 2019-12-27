@@ -1,6 +1,8 @@
-## Step by step deployment
+# Step by step deployment
 
 Setup steps on clean ubuntu 16.04 physical machine
+
+## Build and Deployment
 
 ### Base machine setup
 1. Install git
@@ -25,14 +27,19 @@ Default port 9092 for Kafka was used, you can change to another port if needed, 
 1. ./scripts/build.sh
 1. ./scripts/deploy.sh
 
-## Host Deployment and Testing
+### Host Deployment
 1. cd ~/dev/mizar-mp/alcor-control-agent/test/e2e_tests
 1. (optional) Modify the test code to change the number of host: vim test_aca_mizar.py
 (default is 10, change line 24 "n_aca_droplets" to the desired number)
 1. Execute the host deployment script: python3.6 -W ignore -m unittest test_aca_mizar.py
+
+## End to End Testing
+
+### Endpoint Creation and Dataplane Programming
+
 1. TBD on calling Alcor controller to program dataplane (To be updated)
 
-### Sample commands to test connectivity:
+### Connectivity Testing
 1. docker exec -it ephost_0 /bin/bash
 2. (to look at Alcor Control Agent and Mizar logs) tail -f /var/log/syslog
 3. (using ping) ip netns exec vpc-ns-99d9d709-8478-4b46-9f3f-2206b1023fd3 ping 10.0.0.7
