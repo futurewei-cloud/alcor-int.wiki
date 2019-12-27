@@ -11,7 +11,7 @@ Setup steps on clean ubuntu 16.04 physical machine
 1. Install python3.6 if  running Ubuntu 16.04: https://www.tecmint.com/install-python-in-ubuntu/
 1. python3.6 -m pip install netaddr
 1. python3.6 -m pip install docker
-1. Run mizar/kernelpatch.sh
+1. Run alcor-control-agent/mizar/kernelpatch.sh
 
 ### Kafka Deployment
 Install and run this Kafka Docker image: https://hub.docker.com/r/spotify/kafka/
@@ -20,15 +20,14 @@ Install and run this Kafka Docker image: https://hub.docker.com/r/spotify/kafka/
 Default port 9092 for Kafka was used, you can change to another port if needed, but you will need to change the Alcor configuration file under alcor/src/resources/application.properties
 
 ### Controller Deployment
-1. cd ~/dev
-1. ~/dev# git clone https://github.com/futurewei-cloud/alcor.git (to be removed)
+1. cd ~/dev/alcor
 1. ./scripts/build.sh
 1. ./scripts/deploy.sh
 
 ### Host Deployment
 1. cd ~/dev/mizar-mp/alcor-control-agent/test/e2e_tests
 1. (optional) Modify the test code to change the number of host: vim test_aca_mizar.py
-(default is 10, change line 24 "n_aca_droplets" to the desired number)
+(default is 10, change line 24 "n_aca_droplets" to the desired number between 1-100)
 1. Execute the host deployment script: python3.6 -W ignore -m unittest test_aca_mizar.py
 
 ## End to End Testing
