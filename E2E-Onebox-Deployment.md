@@ -22,8 +22,6 @@ Default port 9092 for Kafka was used, you can change to another port if needed, 
 ### Controller Deployment
 1. cd ~/dev
 1. ~/dev# git clone https://github.com/futurewei-cloud/alcor.git (to be removed)
-1. apt-get install maven (to be removed)
-1. sudo apt-get install openjdk-8-jdk (to be removed)
 1. ./scripts/build.sh
 1. ./scripts/deploy.sh
 
