@@ -14,7 +14,7 @@ Step by step deployment on clean ubuntu 16.04 physical machine
 1. Install python3.6 if  running Ubuntu 16.04: https://www.tecmint.com/install-python-in-ubuntu/
 1. python3.6 -m pip install netaddr
 1. python3.6 -m pip install docker
-1. Run alcor-control-agent/mizar/kernelpatch.sh
+1. Run alcor-control-agent/mizar/kernelpatch.sh and reboot the OS as required
 
 ### Kafka Deployment
 Install and run this Kafka Docker image: https://hub.docker.com/r/spotify/kafka/
