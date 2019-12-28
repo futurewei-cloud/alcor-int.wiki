@@ -1,6 +1,4 @@
-# Step by step deployment
-
-Setup steps on clean ubuntu 16.04 physical machine
+Step by step deployment on clean ubuntu 16.04 physical machine
 
 ## Build and Deployment
 
