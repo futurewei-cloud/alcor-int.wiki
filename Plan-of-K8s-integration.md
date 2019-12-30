@@ -13,7 +13,7 @@
   - Status:  plan to research on DaemonSet usage pattern for other host agents (separate pod or on the same pod as Transit Daemon)
   - Challenge: to shorten build time of ACA and its dependency (ep. gRPC)
 * Controller deployed with K8s
-  - Challenge: to sort out the boostrap issue 
+  - Challenge: to sort out the boostrap issue (including initial ip allocation, and machine.json generation)
 
 ## Supported User Scenarios
 * Users wants to upgrade existing K8s clusters and use Alcor/Mizar for container networking provisioning and connectivity
