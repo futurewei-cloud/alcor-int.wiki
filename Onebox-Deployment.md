@@ -37,7 +37,9 @@ Default port 9092 for Kafka was used, you can change to another port if needed, 
 
 ### Endpoint Creation and Dataplane Programming
 
-1. TBD on calling Alcor controller to program dataplane (To be updated)
+Call Alcor controller to program dataplane
+1. cd ~/dev/mizar-mp/controller (to be confirmed)
+2. ./scripts/sampeVpcTest.sh localhost 8080
 
 ### Connectivity Testing
 1. docker exec -it ephost_0 /bin/bash
