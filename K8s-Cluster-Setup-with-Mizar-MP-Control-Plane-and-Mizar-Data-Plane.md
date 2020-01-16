@@ -20,6 +20,32 @@ To deploy Mizar simply do the following:
     1. `cd ~/alcor-control-agent/etc/k8s && ./aca-node-init.sh`
 
 ### Controller Deployment (AI: Liguang)
+1. Deploy Redis 
+    1. `cd ~/alcor`
+    2. `kubectl apply -f ./kubernetes/db/redis-deployment.yaml`
+    3. `kubectl apply -f ./kubernetes/db/redis-service.yaml`
+    4. `kubectl get svc redis-master`
+2. Update controller with latest redis configuration
+    1. `RedisClusterIP=$(kubectl get service redis-master -o jsonpath="{.spec.clusterIP}")`
+    2. `RedisPort=$(kubectl get service redis-master -o jsonpath="{.spec.ports[*]['port']}")`
+    3. `sed -e "s/\${redis_host}/${RedisClusterIP}/" -e "s/\${redis_port}/${RedisPort}/" ./src/resources/application-k8s-template.properties > ./src/resources/application-k8s.properties`
+3. Update controller with latest host IP and Mac 
+    1. `kubectl get node -o wide | grep mizar`
+    2. For each node with kernel-version containing mizar, update ./config/machine.json with its host IP (i.e. Internal-IP) and host mac (by ssh into the node and do `ifconfig eth0`)
+4. Build a docker container for controller and push to registry
+     1. `sed -e "s/\${DevEnv}/k8s/" -i Dockerfile`
+     2. `sudo docker build -t fwnetworking/controller .`
+     3. `sudo docker push fwnetworking/controller:latest`
+5. Clean up before deployment
+     1. `kubectl delete svc alcor`
+     2. `kubectl delete deployment alcor`
+6. Deploy Controller app
+     1. `kubectl apply -f kubernetes/app/controller-deployment.yaml`
+     2. `kubectl get deployments -o wide`
+7. Deploy Controller service
+   1. `kubectl expose deployment alcor --type=LoadBalancer --name=alcor`
+   2. `kubectl get svc -o wide`
+   3. `kubectl get po -A`
 
 ### CNI-plugin Deployment (AI: Hong)
 
