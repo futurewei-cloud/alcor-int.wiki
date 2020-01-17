@@ -5,6 +5,15 @@ To start deploy deployment on existing K8s cluster, skip to "Build and Deploymen
 One way to deploy K8s on AWS is the follow this: 
 https://medium.com/containermind/how-to-create-a-kubernetes-cluster-on-aws-in-few-minutes-89dda10354f4
 
+kops create cluster \
+--master-count=1 \
+--node-count=3 \
+--node-size=t2.xlarge \
+--zones=us-east-1a \
+--name=ericli2.k8s.local \
+--image=ami-0a1262fb77d0911ef \
+--yes
+
 ## Build and Deployment
 
 ### Data Plane Deployment (AI: Phu)
