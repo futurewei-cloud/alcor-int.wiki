@@ -34,14 +34,17 @@ To deploy Mizar simply do the following:
     2. For each node with kernel-version containing mizar, update ./config/machine.json with its host IP (i.e. Internal-IP) and host mac (by ssh into the node and do `ifconfig eth0`)
 4. Build a docker container for controller and push to registry
      1. `sed -e "s/\${DevEnv}/k8s/" -i Dockerfile`
-     2. `sudo docker build -t fwnetworking/controller .`
-     3. `sudo docker push fwnetworking/controller:latest`
+     2. `MyCtrlImage=<Controller image name of your choice>`,  e.g., `MyCtrlImage=fwnetworking/controller`
+     2. `sudo docker build -t $MyCtrlImage .`
+     3. `sudo docker login`
+     4. `sudo docker push $MyCtrlImage:0.1`
 5. Clean up before deployment
      1. `kubectl delete svc alcor`
      2. `kubectl delete deployment alcor`
 6. Deploy Controller app
-     1. `kubectl apply -f kubernetes/app/controller-deployment.yaml`
-     2. `kubectl get deployments -o wide`
+     1. `sed -e "s/\${ControllerImage}/${MyCtrlImage}/" -i kubernetes/app/controller-deployment.yaml`
+     2. `kubectl apply -f kubernetes/app/controller-deployment.yaml`
+     3. `kubectl get deployments -o wide`
 7. Deploy Controller service
    1. `kubectl expose deployment alcor --type=LoadBalancer --name=alcor`
    2. `kubectl get svc -o wide`
