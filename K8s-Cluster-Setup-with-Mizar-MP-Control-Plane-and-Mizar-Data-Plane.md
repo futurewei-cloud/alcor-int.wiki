@@ -2,7 +2,7 @@ To start deploy deployment on existing K8s cluster, skip to "Build and Deploymen
 
 ## Instructions to deploy a new AWS EKS cluster with Mizar-MP
 
-One of the way to deploy K8s on AWS is the follow this: 
+One way to deploy K8s on AWS is the follow this: 
 https://medium.com/containermind/how-to-create-a-kubernetes-cluster-on-aws-in-few-minutes-89dda10354f4
 
 ## Build and Deployment
