@@ -79,3 +79,7 @@ To deploy Mizar simply do the following:
 
 ## Sanity Testing (AI: Hong)
 Show how to deploy two containers in the subnets and verify connectivity
+1. `kubectl run --image=nginx --replicas=2`
+2. assuming the pods created are nginx-a & nginx-b, having ip addr as ip-a & ip-b, respectively, run
+   1. `kubectl exec nginx-a ping ip-b`,
+   2. `kubectl exec nginx-a curl http://ip-b`
