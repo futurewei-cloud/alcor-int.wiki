@@ -52,6 +52,25 @@ To deploy Mizar simply do the following:
    3. `kubectl get po -A`
 
 ### CNI-plugin Deployment (AI: Hong)
+1. Build cni plugin from source code, if have not done so before
+   1. `git clone https://github.com/futurewei-cloud/mizar-mp.git`
+   2. `cd mizar-mp/cniplugin/cmd`
+   3. `go build -o mizarmp`
+2. copy the built mizarmp binary to /opt/cni/bin/
+   1. `sudo cp mizarmp /opt/cni/bin`
+3. put mizarmp.conf file under /etc/cni/net.d/, and remove any other files if any
+   <br/>assuming the alcor controller service URL is http://10.138.0.9:8080, and the host is registered as "ephost_0"
+```json
+{
+  "cniVersion": "0.3.1",
+  "name": "mizarmp-test",
+  "type": "mizarmp",
+  "mpurl": "http://10.138.0.9:8080",
+  "subnet": "a87e0f87-a2d9-44ef-9194-9a62f178594e",
+  "project": "3dda2801-d675-4688-a63f-dcda8d327f50",
+  "hostId": "ephost_0"
+}
+```
 
 ## Sanity Testing (AI: Hong)
 Show how to deploy two containers in the subnets and verify connectivity
