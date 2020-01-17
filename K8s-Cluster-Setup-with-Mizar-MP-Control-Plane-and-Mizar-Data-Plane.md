@@ -1,4 +1,4 @@
-To start deploy deployment on existing K8s cluster, skip to "Build and Deployment" step
+To start deploy deployment on existing K8s cluster, skip to "Build and Deployment" step.
 
 ## Instructions to deploy a new AWS EKS cluster with Mizar-MP
 
