@@ -36,9 +36,10 @@ To deploy Mizar simply do the following:
 ### Controller Deployment (AI: Liguang)
 1. Deploy Redis 
     1. `cd ~/alcor`
-    2. `kubectl apply -f ./kubernetes/db/redis-deployment.yaml`
-    3. `kubectl apply -f ./kubernetes/db/redis-service.yaml`
-    4. `kubectl get svc redis-master`
+    2. `./script/build.sh`
+    3. `kubectl apply -f ./kubernetes/db/redis-deployment.yaml`
+    4. `kubectl apply -f ./kubernetes/db/redis-service.yaml`
+    5. `kubectl get svc redis-master`
 2. Update controller with latest redis configuration
     1. `RedisClusterIP=$(kubectl get service redis-master -o jsonpath="{.spec.clusterIP}")`
     2. `RedisPort=$(kubectl get service redis-master -o jsonpath="{.spec.ports[*]['port']}")`
