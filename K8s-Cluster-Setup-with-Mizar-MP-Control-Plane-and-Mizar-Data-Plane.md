@@ -36,10 +36,9 @@ To deploy Mizar simply do the following:
 ### Controller Deployment (AI: Liguang)
 1. Deploy Redis 
     1. `cd ~/alcor`
-    2. `./script/build.sh`
-    3. `kubectl apply -f ./kubernetes/db/redis-deployment.yaml`
-    4. `kubectl apply -f ./kubernetes/db/redis-service.yaml`
-    5. `kubectl get svc redis-master`
+    2. `kubectl apply -f ./kubernetes/db/redis-deployment.yaml`
+    3. `kubectl apply -f ./kubernetes/db/redis-service.yaml`
+    4. `kubectl get svc redis-master`
 2. Update controller with latest redis configuration
     1. `RedisClusterIP=$(kubectl get service redis-master -o jsonpath="{.spec.clusterIP}")`
     2. `RedisPort=$(kubectl get service redis-master -o jsonpath="{.spec.ports[*]['port']}")`
@@ -49,11 +48,12 @@ To deploy Mizar simply do the following:
     2. For each node with kernel-version containing mizar, update ./config/machine.json with its host IP (i.e. Internal-IP) and host mac (by ssh into the node and do `ifconfig eth0`, e.g., 
 `ssh -i ./kops ubuntu@54.237.195.41 -t sudo ip addr show eth0 | grep "ether\b" | awk '{print $2}'`.
 4. Build a docker container for controller and push to registry
-     1. `sed -e "s/\${DevEnv}/k8s/" -i Dockerfile`
-     2. `MyCtrlImage=<Controller image name of your choice>`,  e.g., `MyCtrlImage=fwnetworking/controller`
-     2. `sudo docker build -t $MyCtrlImage .`
-     3. `sudo docker login`
-     4. `sudo docker push $MyCtrlImage:0.1`
+     1. `./script/build.sh`
+     2. `sed -e "s/\${DevEnv}/k8s/" -i Dockerfile`
+     3. `MyCtrlImage=<Controller image name of your choice>`,  e.g., `MyCtrlImage=fwnetworking/controller`
+     4. `sudo docker build -t $MyCtrlImage .`
+     5. `sudo docker login`
+     6. `sudo docker push $MyCtrlImage:0.1`
 5. Clean up before deployment
      1. `kubectl delete svc alcor`
      2. `kubectl delete deployment alcor`
