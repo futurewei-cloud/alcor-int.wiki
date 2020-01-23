@@ -31,7 +31,7 @@ To deploy Mizar simply do the following:
 2. Build the Control Agent each K8s node (may take 10-15mins to build the dependencies):
     1. `cd ~/alcor-control-agent/etc/k8s/images/scripts && sudo ./aca-node-init.sh`
 3. Start the Control Agent daemon set on the machine with kubectl setup:
-    1. `cd ~/alcor-control-agent/etc/k8s && ./aca-node-init.sh`
+    1. `cd ~/alcor-control-agent/etc/k8s && ./aca-cluster_init.sh`
 
 ### Controller Deployment (AI: Liguang)
 1. Deploy Redis 
