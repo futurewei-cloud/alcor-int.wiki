@@ -95,3 +95,7 @@ Show how to deploy two containers in the subnets and verify connectivity
 4. assuming the nginx pods created have ip addr as ip-a & ip-b, respectively, run
    1. `kubectl exec curl ping ip-a`,
    2. `kubectl exec curl curl http://ip-b`
+
+## Netdata monitoring integration (AI: Eric):
+1. install helm https://helm.sh/docs/intro/install/
+2. netdata Helm chart for kubernetes deployments: https://github.com/netdata/helmchart
