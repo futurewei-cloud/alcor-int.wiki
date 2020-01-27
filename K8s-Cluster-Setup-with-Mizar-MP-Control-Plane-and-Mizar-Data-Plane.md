@@ -1,18 +1,40 @@
 To start deploy deployment on existing K8s cluster, skip to "Build and Deployment" step.
 
-## Instructions to deploy a new AWS EKS cluster with Mizar-MP
+# Instructions to deploy a new AWS EKS cluster with Mizar-MP
+## System Requirement
+Before testing, the followings are required:
+* Ubuntu version: 18.04-Bionic 
+* Pure Ubuntu or VirtualBox & Ubuntu recommended. Ubuntu WSL on top of MS Windows is not working well with docker. 
+* VPC limit check per region – e.g) 5 VPC per region in Futurewei’s current AWS environment.
 
-One way to deploy K8s on AWS is the follow this: 
-https://medium.com/containermind/how-to-create-a-kubernetes-cluster-on-aws-in-few-minutes-89dda10354f4
+## Setup Testing Environment – AWS and Kubernetes CLI 
+One way to deploy K8s on AWS is the follow: 
+Instruction web page: https://medium.com/containermind/how-to-create-a-kubernetes-cluster-on-aws-in-few-minutes-89dda10354f4
+1. Based on the instruction from the web page, install AWS cli and Kubernetes CLI.
+2. Preparation: AWS account, AWS access key ID (Access key & Secret Access Key)
+3. Follow 1 ~ 5 of the Instruction web page.
+4. Create an AWS S3 bucket. There may be "Location  error" without  “--create-bucket-configuration LocationConstraint=us-west-2"
 
-kops create cluster \
---master-count=1 \
---node-count=3 \
---node-size=t2.xlarge \
---zones=us-east-1a \
---name=ericli2.k8s.local \
---image=ami-0a1262fb77d0911ef \
---yes
+`aws s3api create-bucket --bucket ${bucket_name} --region us-west-2 --create-bucket-configuration LocationConstraint=us-west-2 `
+`aws s3api put-bucket-versioning --bucket ${bucket_name} --versioning-configuration Status=Enabled`
+
+5. Follow 7~8 of the Instruction web pages.
+6. Create a Kubernetes cluster definition. In this example, VPC cluster name is ericli2.k8s.local and you can change it.
+`kops create cluster
+--master-count=1
+--node-count=3
+--node-size=t2.xlarge
+--zones=us-east-1a
+--name=ericli2.k8s.local  
+--image=ami-0a1262fb77d0911ef
+--yes`
+
+7. Create Public & Private Key pair. If a user enters a key name (e.g. mizar-mp-test), it generates public key (e.g. mizar-mp-test.pub) and private key (mizar-mp-test) pair. Upload public key to AWS as followings. This command may change public key name as ${UserDefinedClusterName}+Fingerprint value. So, check the actual key name and change the private key file name accordingly.
+`ssh-keygen`
+`kops create secret sshpublickey admin -i ~/mizar_mp_test.pub --name ${UserDefinedVpcClusterName}`	
+
+8. `kops update cluster --name ${ UserDefinedVpcClusterName}`
+9. `kops validate cluster` // It takes time, so wait and try several times until every node is ready
 
 ## Build and Deployment
 
@@ -50,7 +72,8 @@ To deploy Mizar simply do the following:
 4. Build a docker container for controller and push to registry
      1. `./script/build.sh`
      2. `sed -e "s/\${DevEnv}/k8s/" -i Dockerfile`
-     3. `MyCtrlImage=<Controller image name of your choice>`,  e.g., `MyCtrlImage=fwnetworking/controller`
+     3. `MyCtrlImage==<your docker id>/<Controller image name of your choice>`,  
+         e.g., `MyCtrlImage=fwnetworking/controller`
      4. `sudo docker build -t $MyCtrlImage .`
      5. `sudo docker login`
      6. `sudo docker push $MyCtrlImage:0.1`
@@ -58,7 +81,7 @@ To deploy Mizar simply do the following:
      1. `kubectl delete svc alcor`
      2. `kubectl delete deployment alcor`
 6. Deploy Controller app
-     1. `sed -e "s/\${ControllerImage}/${MyCtrlImage}/" -i kubernetes/app/controller-deployment.yaml`
+     1. `sed -e "s|\${ControllerImage}|${MyCtrlImage}|" -i kubernetes/app/controller-deployment.yaml`
      2. `kubectl apply -f kubernetes/app/controller-deployment.yaml`
      3. `kubectl get deployments -o wide`
 7. Deploy Controller service
@@ -70,7 +93,7 @@ To deploy Mizar simply do the following:
 1. Build cni plugin from source code, if have not done so before
    1. `git clone https://github.com/futurewei-cloud/mizar-mp.git`
    2. `cd mizar-mp/cniplugin/cmd`
-   3. `go build -o mizarmp`
+   3. `go build -o mizarmp` //go lang version go1.12.x verified & recommended 
 2. copy the built mizarmp binary to /opt/cni/bin/
    1. `sudo cp mizarmp /opt/cni/bin`
 3. put mizarmp.conf file under /etc/cni/net.d/, and remove any other files if any
