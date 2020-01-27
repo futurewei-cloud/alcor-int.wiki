@@ -1,0 +1,105 @@
+To start deploy deployment on existing K8s cluster, skip to "Build and Deployment" step.
+
+## Instructions to deploy a new AWS EKS cluster with Mizar-MP
+
+One way to deploy K8s on AWS is the follow this: 
+https://medium.com/containermind/how-to-create-a-kubernetes-cluster-on-aws-in-few-minutes-89dda10354f4
+
+kops create cluster \
+--master-count=1 \
+--node-count=3 \
+--node-size=t2.xlarge \
+--zones=us-east-1a \
+--name=ericli2.k8s.local \
+--image=ami-0a1262fb77d0911ef \
+--yes
+
+## Build and Deployment
+
+### Data Plane Deployment (AI: Phu)
+To deploy Mizar simply do the following:
+
+1. `kubectl apply -f https://raw.githubusercontent.com/futurewei-cloud/mizar/master/etc/k8s/kube-mizar.yaml`
+2. To validate that the deployment is complete, run 
+    1. `kubectl get pods -o wide --all-namespaces | grep transit | awk '{print $4}' `
+    2. And verify that all statuses are "Running"
+
+### Host Control Agent Deployment (AI: Eric)
+
+1. Get the latest code on each K8s node and on the machine with kubectl setup:
+    1. `git clone --recurse-submodules -j8 https://github.com/futurewei-cloud/alcor-control-agent.git ~/alcor-control-agent`
+2. Build the Control Agent each K8s node (may take 10-15mins to build the dependencies):
+    1. `cd ~/alcor-control-agent/etc/k8s/images/scripts && sudo ./aca-node-init.sh`
+3. Start the Control Agent daemon set on the machine with kubectl setup:
+    1. `cd ~/alcor-control-agent/etc/k8s && ./aca-cluster_init.sh`
+
+### Controller Deployment (AI: Liguang)
+1. Deploy Redis 
+    1. `cd ~/alcor`
+    2. `kubectl apply -f ./kubernetes/db/redis-deployment.yaml`
+    3. `kubectl apply -f ./kubernetes/db/redis-service.yaml`
+    4. `kubectl get svc redis-master`
+2. Update controller with latest redis configuration
+    1. `RedisClusterIP=$(kubectl get service redis-master -o jsonpath="{.spec.clusterIP}")`
+    2. `RedisPort=$(kubectl get service redis-master -o jsonpath="{.spec.ports[*]['port']}")`
+    3. `sed -e "s/\${redis_host}/${RedisClusterIP}/" -e "s/\${redis_port}/${RedisPort}/" ./src/resources/application-k8s-template.properties > ./src/resources/application-k8s.properties`
+3. Update controller with latest host IP and Mac 
+    1. `kubectl get node -o wide | grep mizar`
+    2. For each node with kernel-version containing mizar, update ./config/machine.json with its host IP (i.e. Internal-IP) and host mac (by ssh into the node and do `ifconfig eth0`, e.g., 
+`ssh -i ./kops ubuntu@54.237.195.41 -t sudo ip addr show eth0 | grep "ether\b" | awk '{print $2}'`.
+4. Build a docker container for controller and push to registry
+     1. `./script/build.sh`
+     2. `sed -e "s/\${DevEnv}/k8s/" -i Dockerfile`
+     3. `MyCtrlImage=<Controller image name of your choice>`,  e.g., `MyCtrlImage=fwnetworking/controller`
+     4. `sudo docker build -t $MyCtrlImage .`
+     5. `sudo docker login`
+     6. `sudo docker push $MyCtrlImage:0.1`
+5. Clean up before deployment
+     1. `kubectl delete svc alcor`
+     2. `kubectl delete deployment alcor`
+6. Deploy Controller app
+     1. `sed -e "s/\${ControllerImage}/${MyCtrlImage}/" -i kubernetes/app/controller-deployment.yaml`
+     2. `kubectl apply -f kubernetes/app/controller-deployment.yaml`
+     3. `kubectl get deployments -o wide`
+7. Deploy Controller service
+   1. `kubectl expose deployment alcor --type=LoadBalancer --name=alcor`
+   2. `kubectl get svc -o wide`
+   3. `kubectl get po -A`
+
+### CNI-plugin Deployment (AI: Hong)
+1. Build cni plugin from source code, if have not done so before
+   1. `git clone https://github.com/futurewei-cloud/mizar-mp.git`
+   2. `cd mizar-mp/cniplugin/cmd`
+   3. `go build -o mizarmp`
+2. copy the built mizarmp binary to /opt/cni/bin/
+   1. `sudo cp mizarmp /opt/cni/bin`
+3. put mizarmp.conf file under /etc/cni/net.d/, and remove any other files if any
+   <br/>assuming the alcor controller service URL is http://10.138.0.9:8080, and the host is registered as "ephost_0"
+```json
+{
+  "cniVersion": "0.3.1",
+  "name": "mizarmp-test",
+  "type": "mizarmp",
+  "mpurl": "http://10.138.0.9:8080",
+  "subnet": "a87e0f87-a2d9-44ef-9194-9a62f178594e",
+  "project": "3dda2801-d675-4688-a63f-dcda8d327f50",
+  "hostId": "ephost_0"
+}
+```
+
+## Sanity Testing (AI: Hong)
+Show how to deploy two containers in the subnets and verify connectivity
+1. `kubectl run --image=nginx --replicas=2`
+2. `kubectl apply -f https://github.com/luksa/kubernetes-in-action/blob/master/Chapter08/curl.yaml`
+3. `kubectl get pod -o wide`
+4. assuming the nginx pods created have ip addr as ip-a & ip-b, respectively, run
+   1. `kubectl exec curl ping ip-a`,
+   2. `kubectl exec curl curl http://ip-b`
+
+## Netdata monitoring integration (AI: Eric):
+1. Install helm https://helm.sh/docs/intro/install/
+2. Use netdata Helm chart for kubernetes deployments: https://github.com/netdata/helmchart
+   1. `helm install ./netdata -g --set service.type=LoadBalancer`
+3. Access netdata dashboard by:
+   1. `kubectl get services` to find the "EXTERNAL-IP" of "netdata" service
+   2. Web browser URL: [EXTERNAL-IP of netdata]:19999
