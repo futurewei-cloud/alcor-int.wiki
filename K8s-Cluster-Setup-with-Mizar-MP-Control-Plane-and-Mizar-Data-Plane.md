@@ -97,7 +97,11 @@ To deploy Mizar simply do the following:
 2. copy the built mizarmp binary to /opt/cni/bin/
    1. `sudo cp mizarmp /opt/cni/bin`
 3. put mizarmp.conf file under /etc/cni/net.d/, and remove any other files if any
-   <br/>assuming the alcor controller service URL is http://10.138.0.9:8080, and the host is registered as "ephost_0"
+   <br/>assuming the alcor controller service URL is http://10.138.0.9:8080, and the host is registered as "ephost_0". 
+   To find the URL, use the following command. External IP and port (maybe 8080) are the URL information. 
+      
+   `kubectl get svc -o wide`
+   
 ```json
 {
   "cniVersion": "0.3.1",
@@ -113,7 +117,9 @@ To deploy Mizar simply do the following:
 ## Sanity Testing (AI: Hong)
 Show how to deploy two containers in the subnets and verify connectivity
 1. `kubectl run --image=nginx --replicas=2`
-2. `kubectl apply -f https://github.com/luksa/kubernetes-in-action/blob/master/Chapter08/curl.yaml`
+2. `kubectl apply -f https://github.com/luksa/kubernetes-in-action/blob/master/Chapter08/curl.yaml` or
+
+   `kubectl apply -f curl.yaml`  //local file
 3. `kubectl get pod -o wide`
 4. assuming the nginx pods created have ip addr as ip-a & ip-b, respectively, run
    1. `kubectl exec curl ping ip-a`,
