@@ -3,8 +3,8 @@ To start deploy deployment on existing K8s cluster, skip to "Build and Deploymen
 # Instructions to deploy a new AWS EKS cluster with Mizar-MP
 ## System Requirement
 Before testing, the followings are required:
-* Ubuntu version: 18.04-Bionic 
-* Pure Ubuntu or VirtualBox & Ubuntu recommended. Ubuntu WSL on top of MS Windows is not working well with docker. 
+* Ubuntu version: 18.04-Bionic recommended.
+* Pure Ubuntu or (VirtualBox + Ubuntu) recommended. Ubuntu WSL on top of MS Windows is not working well with docker. 
 * VPC limit check per region – e.g) 5 VPC per region in Futurewei’s current AWS environment.
 
 ## Setup Testing Environment – AWS and Kubernetes CLI 
@@ -15,25 +15,29 @@ Instruction web page: https://medium.com/containermind/how-to-create-a-kubernete
 3. Follow 1 ~ 5 of the Instruction web page.
 4. Create an AWS S3 bucket. There may be "Location  error" without  “--create-bucket-configuration LocationConstraint=us-west-2"
 
-`aws s3api create-bucket --bucket ${bucket_name} --region us-west-2 --create-bucket-configuration LocationConstraint=us-west-2 `
-`aws s3api put-bucket-versioning --bucket ${bucket_name} --versioning-configuration Status=Enabled`
+   `aws s3api create-bucket --bucket ${bucket_name} --region us-west-2 --create-bucket-configuration LocationConstraint=us-west-2 `
+   `aws s3api put-bucket-versioning --bucket ${bucket_name} --versioning-configuration Status=Enabled`
 
 5. Follow 7~8 of the Instruction web pages.
 6. Create a Kubernetes cluster definition. In this example, VPC cluster name is ericli2.k8s.local and you can change it.
-`kops create cluster
---master-count=1
---node-count=3
---node-size=t2.xlarge
---zones=us-east-1a
---name=ericli2.k8s.local  
---image=ami-0a1262fb77d0911ef
---yes`
+   ```json
+   kops create cluster
+   --master-count=1
+   --node-count=3
+   --node-size=t2.xlarge
+   --zones=us-west-2a
+   --name=ericli2.k8s.local 
+   --image=ami-0ff280954dd7aafd5 
+   --yes
+   ```
 
-7. Create Public & Private Key pair. If a user enters a key name (e.g. mizar-mp-test), it generates public key (e.g. mizar-mp-test.pub) and private key (mizar-mp-test) pair. Upload public key to AWS as followings. This command may change public key name as ${UserDefinedClusterName}+Fingerprint value. So, check the actual key name and change the private key file name accordingly.
-`ssh-keygen`
-`kops create secret sshpublickey admin -i ~/mizar_mp_test.pub --name ${UserDefinedVpcClusterName}`	
+7. Create Public & Private Key pair. If a user enters a key name (e.g. mizar-mp-test), it generates public key (e.g. mizar-mp-test.pub) and private key (mizar-mp-test) pair. Upload public key to AWS as followings. This command may change public key name as ${KOPS_CLUSTER_NAME}+Fingerprint value. So, check the actual key name and change the private key file name accordingly.
 
-8. `kops update cluster --name ${ UserDefinedVpcClusterName}`
+   `ssh-keygen`
+
+   `kops create secret sshpublickey admin -i ~/mizar_mp_test.pub --name ${KOPS_CLUSTER_NAME}`	
+
+8. `kops update cluster --name ${KOPS_CLUSTER_NAME}`
 9. `kops validate cluster` // It takes time, so wait and try several times until every node is ready
 
 ## Build and Deployment
