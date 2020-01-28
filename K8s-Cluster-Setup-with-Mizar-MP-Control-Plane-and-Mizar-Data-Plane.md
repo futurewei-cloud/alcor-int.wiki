@@ -74,7 +74,7 @@ To deploy Mizar simply do the following:
     2. For each node with kernel-version containing mizar, update ./config/machine.json with its host IP (i.e. Internal-IP) and host mac (by ssh into the node and do `ifconfig eth0`, e.g., 
 `ssh -i ./kops ubuntu@54.237.195.41 -t sudo ip addr show eth0 | grep "ether\b" | awk '{print $2}'`.
 4. Build a docker container for controller and push to registry
-     1. `./script/build.sh`
+     1. `./scripts/build.sh`
      2. `sed -e "s/\${DevEnv}/k8s/" -i Dockerfile`
      3. `MyCtrlImage==<your docker id>/<Controller image name of your choice>`,  
          e.g., `MyCtrlImage=fwnetworking/controller`
