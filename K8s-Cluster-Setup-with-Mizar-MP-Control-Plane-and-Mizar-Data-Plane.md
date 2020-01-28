@@ -16,6 +16,7 @@ Instruction web page: https://medium.com/containermind/how-to-create-a-kubernete
 4. Create an AWS S3 bucket. There may be "Location  error" without  “--create-bucket-configuration LocationConstraint=us-west-2"
 
    `aws s3api create-bucket --bucket ${bucket_name} --region us-west-2 --create-bucket-configuration LocationConstraint=us-west-2 `
+
    `aws s3api put-bucket-versioning --bucket ${bucket_name} --versioning-configuration Status=Enabled`
 
 5. Follow 7~8 of the Instruction web pages.
