@@ -79,8 +79,9 @@ To deploy Mizar simply do the following:
      3. `MyCtrlImage==<your docker id>/<Controller image name of your choice>`,  
          e.g., `MyCtrlImage=fwnetworking/controller`
      4. `sudo docker build -t $MyCtrlImage .`
-     5. `sudo docker login`
-     6. `sudo docker push $MyCtrlImage:0.1`
+     5. `sudo docker tag ${MyCtrlImage}:latest ${MyCtrlImage}:0.1`
+     6. `sudo docker login`
+     7. `sudo docker push $MyCtrlImage:0.1`
 5. Clean up before deployment
      1. `kubectl delete svc alcor`
      2. `kubectl delete deployment alcor`
