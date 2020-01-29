@@ -63,7 +63,7 @@ To deploy Mizar simply do the following:
 
 ### Controller Deployment (AI: Liguang)
 1. Download Alcor 
-    1. `$ git clone https://github.com/futurewei-cloud/alcor.git ~/alcor`
+    1. `git clone https://github.com/futurewei-cloud/alcor.git ~/alcor`
     2. `cd ~/alcor`
     3. `git submodule update --init --recursive`
 2. Deploy Redis 
