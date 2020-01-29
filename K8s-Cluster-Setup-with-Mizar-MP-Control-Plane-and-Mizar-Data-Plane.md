@@ -29,6 +29,7 @@ Instruction web page: https://medium.com/containermind/how-to-create-a-kubernete
    --zones=us-west-2a
    --name=ericli2.k8s.local 
    --image=ami-0ff280954dd7aafd5 
+   --networking flannel
    --yes
    ```
 
