@@ -81,7 +81,7 @@ To deploy Mizar simply do the following:
 5. Build a docker container for controller and push to registry
      1. `./scripts/build.sh`
      2. `sed -e "s/\${DevEnv}/k8s/" -i Dockerfile`
-     3. `MyCtrlImage==<your docker id>/<Controller image name of your choice>`,  
+     3. `MyCtrlImage=<your docker id>/<Controller image name of your choice>`,  
          e.g., `MyCtrlImage=fwnetworking/controller`
      4. `sudo docker build -t $MyCtrlImage .`
      5. `sudo docker tag ${MyCtrlImage}:latest ${MyCtrlImage}:0.1`
