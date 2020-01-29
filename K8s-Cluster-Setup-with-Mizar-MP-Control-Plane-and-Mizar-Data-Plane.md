@@ -89,7 +89,7 @@ To deploy Mizar simply do the following:
      7. `sudo docker push ${MyCtrlImage}:0.1`
 6. Clean up before deployment
      1. `kubectl delete svc alcor`
-     2. `kubectl delete deployment alcor`
+     2. `kubectl delete deployment alcor` // If your deployment is the first one, there will be "Not Found Error".
 7. Deploy Controller app
      1. `sed -e "s|\${ControllerImage}|${MyCtrlImage}|" -i kubernetes/app/controller-deployment.yaml`
      2. `kubectl apply -f kubernetes/app/controller-deployment.yaml`
