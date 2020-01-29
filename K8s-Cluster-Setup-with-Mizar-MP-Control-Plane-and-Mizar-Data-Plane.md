@@ -62,20 +62,23 @@ To deploy Mizar simply do the following:
     1. `cd ~/alcor-control-agent/etc/k8s && ./aca-cluster_init.sh`
 
 ### Controller Deployment (AI: Liguang)
-1. Deploy Redis 
-    1. `cd ~/alcor`
-    2. `kubectl apply -f ./kubernetes/db/redis-deployment.yaml`
-    3. `kubectl apply -f ./kubernetes/db/redis-service.yaml`
-    4. `kubectl get svc redis-master`
-2. Update controller with latest redis configuration
+1. Download Alcor 
+    1. `$ git clone https://github.com/futurewei-cloud/alcor.git ~/alcor`
+    2. `cd ~/alcor`
+    3. `git submodule update --init --recursive`
+2. Deploy Redis 
+    1. `kubectl apply -f ./kubernetes/db/redis-deployment.yaml`
+    2. `kubectl apply -f ./kubernetes/db/redis-service.yaml`
+    3. `kubectl get svc redis-master`
+3. Update controller with latest redis configuration
     1. `RedisClusterIP=$(kubectl get service redis-master -o jsonpath="{.spec.clusterIP}")`
     2. `RedisPort=$(kubectl get service redis-master -o jsonpath="{.spec.ports[*]['port']}")`
     3. `sed -e "s/\${redis_host}/${RedisClusterIP}/" -e "s/\${redis_port}/${RedisPort}/" ./src/resources/application-k8s-template.properties > ./src/resources/application-k8s.properties`
-3. Update controller with latest host IP and Mac 
+4. Update controller with latest host IP and Mac 
     1. `kubectl get node -o wide | grep mizar`
     2. For each node with kernel-version containing mizar, update ./config/machine.json with its host IP (i.e. Internal-IP) and host mac (by ssh into the node and do `ifconfig eth0`, e.g., 
 `ssh -i ./kops ubuntu@54.237.195.41 -t sudo ip addr show eth0 | grep "ether\b" | awk '{print $2}'`.
-4. Build a docker container for controller and push to registry
+5. Build a docker container for controller and push to registry
      1. `./scripts/build.sh`
      2. `sed -e "s/\${DevEnv}/k8s/" -i Dockerfile`
      3. `MyCtrlImage==<your docker id>/<Controller image name of your choice>`,  
@@ -84,14 +87,14 @@ To deploy Mizar simply do the following:
      5. `sudo docker tag ${MyCtrlImage}:latest ${MyCtrlImage}:0.1`
      6. `sudo docker login`
      7. `sudo docker push ${MyCtrlImage}:0.1`
-5. Clean up before deployment
+6. Clean up before deployment
      1. `kubectl delete svc alcor`
      2. `kubectl delete deployment alcor`
-6. Deploy Controller app
+7. Deploy Controller app
      1. `sed -e "s|\${ControllerImage}|${MyCtrlImage}|" -i kubernetes/app/controller-deployment.yaml`
      2. `kubectl apply -f kubernetes/app/controller-deployment.yaml`
      3. `kubectl get deployments -o wide`
-7. Deploy Controller service
+8. Deploy Controller service
    1. `kubectl expose deployment alcor --type=LoadBalancer --name=alcor`
    2. `kubectl get svc -o wide`
    3. `kubectl get po -A`
