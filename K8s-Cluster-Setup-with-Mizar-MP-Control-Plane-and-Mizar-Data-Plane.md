@@ -7,7 +7,7 @@ Before testing, the followings are required:
 * Pure Ubuntu or (VirtualBox + Ubuntu) recommended. Ubuntu WSL on top of MS Windows is not working well with docker. 
 * VPC limit check per region – e.g) 5 VPC per region in Futurewei’s current AWS environment.
 
-## Setup Testing Environment – AWS and Kubernetes CLI 
+## Setup Testing Environment – AWS and Kubernetes CLI (AI: Eunju)
 One way to deploy K8s on AWS is the follow: 
 Instruction web page: https://medium.com/containermind/how-to-create-a-kubernetes-cluster-on-aws-in-few-minutes-89dda10354f4
 1. Based on the instruction from the web page, install AWS cli and Kubernetes CLI.
