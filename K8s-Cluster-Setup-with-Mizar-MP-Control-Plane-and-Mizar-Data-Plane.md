@@ -97,9 +97,9 @@ To deploy Mizar simply do the following:
 
 ### CNI-plugin Deployment (AI: Hong)
 1. Build cni plugin from source code, if have not done so before
-   1. `git clone https://github.com/futurewei-cloud/mizar-mp.git`
-   2. `cd mizar-mp/cniplugin/cmd`
-   3. `go build -o mizarmp` //go lang version go1.12.x verified & recommended 
+   1. `git clone https://github.com/futurewei-cloud/mizar-mp.git ~/mizar-mp`
+   2. `cd ~/mizar-mp/cniplugin/cmd`
+   3. `go build -o mizarmp` //go lang version go1.12.x verified & recommended, install the latest version from https://golang.org/doc/install
 2. copy the built mizarmp binary to /opt/cni/bin/
    1. `sudo cp mizarmp /opt/cni/bin`
 3. put mizarmp.conf file under /etc/cni/net.d/, and remove any other files if any
