@@ -80,7 +80,14 @@ To deploy Mizar simply do the following:
 `ssh -i ./kops ubuntu@54.237.195.41 -t sudo ip addr show eth0 | grep "ether\b" | awk '{print $2}'`.
 5. Build a docker container for controller and push to registry
      1. `./scripts/build.sh`
+         1. For Mac, run the corresponding commands instead, that is:
+              1. brew install maven
+              2. brew tap AdoptOpenJDK/openjdk
+              3. mvn clean
+              4. mvn compile
+              5. mvn install
      2. `sed -e "s/\${DevEnv}/k8s/" -i Dockerfile`
+          1. For Mac, the -i option doesn't work, so just replace ${DevEnv} to k8s manually in Dockerfile.
      3. `MyCtrlImage=<your docker id>/<Controller image name of your choice>`,  
          e.g., `MyCtrlImage=fwnetworking/controller`
      4. `sudo docker build -t $MyCtrlImage .`
@@ -92,6 +99,7 @@ To deploy Mizar simply do the following:
      2. `kubectl delete deployment alcor` // If your deployment is the first one, there will be "Not Found Error".
 7. Deploy Controller app
      1. `sed -e "s|\${ControllerImage}|${MyCtrlImage}|" -i kubernetes/app/controller-deployment.yaml`
+          1. For Mac, the -i option doesn't work, so just replace ${ControllerImage} manually,
      2. `kubectl apply -f kubernetes/app/controller-deployment.yaml`
      3. `kubectl get deployments -o wide`
 8. Deploy Controller service
@@ -126,7 +134,7 @@ To deploy Mizar simply do the following:
 
 ## Sanity Testing (AI: Hong)
 Show how to deploy two containers in the subnets and verify connectivity
-1. `kubectl run --image=nginx --replicas=2`
+1. `kubectl run --image=nginx --replicas=3`
 2. `kubectl apply -f https://github.com/luksa/kubernetes-in-action/blob/master/Chapter08/curl.yaml` or
 
    `kubectl apply -f curl.yaml`  //local file
