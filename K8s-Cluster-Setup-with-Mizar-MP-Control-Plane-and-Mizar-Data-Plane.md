@@ -37,7 +37,7 @@ Instruction web page: https://medium.com/containermind/how-to-create-a-kubernete
 
    `ssh-keygen`
 
-   `kops create secret sshpublickey admin -i ~/mizar_mp_test.pub --name ${KOPS_CLUSTER_NAME}`	
+   `kops create secret sshpublickey admin -i ~/mizar_mp_test.pub --name ${KOPS_CLUSTER_NAME} --yes`	
 
 8. `kops update cluster --name ${KOPS_CLUSTER_NAME}`
 9. `kops validate cluster` // It takes time, so wait and try several times until every node is ready
