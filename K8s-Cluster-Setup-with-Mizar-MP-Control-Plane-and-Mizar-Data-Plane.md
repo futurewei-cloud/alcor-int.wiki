@@ -1,13 +1,13 @@
-To start deploy deployment on existing K8s cluster, skip to "Build and Deployment" step.
-
-# Instructions to deploy a new AWS EKS cluster with Mizar-MP
+# Instructions to deploy a new Kubernetes cluster with Mizar-MP
 ## System Requirement
 Before testing, the followings are required:
 * Ubuntu version: 18.04-Bionic recommended.
 * Pure Ubuntu or (VirtualBox + Ubuntu) recommended. Ubuntu WSL on top of MS Windows is not working well with docker. 
 * VPC limit check per region – e.g) 5 VPC per region in Futurewei’s current AWS environment.
 
-## Setup Testing Environment – AWS and Kubernetes CLI (AI: Eunju)
+NOTE: To start deploy deployment on existing Kubernetes cluster, skip to "Build and Deployment" step.
+
+## Setup Testing Environment – AWS and Kubernetes CLI
 One way to deploy K8s on AWS is the follow: 
 Instruction web page: https://medium.com/containermind/how-to-create-a-kubernetes-cluster-on-aws-in-few-minutes-89dda10354f4
 1. Based on the instruction from the web page, install AWS cli and Kubernetes CLI.
@@ -44,7 +44,7 @@ Instruction web page: https://medium.com/containermind/how-to-create-a-kubernete
 
 ## Build and Deployment
 
-### Data Plane Deployment (AI: Phu)
+### Data Plane Deployment
 To deploy Mizar simply do the following:
 
 1. `kubectl apply -f https://raw.githubusercontent.com/futurewei-cloud/mizar/master/etc/k8s/kube-mizar.yaml`
@@ -52,7 +52,7 @@ To deploy Mizar simply do the following:
     1. `kubectl get pods -o wide --all-namespaces | grep transit | awk '{print $4}' `
     2. And verify that all statuses are "Running"
 
-### Host Control Agent Deployment (AI: Eric)
+### Host Control Agent Deployment
 
 1. Get the latest code on each K8s node and on the machine with kubectl setup:
     1. `git clone --recurse-submodules -j8 https://github.com/futurewei-cloud/alcor-control-agent.git ~/alcor-control-agent`
@@ -61,7 +61,8 @@ To deploy Mizar simply do the following:
 3. Start the Control Agent daemon set on the machine with kubectl setup:
     1. `cd ~/alcor-control-agent/etc/k8s && ./aca-cluster_init.sh`
 
-### Controller Deployment (AI: Liguang)
+### Controller Deployment
+
 1. Download Alcor 
     1. `git clone https://github.com/futurewei-cloud/alcor.git ~/alcor`
     2. `cd ~/alcor`
@@ -81,11 +82,11 @@ To deploy Mizar simply do the following:
 5. Build a docker container for controller and push to registry
      1. `./scripts/build.sh`
          1. For Mac, run the corresponding commands instead, that is:
-              1. brew install maven
-              2. brew tap AdoptOpenJDK/openjdk
-              3. mvn clean
-              4. mvn compile
-              5. mvn install
+               1. brew install maven
+               2. brew tap AdoptOpenJDK/openjdk
+               3. mvn clean
+               4. mvn compile
+               5. mvn install
      2. `sed -e "s/\${DevEnv}/k8s/" -i Dockerfile`
           1. For Mac, the -i option doesn't work, so just replace ${DevEnv} to k8s manually in Dockerfile.
      3. `MyCtrlImage=<your docker id>/<Controller image name of your choice>`,  
@@ -107,7 +108,8 @@ To deploy Mizar simply do the following:
    2. `kubectl get svc -o wide`
    3. `kubectl get po -A`
 
-### CNI-plugin Deployment (AI: Hong)
+### CNI-plugin Deployment 
+
 1. Build cni plugin from source code, if have not done so before
    1. `git clone https://github.com/futurewei-cloud/mizar-mp.git ~/mizar-mp`
    2. `cd ~/mizar-mp/Plugins/cniplugin/cmd`
@@ -137,7 +139,10 @@ To deploy Mizar simply do the following:
 }
 ```
 
-## Sanity Testing (AI: Hong)
+# Testing and Monitoring
+
+## Sanity Testing 
+
 Show how to deploy two containers in the subnets and verify connectivity
 1. `kubectl run --image=nginx --replicas=3`
 2. `kubectl apply -f https://github.com/luksa/kubernetes-in-action/blob/master/Chapter08/curl.yaml` or
@@ -148,7 +153,8 @@ Show how to deploy two containers in the subnets and verify connectivity
    1. `kubectl exec curl ping ip-a`,
    2. `kubectl exec curl curl http://ip-b`
 
-## Netdata monitoring integration (AI: Eric):
+## Netdata monitoring integration
+
 1. Install helm https://helm.sh/docs/intro/install/
 2. Use netdata Helm chart for kubernetes deployments: https://github.com/netdata/helmchart
    1. `helm install ./netdata -g --set service.type=LoadBalancer`
