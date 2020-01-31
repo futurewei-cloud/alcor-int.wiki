@@ -108,7 +108,10 @@ To deploy Mizar simply do the following:
    2. `kubectl get svc -o wide`
    3. `kubectl get po -A`
 
-### CNI-plugin Deployment 
+### CNI-plugin Deployment
+#### Deploy as Kubernetes DaemonSet
+see [CNI plugin daemonset deployment](https://github.com/futurewei-cloud/mizar-mp/blob/master/Plugins/cniplugin/deploy/Deploy.md) for details.
+#### Manual Deployment from Source Code
 You need golang for the build. go version 1.12.x verified & recommended. You can install version v1.12.6 from https://golang.org/doc/install
  ```bash
 wget https://dl.google.com/go/go1.12.16.linux-amd64.tar.gz
