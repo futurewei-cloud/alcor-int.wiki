@@ -116,6 +116,7 @@ You need golang for the build. go version 1.12.x verified & recommended. You can
  ```bash
 wget https://dl.google.com/go/go1.12.16.linux-amd64.tar.gz
 sudo tar -C /usr/local -xzf go1.12.16.linux-amd64.tar.gz
+export PATH=$PATH:/usr/local/go/bin
 ```
 
 1. Build cni plugin from source code, if have not done so before
