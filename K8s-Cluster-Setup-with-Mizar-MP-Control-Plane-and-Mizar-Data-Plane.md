@@ -55,11 +55,11 @@ To deploy Mizar simply do the following:
 ### Host Control Agent Deployment (Eric)
 For each K8s node of a VPC (e.g. 3 nodes and 1 master in the sample VPC at section II-6)
 1. Get the latest code on each K8s node and on the machine with kubectl setup:
-    1. `git clone --recurse-submodules -j8 https://github.com/futurewei-cloud/alcor-control-agent.git ~/alcor-control-agent`
+   `git clone --recurse-submodules -j8 https://github.com/futurewei-cloud/alcor-control-agent.git ~/alcor-control-agent`
 2. Build a Control Agent on each K8s node. (may take 10-15mins to build the dependencies):
-    2. `cd ~/alcor-control-agent/etc/k8s/images/scripts && sudo ./aca-node-init.sh`
+   `cd ~/alcor-control-agent/etc/k8s/images/scripts && sudo ./aca-node-init.sh`
 3. Start the Control Agent daemon set on the machine with kubectl setup:
-    3. `cd ~/alcor-control-agent/etc/k8s && ./aca-cluster_init.sh`
+   `cd ~/alcor-control-agent/etc/k8s && ./aca-cluster_init.sh`
 
 ### Controller Deployment (Liguang)
 1. Download Alcor 
