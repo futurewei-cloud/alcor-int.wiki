@@ -1,5 +1,5 @@
 # Instructions to deploy a new Kubernetes cluster with Mizar-MP
-## System Requirement
+## I. System Requirement
 Before testing, the followings are required:
 * Ubuntu version: 18.04-Bionic recommended.
 * Pure Ubuntu or (VirtualBox + Ubuntu) recommended. Ubuntu WSL on top of MS Windows is not working well with docker. 
@@ -7,7 +7,7 @@ Before testing, the followings are required:
 
 NOTE: To start deploy deployment on existing Kubernetes cluster, skip to "Build and Deployment" step.
 
-## Setup Testing Environment – AWS and Kubernetes CLI
+## II. Setup Testing Environment – AWS and Kubernetes CLI
 One way to deploy K8s on AWS is the follow: 
 Instruction web page: https://medium.com/containermind/how-to-create-a-kubernetes-cluster-on-aws-in-few-minutes-89dda10354f4
 1. Based on the instruction from the web page, install AWS cli and Kubernetes CLI.
@@ -42,7 +42,7 @@ Instruction web page: https://medium.com/containermind/how-to-create-a-kubernete
 8. `kops update cluster --name ${KOPS_CLUSTER_NAME}`
 9. `kops validate cluster` // It takes time, so wait and try several times until every node is ready
 
-## Build and Deployment
+## III. Build and Deployment
 
 ### Data Plane Deployment (Phu)
 To deploy Mizar simply do the following: 
@@ -53,10 +53,10 @@ To deploy Mizar simply do the following:
     2. And verify that all statuses are "Running"
 
 ### Host Control Agent Deployment (Eric)
-For each K8s node of a VPC (e.g. 3 nodes and 1 master in the sample VPC at section (6))
+For each K8s node of a VPC (e.g. 3 nodes and 1 master in the sample VPC at section II-6)
 1. Get the latest code on each K8s node and on the machine with kubectl setup:
     1. `git clone --recurse-submodules -j8 https://github.com/futurewei-cloud/alcor-control-agent.git ~/alcor-control-agent`
-2. Build the Control Agent each K8s node (all VPC nodes besides master). (may take 10-15mins to build the dependencies):
+2. Build a Control Agent on each K8s node. (may take 10-15mins to build the dependencies):
     1. `cd ~/alcor-control-agent/etc/k8s/images/scripts && sudo ./aca-node-init.sh`
 3. Start the Control Agent daemon set on the machine with kubectl setup:
     1. `cd ~/alcor-control-agent/etc/k8s && ./aca-cluster_init.sh`
