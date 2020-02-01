@@ -139,9 +139,9 @@ see [CNI plugin daemonset deployment](https://github.com/futurewei-cloud/mizar-m
 }
 ```
 
-# Testing and Monitoring 
+## IV. Testing and Monitoring 
 
-## Sanity Testing 
+### Sanity Testing 
 
 Show how to deploy two containers in the subnets and verify connectivity
 1. `kubectl run --image=nginx --replicas=3`
@@ -153,7 +153,7 @@ Show how to deploy two containers in the subnets and verify connectivity
    1. `kubectl exec curl ping ip-a`,
    2. `kubectl exec curl curl http://ip-b`
 
-## Netdata monitoring integration
+### Netdata monitoring integration
 
 1. Install helm https://helm.sh/docs/intro/install/
 2. Use netdata Helm chart for kubernetes deployments: https://github.com/netdata/helmchart
