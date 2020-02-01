@@ -1,4 +1,6 @@
 # Instructions to deploy a new Kubernetes cluster with Mizar-MP
+This Kubernetes cluster setup guide shows how to deploy Mizar MP Control Plane and Mizar Data Plane to a new Kubernetes cluster or an existing cluster for container network provisioning.
+
 ## I. System Requirement
 Before testing, the followings are required:
 * Ubuntu version: 18.04-Bionic recommended.
