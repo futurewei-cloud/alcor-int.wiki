@@ -44,7 +44,7 @@ Instruction web page: https://medium.com/containermind/how-to-create-a-kubernete
 
 ## III. Build and Deployment
 
-### Data Plane Deployment (Phu)
+### Data Plane Deployment
 To deploy Mizar simply do the following: 
 
 1. `kubectl apply -f https://raw.githubusercontent.com/futurewei-cloud/mizar/master/etc/k8s/kube-mizar.yaml`
@@ -52,7 +52,7 @@ To deploy Mizar simply do the following:
     1. `kubectl get pods -o wide --all-namespaces | grep transit | awk '{print $4}' `
     2. And verify that all statuses are "Running"
 
-### Host Control Agent Deployment (Eric)
+### Host Control Agent Deployment
 For each K8s node of a VPC (e.g. 3 nodes and 1 master in the sample VPC at section II-6)
 1. Get the latest code on each K8s node and on the machine with kubectl setup:
    * `git clone --recurse-submodules -j8 https://github.com/futurewei-cloud/alcor-control-agent.git ~/alcor-control-agent`
@@ -61,10 +61,10 @@ For each K8s node of a VPC (e.g. 3 nodes and 1 master in the sample VPC at secti
 3. Start the Control Agent daemon set on the machine with kubectl setup:
    * `cd ~/alcor-control-agent/etc/k8s && ./aca-cluster_init.sh`
 
-### Controller Deployment (Liguang)
+### Controller Deployment
 1. Download Alcor 
-    1. `git clone https://github.com/futurewei-cloud/alcor.git ~/alcor`
-    2. `cd ~/alcor`
+    1. `git clone https://github.com/futurewei-cloud/mizar-mp.git`
+    2. `cd ~/mizar-mp/AlcorController/`
     3. `git submodule update --init --recursive`
 2. Deploy Redis 
     1. `kubectl apply -f ./kubernetes/db/redis-deployment.yaml`
@@ -107,7 +107,7 @@ For each K8s node of a VPC (e.g. 3 nodes and 1 master in the sample VPC at secti
    2. `kubectl get svc -o wide`
    3. `kubectl get po -A`
 
-### CNI-plugin Deployment (Hong)
+### CNI-plugin Deployment
 #### Deploy as Kubernetes DaemonSet
 see [CNI plugin daemonset deployment](https://github.com/futurewei-cloud/mizar-mp/blob/master/Plugins/cniplugin/deploy/Deploy.md) for details.
 #### Manual Deployment from Source Code
