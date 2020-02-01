@@ -44,24 +44,24 @@ Instruction web page: https://medium.com/containermind/how-to-create-a-kubernete
 
 ## Build and Deployment
 
-### Data Plane Deployment
-To deploy Mizar simply do the following:
+### Data Plane Deployment (Phu)
+To deploy Mizar simply do the following: 
 
 1. `kubectl apply -f https://raw.githubusercontent.com/futurewei-cloud/mizar/master/etc/k8s/kube-mizar.yaml`
 2. To validate that the deployment is complete, run 
     1. `kubectl get pods -o wide --all-namespaces | grep transit | awk '{print $4}' `
     2. And verify that all statuses are "Running"
 
-### Host Control Agent Deployment
-
+### Host Control Agent Deployment (Eric)
+For each K8s node of a VPC (e.g. 3 nodes and 1 master in the sample VPC at section II-(6))
 1. Get the latest code on each K8s node and on the machine with kubectl setup:
     1. `git clone --recurse-submodules -j8 https://github.com/futurewei-cloud/alcor-control-agent.git ~/alcor-control-agent`
-2. Build the Control Agent each K8s node (may take 10-15mins to build the dependencies):
+2. Build the Control Agent each K8s node (all VPC nodes besides master). (may take 10-15mins to build the dependencies):
     1. `cd ~/alcor-control-agent/etc/k8s/images/scripts && sudo ./aca-node-init.sh`
 3. Start the Control Agent daemon set on the machine with kubectl setup:
     1. `cd ~/alcor-control-agent/etc/k8s && ./aca-cluster_init.sh`
 
-### Controller Deployment
+### Controller Deployment (Liguang)
 
 1. Download Alcor 
     1. `git clone https://github.com/futurewei-cloud/alcor.git ~/alcor`
@@ -108,7 +108,7 @@ To deploy Mizar simply do the following:
    2. `kubectl get svc -o wide`
    3. `kubectl get po -A`
 
-### CNI-plugin Deployment
+### CNI-plugin Deployment (Hong)
 #### Deploy as Kubernetes DaemonSet
 see [CNI plugin daemonset deployment](https://github.com/futurewei-cloud/mizar-mp/blob/master/Plugins/cniplugin/deploy/Deploy.md) for details.
 #### Manual Deployment from Source Code
@@ -143,9 +143,9 @@ export PATH=$PATH:/usr/local/go/bin
 }
 ```
 
-# Testing and Monitoring
+# Testing and Monitoring 
 
-## Sanity Testing 
+## IV. Sanity Testing 
 
 Show how to deploy two containers in the subnets and verify connectivity
 1. `kubectl run --image=nginx --replicas=3`
@@ -157,7 +157,7 @@ Show how to deploy two containers in the subnets and verify connectivity
    1. `kubectl exec curl ping ip-a`,
    2. `kubectl exec curl curl http://ip-b`
 
-## Netdata monitoring integration
+## V. Netdata monitoring integration
 
 1. Install helm https://helm.sh/docs/intro/install/
 2. Use netdata Helm chart for kubernetes deployments: https://github.com/netdata/helmchart
