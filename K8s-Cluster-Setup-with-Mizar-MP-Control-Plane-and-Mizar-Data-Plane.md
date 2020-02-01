@@ -53,7 +53,7 @@ To deploy Mizar simply do the following:
     2. And verify that all statuses are "Running"
 
 ### Host Control Agent Deployment (Eric)
-For each K8s node of a VPC (e.g. 3 nodes and 1 master in the sample VPC at section II-(6))
+For each K8s node of a VPC (e.g. 3 nodes and 1 master in the sample VPC at section (6))
 1. Get the latest code on each K8s node and on the machine with kubectl setup:
     1. `git clone --recurse-submodules -j8 https://github.com/futurewei-cloud/alcor-control-agent.git ~/alcor-control-agent`
 2. Build the Control Agent each K8s node (all VPC nodes besides master). (may take 10-15mins to build the dependencies):
@@ -62,7 +62,6 @@ For each K8s node of a VPC (e.g. 3 nodes and 1 master in the sample VPC at secti
     1. `cd ~/alcor-control-agent/etc/k8s && ./aca-cluster_init.sh`
 
 ### Controller Deployment (Liguang)
-
 1. Download Alcor 
     1. `git clone https://github.com/futurewei-cloud/alcor.git ~/alcor`
     2. `cd ~/alcor`
@@ -145,7 +144,7 @@ export PATH=$PATH:/usr/local/go/bin
 
 # Testing and Monitoring 
 
-## IV. Sanity Testing 
+## Sanity Testing 
 
 Show how to deploy two containers in the subnets and verify connectivity
 1. `kubectl run --image=nginx --replicas=3`
@@ -157,7 +156,7 @@ Show how to deploy two containers in the subnets and verify connectivity
    1. `kubectl exec curl ping ip-a`,
    2. `kubectl exec curl curl http://ip-b`
 
-## V. Netdata monitoring integration
+## Netdata monitoring integration
 
 1. Install helm https://helm.sh/docs/intro/install/
 2. Use netdata Helm chart for kubernetes deployments: https://github.com/netdata/helmchart
