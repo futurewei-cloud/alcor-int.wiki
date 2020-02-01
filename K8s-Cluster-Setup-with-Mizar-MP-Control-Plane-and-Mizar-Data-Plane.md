@@ -55,11 +55,11 @@ To deploy Mizar simply do the following:
 ### Host Control Agent Deployment (Eric)
 For each K8s node of a VPC (e.g. 3 nodes and 1 master in the sample VPC at section II-6)
 1. Get the latest code on each K8s node and on the machine with kubectl setup:
-   `git clone --recurse-submodules -j8 https://github.com/futurewei-cloud/alcor-control-agent.git ~/alcor-control-agent`
+   * `git clone --recurse-submodules -j8 https://github.com/futurewei-cloud/alcor-control-agent.git ~/alcor-control-agent`
 2. Build a Control Agent on each K8s node. (may take 10-15mins to build the dependencies):
-   `cd ~/alcor-control-agent/etc/k8s/images/scripts && sudo ./aca-node-init.sh`
+   * `cd ~/alcor-control-agent/etc/k8s/images/scripts && sudo ./aca-node-init.sh`
 3. Start the Control Agent daemon set on the machine with kubectl setup:
-   `cd ~/alcor-control-agent/etc/k8s && ./aca-cluster_init.sh`
+   * `cd ~/alcor-control-agent/etc/k8s && ./aca-cluster_init.sh`
 
 ### Controller Deployment (Liguang)
 1. Download Alcor 
@@ -111,20 +111,17 @@ For each K8s node of a VPC (e.g. 3 nodes and 1 master in the sample VPC at secti
 #### Deploy as Kubernetes DaemonSet
 see [CNI plugin daemonset deployment](https://github.com/futurewei-cloud/mizar-mp/blob/master/Plugins/cniplugin/deploy/Deploy.md) for details.
 #### Manual Deployment from Source Code
-You need golang for the build. go version 1.12.x verified & recommended. You can install version v1.12.6 from https://golang.org/doc/install
- ```bash
-wget https://dl.google.com/go/go1.12.16.linux-amd64.tar.gz
-sudo tar -C /usr/local -xzf go1.12.16.linux-amd64.tar.gz
-export PATH=$PATH:/usr/local/go/bin
-```
-
-1. Build cni plugin from source code, if have not done so before
+1. You need golang (go version 1.12.x verified & recommended) for the build. You can install version v1.12.6 from https://golang.org/doc/install.
+   1. `wget https://dl.google.com/go/go1.12.16.linux-amd64.tar.gz`
+   2. `sudo tar -C /usr/local -xzf go1.12.16.linux-amd64.tar.gz`
+   3. `export PATH=$PATH:/usr/local/go/bin`
+2. Build cni plugin from source code, if have not done so before
    1. `git clone https://github.com/futurewei-cloud/mizar-mp.git ~/mizar-mp`
    2. `cd ~/mizar-mp/Plugins/cniplugin/cmd`
    3. `go build -o mizarmp` 
-2. copy the built mizarmp binary to /opt/cni/bin/
+3. copy the built mizarmp binary to /opt/cni/bin/
    1. `sudo cp mizarmp /opt/cni/bin`
-3. put mizarmp.conf file under /etc/cni/net.d/, and remove any other files if any
+4. put mizarmp.conf file under /etc/cni/net.d/, and remove any other files if any
    <br/>assuming the alcor controller service URL is http://10.138.0.9:8080, and the host is registered as "ephost_0". 
    To find the URL, use the following command. External IP and port (maybe 8080) are the URL information. 
       
