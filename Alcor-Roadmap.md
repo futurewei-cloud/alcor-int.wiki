@@ -1,4 +1,7 @@
-## Open Source Items
+## Release 0.1 for Mizar-MP Open Source 
+> **Target date: 01/31/2020**
+
+> **Release: 0.1** 
 
 * E2E deployment pipeline
    - Deployment scripts (ACA/Mizar + kafka + mini controller)
@@ -8,15 +11,14 @@
   - License statements
   - Code coverage
 * Architecture design
-  - Key system flows
-  - Controller subsystem
   - Control agent subsystem (add architectural diagram)
   - Finalize communication protocol with Alkaid
   - API Design
-* Feature design
-  - Resource tagging framework
 
-## Post Open-Source Plan
+## Open-Source Plan for Alcor 1.0
+> **Tentative date: 12/31/2020**
+
+> **Release: 1.0** 
 
 * Controller services break-down
   - Management services (VPC manager, mac allocator, ip allocator, dns manager etc.)
@@ -38,6 +40,7 @@
   - Rescue path (more details)
   - Network monitoring (Prometheus + Grafana)
 * Feature design & development
+  - Resource tagging framework 
   - Deletion of VPC/Subnet/Endpoints
   - Security group
   - ACL
