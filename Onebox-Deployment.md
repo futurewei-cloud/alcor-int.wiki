@@ -9,26 +9,26 @@ Step by step deployment on clean ubuntu 16.04 physical machine
    1. cd ~/dev
    1. git clone --recurse-submodules https://github.com/futurewei-cloud/mizar-mp
    1. git submodule update --init --recursive
-   1. cd ~/dev/mizar-mp/alcor-control-agent/build
+   1. cd ~/dev/mizar-mp/AlcorControlAgent/build
    1. ./build.sh
 1. Install python3.6 if  running Ubuntu 16.04: https://www.tecmint.com/install-python-in-ubuntu/
 1. python3.6 -m pip install netaddr
 1. python3.6 -m pip install docker
-1. Run alcor-control-agent/mizar/kernelpatch.sh and reboot the OS as required
+1. Run AlcorControlAgent/mizar/kernelpatch.sh and reboot the OS as required
 
 ### Kafka Deployment
 Install and run this Kafka Docker image: https://hub.docker.com/r/spotify/kafka/
 1. docker pull spotify/kafka
 1. docker run -p 2181:2181 -p 9092:9092 --env ADVERTISED_HOST=`docker-machine ip \`docker-machine active\`` --env ADVERTISED_PORT=9092 spotify/kafka --name alcor-kafka
-Default port 9092 for Kafka was used, you can change to another port if needed, but you will need to change the Alcor configuration file under alcor/src/resources/application.properties
+Default port 9092 for Kafka was used, you can change to another port if needed, but you will need to change the Alcor configuration file under AlcorController/src/resources/application.properties
 
 ### Controller Deployment
-1. cd ~/dev/mizar-mp/controller (to be confirmed)
+1. cd ~/dev/mizar-mp/AlcorController
 1. ./scripts/build.sh
 1. ./scripts/deploy.sh
 
 ### Host Deployment
-1. cd ~/dev/mizar-mp/alcor-control-agent/test/e2e_tests
+1. cd ~/dev/mizar-mp/AlcorControlAgent/test/e2e_tests
 1. (optional) Modify the test code to change the number of host: vim test_aca_mizar.py
 (default is 10, change line 24 "n_aca_droplets" to the desired number between 1-100)
 1. Execute the host deployment script: python3.6 -W ignore -m unittest test_aca_mizar.py
@@ -38,8 +38,8 @@ Default port 9092 for Kafka was used, you can change to another port if needed, 
 ### Endpoint Creation and Dataplane Programming
 
 Call Alcor controller to program dataplane
-1. cd ~/dev/mizar-mp/controller (to be confirmed)
-2. ./scripts/sampeVpcTest.sh localhost 8080
+1. cd ~/dev/mizar-mp/AlcorController
+2. ./scripts/sampeVpcTest.sh localhost 8080 false
 
 ### Connectivity Testing
 1. docker exec -it ephost_0 /bin/bash
