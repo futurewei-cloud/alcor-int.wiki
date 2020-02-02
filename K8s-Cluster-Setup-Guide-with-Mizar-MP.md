@@ -58,15 +58,17 @@ To deploy Mizar simply do the following:
 For each K8s node of a VPC (e.g. 3 nodes and 1 master in the sample VPC at section II-6)
 1. Get the latest code on each K8s node and on the machine with kubectl setup:
    * `git clone --recurse-submodules -j8 https://github.com/futurewei-cloud/mizar-mp.git ~/mizar-mp`
-   * `cd ~/mizar-mp/AlcorControlAgent/`
    * `git submodule update --init --recursive`
 2. Build a Control Agent on each K8s node. (may take about 10mins to build the dependencies):
    * `cd ~/mizar-mp/AlcorControlAgent/etc/k8s/images/scripts && sudo ./aca-node-init.sh`
-3. Start the Control Agent daemon set on the machine with kubectl setup:
+
+On the machine with kubectl setup, clone the code and start the Control Agent daemon set:
+   * `git clone --recurse-submodules -j8 https://github.com/futurewei-cloud/mizar-mp.git ~/mizar-mp`
+   * `git submodule update --init --recursive`
    * `cd ~/mizar-mp/AlcorControlAgent/etc/k8s && ./aca-cluster_init.sh`
 
 ### Controller Deployment
-1. cd to Alcor 
+1. change directory to Alcor 
     1. `cd ~/mizar-mp/AlcorController/`
 2. Deploy Redis 
     1. `kubectl apply -f ./kubernetes/db/redis-deployment.yaml`
