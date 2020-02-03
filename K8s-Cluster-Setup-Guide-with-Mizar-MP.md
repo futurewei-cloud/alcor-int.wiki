@@ -112,12 +112,19 @@ On the machine with kubectl setup, clone the code and start the Control Agent da
    3. `kubectl get po -A`
 
 #### Sanity Test and Create default VPC/Subnet
-1. Get the controller service ip: `AlcorSvcIp=$(kubectl get svc | grep alcor | awk '{print $4}')`
-2. Confirm the controller is up: `curl ${AlcorSvcIp}:8080/actuator/health`
-3. Deploy a sample VPC with one subnet and one port: `./scripts/sampeVpcTest.sh $AlcorSvcIp 8080 false`
+1. Get the controller service ip: 
+   * `AlcorSvcIp=$(kubectl get svc | grep alcor | awk '{print $4}')`
+2. Confirm the controller is up: 
+   * `curl ${AlcorSvcIp}:8080/actuator/health`
+3. Deploy a sample VPC with one subnet and one port: 
+   * `./scripts/sampeVpcTest.sh $AlcorSvcIp 8080 false`
+
+
 ### CNI-plugin Deployment
+
 #### Deploy as Kubernetes DaemonSet
 see [CNI plugin daemonset deployment](https://github.com/futurewei-cloud/mizar-mp/blob/master/Plugins/cniplugin/deploy/Deploy.md) for details.
+
 #### Manual Deployment from Source Code
 1. You need golang (go version 1.12.x verified & recommended) for the build. You can install version v1.12.6 from https://golang.org/doc/install.
    1. `wget https://dl.google.com/go/go1.12.16.linux-amd64.tar.gz`
