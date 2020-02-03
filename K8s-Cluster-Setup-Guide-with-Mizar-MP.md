@@ -111,6 +111,10 @@ On the machine with kubectl setup, clone the code and start the Control Agent da
    2. `kubectl get svc -o wide`
    3. `kubectl get po -A`
 
+#### Sanity Test and Create default VPC/Subnet
+1. Get the controller service ip: `AlcorSvcIp=$(kubectl get svc | grep alcor | awk '{print $4}')`
+2. Confirm the controller is up: `curl ${AlcorSvcIp}:8080/actuator/health`
+3. Deploy a sample VPC with one subnet and one port: `./scripts/sampeVpcTest.sh $AlcorSvcIp 8080 false`
 ### CNI-plugin Deployment
 #### Deploy as Kubernetes DaemonSet
 see [CNI plugin daemonset deployment](https://github.com/futurewei-cloud/mizar-mp/blob/master/Plugins/cniplugin/deploy/Deploy.md) for details.
@@ -125,23 +129,22 @@ see [CNI plugin daemonset deployment](https://github.com/futurewei-cloud/mizar-m
    3. `go build -o mizarmp` 
 3. copy the built mizarmp binary to /opt/cni/bin/
    1. `sudo cp mizarmp /opt/cni/bin`
-4. put mizarmp.conf file under /etc/cni/net.d/, and remove any other files if any
-   <br/>assuming the alcor controller service URL is http://10.138.0.9:8080, and the host is registered as "ephost_0". 
-   To find the URL, use the following command. External IP and port (maybe 8080) are the URL information. 
-      
-   `kubectl get svc -o wide`
-   
-```json
-{
-  "cniVersion": "0.3.1",
-  "name": "mizarmp-test",
-  "type": "mizarmp",
-  "mpurl": "http://10.138.0.9:8080",
-  "subnet": "a87e0f87-a2d9-44ef-9194-9a62f178594e",
-  "project": "3dda2801-d675-4688-a63f-dcda8d327f50",
-  "hostId": "ephost_0"
-}
-```
+4. put mizarmp.conf file under /etc/cni/net.d/, and remove any other files if any. 
+   Two configurations related to Alcor Controller:
+   1. _mpurl_: This is the controller service URL, use `${AlcorSvcIp}:8080`
+   2. _hostId_: This is the host id. Use `kubectl get nodes -o wide | grep mizar | awk '{print $1}'` and find the matching id with current host
+   3. An example of mizarmp.conf: 
+   ```json
+   {
+     "cniVersion": "0.3.1",
+     "name": "mizarmp-test",
+     "type": "mizarmp",
+     "mpurl": "http://ab78f6402365042a9b60db57287e3bf3-1721552294.ca-central-1.elb.amazonaws.com:8080",
+     "subnet": "a87e0f87-a2d9-44ef-9194-9a62f178594e",
+     "project": "3dda2801-d675-4688-a63f-dcda8d327f50",
+     "hostId": "ip-172-20-38-125.ca-central-1.compute.internal"
+   }
+   ```
 
 ## IV. Testing and Monitoring 
 
