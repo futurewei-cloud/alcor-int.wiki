@@ -5,20 +5,18 @@
 
 > **Release link: https://github.com/futurewei-cloud/mizar-mp**
 
-* E2E deployment pipeline
-   - Deployment scripts (ACA/Mizar + kafka + mini controller)
-   - Detailed instructions
-* Controller onboarded to K8S
-* Code prepared for open source
-  - Code clean up 
-  - License statements
-  - Code coverage
-* Architecture design
-  - Control agent subsystem (add architectural diagram)
-  - Finalize communication protocol with Alkaid
-  - API Design
-* Monitoring
-  - NetData
+### List of Released Components: 
+1. Controller v0.1 Apha Release
+2. Control Agent v0.1 Apha Release
+3. Kubernetes Plugin for Mizar-MP v0.3.1 Release
+
+### Features:
+* MVP VPC features to manage Mizar data plane
+* Controller Batch API for throughput optimization
+* Novel goal state data model for controller-agent communication
+* Preliminary implmentation of Fast Path
+* Onebox development setup for control plane E2E
+* Integration with Kubernetes for container network provisioning
 
 ## Open-Source Plan for Alcor 1.0
 > **Tentative date: 12/31/2020**
