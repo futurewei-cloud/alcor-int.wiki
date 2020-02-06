@@ -71,7 +71,7 @@ On the machine with kubectl setup, clone the code and start the Control Agent da
    * `cd ~/mizar-mp/AlcorControlAgent/etc/k8s && ./aca-cluster_init.sh`
 
 ### Controller Deployment
-1. change directory to Alcor 
+1. On the machine with kubectl setup, change directory to Alcor 
     1. `cd ~/mizar-mp/AlcorController/`
 2. Deploy Redis 
     1. `kubectl apply -f ./kubernetes/db/redis-deployment.yaml`
@@ -172,9 +172,10 @@ Show how to deploy two containers in the subnets and verify connectivity
 
 ### Netdata monitoring integration
 
-1. Install helm https://helm.sh/docs/intro/install/
+1. On the machine with kubectl setup, install helm https://helm.sh/docs/intro/install/
 2. Use netdata Helm chart for kubernetes deployments: https://github.com/netdata/helmchart
-   1. `helm install ./netdata -g --set service.type=LoadBalancer`
+   1. `git clone https://github.com/netdata/helmchart ~/helmchart`
+   1. `helm install ~/helmchart -g --set service.type=LoadBalancer -f ~/mizar-mp/netdata/values.yaml`
 3. Access netdata dashboard by:
    1. `kubectl get services` to find the "EXTERNAL-IP" of "netdata" service
    2. Web browser URL: [EXTERNAL-IP of netdata]:19999
