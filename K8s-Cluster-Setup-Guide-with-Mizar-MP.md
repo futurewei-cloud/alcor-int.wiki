@@ -162,9 +162,7 @@ see [CNI plugin daemonset deployment](https://github.com/futurewei-cloud/mizar-m
 
 Show how to deploy two containers in the subnets and verify connectivity
 1. `kubectl run --image=nginx --replicas=3`
-2. `kubectl apply -f https://github.com/luksa/kubernetes-in-action/blob/master/Chapter08/curl.yaml` or
-
-   `kubectl apply -f curl.yaml`  //local file
+2. `kubectl apply -f https://raw.githubusercontent.com/luksa/kubernetes-in-action/master/Chapter08/curl.yaml`
 3. `kubectl get pod -o wide`
 4. assuming the nginx pods created have ip addr as ip-a & ip-b, respectively, run
    1. `kubectl exec curl ping ip-a`,
@@ -173,9 +171,9 @@ Show how to deploy two containers in the subnets and verify connectivity
 ### Netdata monitoring integration
 
 1. On the machine with kubectl setup, install helm https://helm.sh/docs/intro/install/
-2. Use netdata Helm chart for kubernetes deployments: https://github.com/netdata/helmchart
+2. Use Netdata Helm chart for kubernetes deployments: https://github.com/netdata/helmchart
    1. `git clone https://github.com/netdata/helmchart ~/helmchart`
-   1. `helm install ~/helmchart -g --set service.type=LoadBalancer -f ~/mizar-mp/netdata/values.yaml`
+   1. `helm install ~/helmchart -g --set service.type=LoadBalancer -f ~/mizar-mp/Netdata/values.yaml`
 3. Access netdata dashboard by:
    1. `kubectl get services` to find the "EXTERNAL-IP" of "netdata" service
    2. Web browser URL: [EXTERNAL-IP of netdata]:19999
