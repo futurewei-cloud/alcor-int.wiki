@@ -177,3 +177,4 @@ Show how to deploy two containers in the subnets and verify connectivity
 3. Access netdata dashboard by:
    1. `kubectl get services` to find the "EXTERNAL-IP" of "netdata" service
    2. Web browser URL: [EXTERNAL-IP of netdata]:19999
+Here is how it would look like: https://github.com/futurewei-cloud/mizar-mp/wiki/Monitoring:-Netdata
