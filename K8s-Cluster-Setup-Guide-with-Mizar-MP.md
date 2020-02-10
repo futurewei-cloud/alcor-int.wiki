@@ -83,7 +83,7 @@ On the machine with kubectl setup, clone the code and start the Control Agent da
     3. `sed -e "s/\${redis_host}/${RedisClusterIP}/" -e "s/\${redis_port}/${RedisPort}/" ./src/resources/application-k8s-template.properties > ./src/resources/application-k8s.properties`
 4. Update controller with latest host IP and Mac 
     1. `kubectl get node -o wide | grep mizar`
-    2. For each node with kernel-version containing mizar, update ./config/machine.json with its host IP (i.e. Internal-IP) and host mac (by ssh into the node and do `ifconfig eth0`, e.g., 
+    2. Update ./config/machine.json. To do it, for each node with kernel-version containing mizar, find its host IP (i.e. Internal-IP) and host mac (by ssh into the node and do `ifconfig eth0`, e.g., 
 `ssh -i ./kops ubuntu@54.237.195.41 -t sudo ip addr show eth0 | grep "ether\b" | awk '{print $2}'`.
 5. Build a docker container for controller and push to registry
      1. `./scripts/build.sh`
