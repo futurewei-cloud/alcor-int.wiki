@@ -6,7 +6,7 @@ Tested version:
 
 ## I. System Requirement
 Before testing, the followings are required:
-* (Pure Ubuntu, version: 18.04-Bionic) or (VirtualBox + Ubuntu, version: 18.04-Bionic) recommended. Ubuntu WSL on top of MS Windows is not working well with docker.  
+* (Pure Ubuntu, version: 18.04-Bionic) or (VirtualBox + Ubuntu, version: 18.04-Bionic) recommended. Ubuntu WSL on top of MS Windows is not recommended.  
 * VPC limit check per region – e.g.) 5 VPCs per a region in Futurewei’s current AWS environment.
 
 NOTE: To start deploy deployment on existing Kubernetes cluster, skip to "Build and Deployment" step.
