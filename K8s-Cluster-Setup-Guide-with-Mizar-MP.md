@@ -90,7 +90,7 @@ On the machine with kubectl setup, start the Control Agent DaemonSet:
                2. brew tap AdoptOpenJDK/openjdk
                3. mvn clean
                4. mvn compile
-               5. mvn install
+               5. mvn install -DskipTests
      2. `sed -e "s/\${DevEnv}/k8s/" -i Dockerfile`
           1. For Mac, the -i option doesn't work, so just replace ${DevEnv} to k8s manually in Dockerfile.
      3. `MyCtrlImage=<your docker id>/<Controller image name of your choice>`,  
