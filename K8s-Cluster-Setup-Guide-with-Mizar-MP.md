@@ -118,7 +118,7 @@ On the machine with kubectl setup, start the Control Agent DaemonSet:
 2. Confirm the controller is up: 
    * `curl ${AlcorSvcIp}:8080/actuator/health`
 3. Deploy a sample VPC with one subnet and one port: 
-   * `./scripts/sampeVpcTest.sh $AlcorSvcIp 8080 false`
+   * `./scripts/sampleVpcTest.sh $AlcorSvcIp 8080 false`
 
 
 ### CNI-plugin Deployment
