@@ -3,13 +3,15 @@ Step by step deployment on clean ubuntu 16.04 physical machine
 ## Build and Deployment
 
 ### Base machine setup
-1. Install git
+1. Install latest git version
+   1. add-apt-repository ppa:git-core/ppa
+   1. apt-get update
+   1. apt-get install git
 1. Install docker: https://docs.docker.com/install/linux/docker-ce/ubuntu/
 1. Clone and setup Alcor Control Agent + Mizar:
    1. cd ~/dev
    1. git clone --recurse-submodules https://github.com/futurewei-cloud/mizar-mp
-   1. git submodule update --init --recursive
-   1. cd ~/dev/mizar-mp/AlcorControlAgent
+   1. cd ~/dev/mizar-mp && git submodule update --init --recursive
    1. ./build/build.sh
 1. Install python3.6 if  running Ubuntu 16.04: https://www.tecmint.com/install-python-in-ubuntu/
 1. python3.6 -m pip install netaddr
