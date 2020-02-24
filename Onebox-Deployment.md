@@ -41,11 +41,12 @@ Default port 9092 for Kafka was used, you can change to another port if needed, 
 
 Call Alcor controller to program dataplane
 1. cd ~/dev/mizar-mp/AlcorController
-2. ./scripts/sampeVpcTest.sh localhost 8080 false
+2. ./scripts/sampleVpcTest.sh localhost 8080 false
+3. ./scripts/sampleEP2.sh localhost 8080 false
 
 ### Connectivity Testing
 1. docker exec -it ephost_0 /bin/bash
 2. (to look at Alcor Control Agent and Mizar logs) tail -f /var/log/syslog
-3. (using ping) ip netns exec vpc-ns-99d9d709-8478-4b46-9f3f-2206b1023fd3 ping 10.0.0.7
+3. (using ping) ip netns exec test_netw_ns ping 10.0.0.7
 4. (install and use fping) apt-get install fping
-5. ip netns exec vpc-ns-99d9d709-8478-4b46-9f3f-2206b1023fd3 fping -g 10.0.0.7 10.0.0.15
+5. ip netns exec test_netw_ns fping -g 10.0.0.7 10.0.0.15
