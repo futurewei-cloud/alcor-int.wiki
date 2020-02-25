@@ -10,9 +10,9 @@ Step by step deployment on clean ubuntu 16.04 physical machine
 1. Install docker: https://docs.docker.com/install/linux/docker-ce/ubuntu/
 1. Clone and setup Alcor Control Agent + Mizar:
    1. cd ~/dev
-   1. git clone --recurse-submodules https://github.com/futurewei-cloud/mizar-mp
+   1. git clone --recurse-submodules -j8 https://github.com/futurewei-cloud/mizar-mp
    1. cd ~/dev/mizar-mp && git submodule update --init --recursive
-   1. ./build/build.sh
+   1. ./build/aca_build.sh
 1. Install python3.6 if  running Ubuntu 16.04: https://www.tecmint.com/install-python-in-ubuntu/
 1. python3.6 -m pip install netaddr
 1. python3.6 -m pip install docker
