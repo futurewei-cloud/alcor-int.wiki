@@ -80,9 +80,19 @@ On the machine with kubectl setup, start the Control Agent DaemonSet:
     2. `RedisPort=$(kubectl get service redis-master -o jsonpath="{.spec.ports[*]['port']}")`
     3. `sed -e "s/\${redis_host}/${RedisClusterIP}/" -e "s/\${redis_port}/${RedisPort}/" ./src/resources/application-k8s-template.properties > ./src/resources/application-k8s.properties`
 4. Update controller with latest host IP and Mac 
+
+4.1 Method1 - manual update
+
     1. `kubectl get node -o wide | grep mizar`
-    2. Update ./config/machine.json. To do it, for each node with kernel-version containing mizar, find its host IP (i.e. Internal-IP) and host mac (by ssh into the node and do `ifconfig eth0`, e.g., 
-`ssh -i ./kops ubuntu@54.237.195.41 -t sudo ip addr show eth0 | grep "ether\b" | awk '{print $2}'`.
+    2. Update ./config/machine.json. 
+       To do it, for each node with kernel-version containing mizar, 
+       find its host IP (i.e. Internal-IP) and host mac (by ssh into the node and do `ifconfig eth0`, e.g., 
+       `ssh -i ./kops ubuntu@54.237.195.41 -t sudo ip addr show eth0 | grep "ether\b" | awk '{print $2}'`.
+4.2 Method2 - automatic update
+    If you wantto update automatically, please refer the following wiki page.
+[https://github.com/futurewei-cloud/mizar-mp/wiki/Creating-machine.json](https://github.com/futurewei-cloud/mizar-mp/wiki/Creating-machine.json)
+   
+
 5. Build a docker container for controller and push to registry
      1. `./scripts/build.sh`
          1. For Mac, run the corresponding commands instead, that is:
