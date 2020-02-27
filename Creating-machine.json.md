@@ -52,7 +52,9 @@ You can use techniques similar to those for setting credentials to set your defa
 Download the following files from GitGub:
     • AwsClient-1.0-SNAPSHOT-jar-with-dependencies.jar
     • machine_json.sh
-$>chmod +x machine_json.sh
-$>sudo ./machine_json.sh
-$>cat machine.json
+
+Run following commands
+    $>chmod +x machine_json.sh
+    $>sudo ./machine_json.sh
+    $>cat machine.json
 
