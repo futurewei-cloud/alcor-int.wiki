@@ -64,7 +64,7 @@ On Windows, use set :
       set AWS_REGION=your_aws_region,       Where your_aws_region is the desired AWS Region name. 
 
 ## 3. Setting the AWS Region
-Download the following files from GitGub:
+Download the following files from GitGub:mizar-mp/tools/jar_and_script/
 
     • AwsClient-1.0-SNAPSHOT-jar-with-dependencies.jar
     • machine_json.sh
