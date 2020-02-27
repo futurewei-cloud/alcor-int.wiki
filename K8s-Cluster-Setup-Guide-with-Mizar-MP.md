@@ -97,7 +97,7 @@ On the machine with kubectl setup, start the Control Agent DaemonSet:
 
   If you want to update automatically, please refer the following wiki page.
 
-  [https://github.com/futurewei-cloud/mizar-mp/wiki/Creating-machine.json](https://github.com/futurewei-cloud/mizar-mp/wiki/Creating-machine.json)
+  [creating machine.json](https://github.com/futurewei-cloud/mizar-mp/wiki/Creating-machine.json)
    
 
 5. Build a docker container for controller and push to registry
