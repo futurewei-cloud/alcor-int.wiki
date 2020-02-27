@@ -4,6 +4,7 @@ This wiki describes how to create machine.json file automatically when you build
 `https://docs.aws.amazon.com/sdk-for-java/v2/developer-guide/setup-credentials.html`
 
 Before starting, you need to prepare the following information:
+
     • AWS_ACCESS_KEY_ID &  AWS_SECRET_ACCESS_KEY
     • AWS EC2 instances and their region information
     • Java 1.8 or above
