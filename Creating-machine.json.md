@@ -64,14 +64,15 @@ On Windows, use set :
       set AWS_REGION=your_aws_region,       Where your_aws_region is the desired AWS Region name. 
 
 ## 3. Setting the AWS Region
-Download the following files from GitGub:mizar-mp/tools/jar_and_script/
 
-    • AwsClient-1.0-SNAPSHOT-jar-with-dependencies.jar
-    • machine_json.sh
+Move to AwsClient directory and Build a tool.
 
-Run following commands
+    • cd ~/mizar-mp/tools/AwsClient
+    • chmod +x ./scripts/*.sh
+    • ./scripts/build_tool.sh
 
-    $>chmod +x machine_json.sh
-    $>sudo ./machine_json.sh
+Run a tool.
+
+    $>./scriot/run_tool.sh
     $>cat machine.json
 
