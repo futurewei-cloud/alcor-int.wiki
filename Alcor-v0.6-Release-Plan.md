@@ -32,7 +32,7 @@
   - High-level design of OVS and ACA integration
   - Basic port programming with OVS (_AI: Eric_)
   - Design of a two-layer distributed DHCP component and v1 implementation (_AI: Eric/Nan W._)
-  - Design and implementation of L3 distributed routing (_AI: Eric/James_)
+  - Design and implementation of L3 distributed routing for inter-subnet VM to VM communication (_AI: Eric/James_)
 * Fundamental
   - Enable Ignite for all microservices
   - Add Code coverage report for Alcor controller repository
