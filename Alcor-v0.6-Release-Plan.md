@@ -29,7 +29,7 @@
   - Support service rollback when create/update operation fail
   - Cache layer supports setting of expire time
 * Alcor Control Agent Development & Design
-  - High-level design of OVA and ACA integration
+  - High-level design of OVS and ACA integration
   - Basic port programming with OVS (_AI: Eric_)
   - Design of a two-layer distributed DHCP component and v1 implementation (_AI: Eric/Nan W._)
   - Design and implementation of L3 distributed routing (_AI: Eric/James_)
