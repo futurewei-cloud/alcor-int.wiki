@@ -27,6 +27,7 @@
   - Add common async executor to AlcorLib
   - Add common microservice rest clients to AlcorWeb
   - Support service rollback when create/update operation fail
+  - Cache layer supports setting of expire time
 * Alcor Control Agent Development & Design
   - Design on integration with OVS and implementation
   - Design of a two-layer distributed DHCP component and implementation
@@ -35,6 +36,7 @@
   - Enable Ignite for all microservices
   - Add Code coverage report for Alcor controller repository
   - UT coverage improvement for existing microservices
+  - Add Ignite service mock in UTs
   - Standardize service pom and remove unused dependencies
   - Support Swagger API document and Swagger UI
   - Preliminary performance comparison with Neutron
