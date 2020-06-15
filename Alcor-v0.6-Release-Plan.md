@@ -31,7 +31,7 @@
 * Alcor Control Agent Development & Design
   - High-level design of OVA and ACA integration
   - Basic port programming with OVS (_AI: Eric_)
-  - Design and implementation of a two-layer distributed DHCP component (_AI: Eric/Nan W._)
+  - Design of a two-layer distributed DHCP component and v1 implementation (_AI: Eric/Nan W._)
   - Design and implementation of L3 distributed routing (_AI: Eric/James_)
 * Fundamental
   - Enable Ignite for all microservices
