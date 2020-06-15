@@ -1,0 +1,44 @@
+## Open-Source Plan for v0.6 Release
+> **Tentative date: 06/30/2020**
+
+> **Release: Alcor v0.6**
+
+> **Release link: TBD**
+
+* New MicroService design & development
+  - Virtual Mac Manager
+  - Subnet Manager
+  - Private IP Manager
+  - Port Manager
+  - Security Group Manager
+  - Elastic IP Manager
+  - Data Plane Manager
+  - Node Metadata Manager
+* Release of New APIs
+  - Subnet CURD
+  - Port CURD
+  - Security group and security group rule CURD
+  - Port & security group binding/unbinding
+  - Segment & segment range CURD
+  - IP availability & usage stat
+* Alcor Common Libraries
+  - Create common modules including AlcorLib, AlcorWeb, and AlcorSchema
+  - Ignite database usage improvement
+* Alcor Control Agent Development & Design
+  - Design on integration with OVS and implementation
+  - Design of a two-layer distributed DHCP component and implementation
+  - Design of L3 distributed routing and implementation
+* Fundamental
+  - Enable Ignite for all microservices
+  - Add Code coverage report for Alcor controller repository
+  - UT coverage improvement for existing microservices
+  - Standardize service pom and remove unused dependencies
+  - Support Swagger API document and Swagger UI
+  - Preliminary performance comparison with Neutron
+* Compatibility and Integration with OpenStack
+  - Integration with Nova
+  - Integration with Keystone
+  - Migration plan for existing Neutron clients 
+* Deployment and CI/CD
+  - Deploy controller with Kubernetes/Helm
+  - Enable CI/CD workflow for Alcor controller repository
