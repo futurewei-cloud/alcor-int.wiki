@@ -11,8 +11,8 @@
   - Private IP Manager
   - Port Manager
   - Security Group Manager
-  - Elastic IP Manager (pending)
-  - Data Plane Manager (pending)
+  - Elastic IP Manager (_AI: Wei Y._)
+  - Data Plane Manager (_AI: Xiaodong_)
   - Node Metadata Manager
 * Release of New APIs
   - Subnet CURD
@@ -20,7 +20,7 @@
   - Security group and security group rule CURD
   - Port & security group binding/unbinding
   - Segment & segment range CURD
-  - IP availability & usage stat (pending)
+  - IP availability & usage stat (_AI: Kevin_)
 * Alcor Common Libraries
   - Create common modules including AlcorLib, AlcorWeb, and AlcorSchema
   - Improve Ignite database/cache usage
@@ -30,9 +30,9 @@
   - Cache layer supports setting of expire time
 * Alcor Control Agent Development & Design
   - High-level design of OVA and ACA integration
-  - Basic port programming with OVS (pending)
-  - Design and implementation of a two-layer distributed DHCP component (pending)
-  - Design and implementation of L3 distributed routing (pending)
+  - Basic port programming with OVS (_AI: Eric_)
+  - Design and implementation of a two-layer distributed DHCP component (_AI: Eric/Nan W._)
+  - Design and implementation of L3 distributed routing (_AI: Eric/James_)
 * Fundamental
   - Enable Ignite for all microservices
   - Add Code coverage report for Alcor controller repository
@@ -40,11 +40,11 @@
   - Add Ignite service mock in UTs
   - Standardize service pom and remove unused dependencies
   - Support Swagger API document and Swagger UI
-  - Preliminary performance comparison with Neutron (pending)
+  - Preliminary performance comparison with Neutron (_AI: Liguang/Xiaodong/Kevin_)
 * Compatibility and Integration with OpenStack
-  - Integration with Nova (pending)
+  - Integration with Nova (_AI: Piaoping C._)
   - Support Authentication with OpenStack Keystone
   - Migration plan for existing Neutron clients 
 * Deployment and CI/CD
-  - Deploy controller with Kubernetes and Helm (pending)
+  - Deploy controller with Kubernetes and Helm (_AI: Kevin_)
   - Enable CI/CD workflow for Alcor controller repository
