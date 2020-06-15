@@ -16,14 +16,17 @@
   - Node Metadata Manager
 * Release of New APIs
   - Subnet CURD
-  - Port CURD
+  - Port CURD and bulk operation
   - Security group and security group rule CURD
   - Port & security group binding/unbinding
   - Segment & segment range CURD
   - IP availability & usage stat
 * Alcor Common Libraries
   - Create common modules including AlcorLib, AlcorWeb, and AlcorSchema
-  - Ignite database usage improvement
+  - Improve Ignite database/cache usage
+  - Add common async executor to AlcorLib
+  - Add common microservice rest clients to AlcorWeb
+  - Support service rollback when create/update operation fail
 * Alcor Control Agent Development & Design
   - Design on integration with OVS and implementation
   - Design of a two-layer distributed DHCP component and implementation
@@ -37,7 +40,7 @@
   - Preliminary performance comparison with Neutron
 * Compatibility and Integration with OpenStack
   - Integration with Nova
-  - Integration with Keystone
+  - Support Authentication with OpenStack Keystone
   - Migration plan for existing Neutron clients 
 * Deployment and CI/CD
   - Deploy controller with Kubernetes/Helm
