@@ -14,13 +14,13 @@ It gives an overview the k8s node status:
 ![](https://github.com/futurewei-cloud/alcor-int/blob/master/monitoring/netdata/3.netdata_node_overview.JPG)
 
 Click on Applications on the left sidebar then select AlcorController:
-![](https://github.com/futurewei-cloud/alcor-int/blob/master/Monitoring/netdata/4.netdata_AlcorController.JPG)
+![](https://github.com/futurewei-cloud/alcor-int/blob/master/monitoring/netdata/4.netdata_AlcorController.JPG)
 
 Click on Applications on the left sidebar then select AlcorControlAgent:
-![](https://github.com/futurewei-cloud/alcor-int/blob/master/Monitoring/netdata/5.netdata_AlcorControlAgent.JPG)
+![](https://github.com/futurewei-cloud/alcor-int/blob/master/monitoring/netdata/5.netdata_AlcorControlAgent.JPG)
 
 Click on kubelet on the left sidebar:
-![](https://github.com/futurewei-cloud/alcor-int/blob/master/Monitoring/netdata/6.netdata_kubelet.JPG)
+![](https://github.com/futurewei-cloud/alcor-int/blob/master/monitoring/netdata/6.netdata_kubelet.JPG)
 
 Click on a container on the left sidebar:
-![](https://github.com/futurewei-cloud/alcor-int/blob/master/Monitoring/netdata/7.netdata_container.JPG)
+![](https://github.com/futurewei-cloud/alcor-int/blob/master/monitoring/netdata/7.netdata_container.JPG)
