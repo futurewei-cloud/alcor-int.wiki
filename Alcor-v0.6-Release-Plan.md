@@ -11,8 +11,8 @@
   - Private IP Manager
   - Port Manager
   - Security Group Manager
-  - Elastic IP Manager (_AI: Wei Y._)
-  - Data Plane Manager (_AI: Xiaodong_)
+  - Elastic IP Manager
+  - Data Plane Manager
   - Node Metadata Manager
 * Release of New APIs
   - Subnet CURD
@@ -20,7 +20,6 @@
   - Security group and security group rule CURD
   - Port & security group binding/unbinding
   - Segment & segment range CURD
-  - IP availability & usage stat (_AI: Kevin_)
 * Alcor Common Libraries
   - Create common modules including AlcorLib, AlcorWeb, and AlcorSchema
   - Improve Ignite database/cache usage
@@ -30,9 +29,9 @@
   - Cache layer supports setting of expire time
 * Alcor Control Agent Development & Design
   - High-level design of OVS and ACA integration
-  - Basic port programming with OVS (_AI: Eric_)
+  - Basic port programming with OVS
   - Design of a two-layer distributed DHCP component and v1 implementation (_AI: Eric/Nan W._)
-  - Design and implementation of L3 distributed routing for inter-subnet VM to VM communication (_AI: Eric/James_)
+  - Design and implementation of L3 distributed routing for inter-subnet VM to VM communication
 * Fundamental
   - Enable Ignite for all microservices
   - Add Code coverage report for Alcor controller repository
@@ -40,11 +39,11 @@
   - Add Ignite service mock in UTs
   - Standardize service pom and remove unused dependencies
   - Support Swagger API document and Swagger UI
-  - Preliminary performance comparison with Neutron (_AI: Liguang/Xiaodong/Kevin_)
+  - Preliminary performance comparison with Neutron
 * Compatibility and Integration with OpenStack
-  - Integration with Nova (_AI: Piaoping C._)
+  - Integration with Nova
   - Support Authentication with OpenStack Keystone
   - Migration plan for existing Neutron clients 
 * Deployment and CI/CD
-  - Deploy controller with Kubernetes and Helm (_AI: Kevin_)
+  - Deploy controller with Kubernetes
   - Enable CI/CD workflow for Alcor controller repository
