@@ -1,5 +1,5 @@
 ## Open-Source Plan for v0.6 Release
-> **Tentative date: 06/30/2020**
+> **Tentative date: 08/11/2020**
 
 > **Release: Alcor v0.6**
 
