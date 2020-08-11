@@ -32,6 +32,7 @@
   - Basic port programming with OVS
   - Design of a two-layer distributed DHCP component and v1 implementation (_AI: Eric/Nan W._)
   - Design and implementation of L3 distributed routing for inter-subnet VM to VM communication
+* Preliminary performance comparison with Neutron
 * Fundamental
   - Enable Ignite for all microservices
   - Add Code coverage report for Alcor controller repository
@@ -39,11 +40,14 @@
   - Add Ignite service mock in UTs
   - Standardize service pom and remove unused dependencies
   - Support Swagger API document and Swagger UI
-  - Preliminary performance comparison with Neutron
 * Compatibility and Integration with OpenStack
   - Integration with Nova
   - Support Authentication with OpenStack Keystone
+  - Integration with Horizon UI 
+  - Compatible with OpenStack CLI
   - Migration plan for existing Neutron clients 
-* Deployment and CI/CD
+* Deployment, Monitoring and CI/CD
   - Deploy controller with Kubernetes
   - Enable CI/CD workflow for Alcor controller repository
+  - Alcor Monitoring with NetData
+* 30+ Bug fixes
