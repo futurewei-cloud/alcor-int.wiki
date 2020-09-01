@@ -13,6 +13,7 @@
   - Router CURD
   - Routing table and rules CURD
   - Route & router interface binding/unbinding
+  - Quota CURD
 * Alcor Client Development
   - Support vpc routing
 * Alcor Control Agent Development & Design
