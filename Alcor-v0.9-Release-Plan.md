@@ -16,6 +16,7 @@
   - Quota CURD
 * Alcor Client Design to Replace Nova Neutron Client
   - Support vpc and vpc routing
+  - Compatible with Neutron network and Neutron router
   - Implementation (stretch goal)
 * Alcor Control Agent Development & Design
   - Complete implementation of a two-layer distributed DHCP component
