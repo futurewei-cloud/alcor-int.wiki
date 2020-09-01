@@ -3,7 +3,7 @@
 
 > **Release: Alcor v0.8**
 
-> **Release link: TBD**
+> **Release link: https://github.com/futurewei-cloud/alcor/releases/tag/v0.8-alpha**
 
 * New MicroService design & development
   - Virtual Mac Manager
@@ -61,4 +61,4 @@
   - Alcor Monitoring with NetData
   - Enable CI/CD workflow for Alcor controller repository
   - Alcor Onebot setup for development and deployment
-* 30+ Bug fixes
+* Fix 30+ bugs
