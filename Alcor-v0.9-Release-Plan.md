@@ -7,7 +7,7 @@
 
 * New MicroService Design & Development
   - NACL Manager
-  - Quato Manager
+  - Quota Manager
   - Route Manager (support both Neutron network and VPC)
 * Release of New APIs
   - Router CURD
