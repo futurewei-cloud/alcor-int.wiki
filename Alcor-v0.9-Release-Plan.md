@@ -34,4 +34,5 @@
   - Istio
 * Deployment, Monitoring and CI/CD
   - Alcor Monitoring with Prometheus and Grafana
+  - OpenStack Exporter with Promotheus and Grafana
 * Fix bugs
