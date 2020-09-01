@@ -14,8 +14,9 @@
   - Routing table and rules CURD
   - Route & router interface binding/unbinding
   - Quota CURD
-* Alcor Client Design & Development
+* Alcor Client Design to Replace Nova Neutron Client
   - Support vpc and vpc routing
+  - Implementation (stretch goal)
 * Alcor Control Agent Development & Design
   - Complete implementation of a two-layer distributed DHCP component
   - Design and implementation of security group
