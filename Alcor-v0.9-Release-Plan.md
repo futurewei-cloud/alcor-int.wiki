@@ -14,8 +14,8 @@
   - Routing table and rules CURD
   - Route & router interface binding/unbinding
   - Quota CURD
-* Alcor Client Development
-  - Support vpc routing
+* Alcor Client Design & Development
+  - Support vpc and vpc routing
 * Alcor Control Agent Development & Design
   - Complete implementation of a two-layer distributed DHCP component
   - Design and implementation of security group
