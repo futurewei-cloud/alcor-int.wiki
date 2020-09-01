@@ -1,0 +1,34 @@
+## Open-Source Plan for v0.9 Release
+> **Tentative date: 09/30/2020**
+
+> **Release: Alcor v0.9**
+
+> **Release link: TBD**
+
+* New MicroService Design & Development
+  - NACL Manager
+  - Quato Manager
+  - Route Manager (support both Neutron network and VPC)
+* Release of New APIs
+  - Router CURD
+  - Routing table and rules CURD
+  - Route & router interface binding/unbinding
+* Alcor Client Development
+  - Support vpc routing
+* Alcor Control Agent Development & Design
+  - Complete implementation of a two-layer distributed DHCP component
+  - Design and implementation of security group
+  - Design of Elastic IP and SNAT on the host
+  - Design of NACL on the host (stretch goal)
+* E2E Integration
+  - DHCP programming
+  - Port L3 routing
+* Performance tuning and E2E performance test
+  - Focus on 100x throughput
+  - Scalability test framework of 1M simulated nodes
+* Fundamental
+  - API spec automation
+  - Istio
+* Deployment, Monitoring and CI/CD
+  - Alcor Monitoring with Prometheus and Grafana
+* Fix bugs
