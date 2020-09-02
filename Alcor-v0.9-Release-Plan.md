@@ -29,10 +29,11 @@
 * Performance tuning and E2E performance test
   - Focus on 100x throughput
   - Scalability test framework of 1M simulated nodes
+  - Performance profiling with OpenTracing/Jaeger
 * Fundamental
-  - API spec automation
   - Istio
+  - API spec automation (stretch goal)
 * Deployment, Monitoring and CI/CD
-  - Alcor Monitoring with Prometheus and Grafana
-  - OpenStack Exporter with Promotheus and Grafana
+  - Alcor Monitoring with Prometheus and Grafana (stretch goal)
+  - OpenStack Exporter with Promotheus and Grafana (stretch goal)
 * Fix bugs
