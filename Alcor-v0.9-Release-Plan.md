@@ -17,6 +17,7 @@
 * Alcor Control Agent Development & Design
   - Complete implementation of a distributed on-host DHCP component
   - Design of security group
+  - Support add-flow, del-flows, mod-flows, and dump-flows functions
 * E2E Integration
   - DHCP programming
   - Port L3 routing (Neutron Router)
