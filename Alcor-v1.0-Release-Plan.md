@@ -11,9 +11,9 @@
 * Release of New APIs
 * Alcor Common Libraries
 * Alcor Control Agent Design & Development - _Eric/James/Liguang_
-  - Discussion of SG on GW 
   - Design of Elastic IP and SNAT on the host
   - Design of NACL on the host
+  - Implementation of security group
 * Alcor Client Design to Replace Nova Neutron Client - _James_
   - Support vpc and vpc routing
   - Compatible with Neutron network and Neutron router
@@ -27,12 +27,13 @@
   - Remote SG egress (OVS=>GW=>OVS)
 * E2E Integration
   - L3 routing on VPC with subnet-level programming (AI:James/Kevin/Xiaodong)
-  - Security Group workflow and implementation  (AI: Eric/Piaoping)
+  - Security Group workflow and implementation  (AI: Eric/Kevin/Piaoping)
 * Preliminary performance comparison with Neutron
   - Focus on 100x throughput (AI:James/Kevin)
   - Scalability test framework of 1M simulated nodes (AI:Wei/Jianwei)
   - Performance profiling with OpenTracing/Jaeger (AI:James/TBD)
   - ACA performance profiling (AI:Eric/TBD)
+  - OVS performance profiling (AI:Xiaodong/Eric)
 * Compatibility and Integration with OpenStack
 * Zeta Support from Alcor (AI: Eric/Team)
   - Bucketized research with OVS
