@@ -6,29 +6,28 @@
 > **Release link: TBD**
 
 * New MicroService design & development
-  - Gateway Manager (integrated with Prod GW), AI: Liguang/Eric/James
-  - Node Health Monitor (stretch goal), AI: Xiaodong/TBD
+  - Gateway Manager integrated with Prod GW (AI: Liguang/Eric/James)
+  - Node Health Monitor (AI: Xiaodong/TBD)
 * Release of New APIs
 * Alcor Common Libraries
-* Alcor Control Agent Design & Development - _Eric/James/Liguang_
-  - Design of Elastic IP and SNAT on the host
-  - Design of NACL on the host
-  - Implementation of security group
-* Alcor Client Design to Replace Nova Neutron Client - _James_
+* Alcor Control Agent Design & Development
+  - Design of Elastic IP and SNAT on the host (AI: Eric/James/Liguang) 
+  - Design of NACL on the host (AI: Eric/TBD)
+  - Implementation of security group (AI: Piaoping)
+* Alcor Client Design to Replace Nova Neutron Client (AI: James/TBD)
   - Support vpc and vpc routing
   - Compatible with Neutron network and Neutron router
   - Implementation
 * Scalability Design 
-  - Dragonflow and OVN scalability investigation
-  - gRPC scalability report 
-  - MQ scalability design and implementation
-  - VPC slicing and on-demand programming (PubSub for remote SG)
-  - VxLan-GPE for remote SG ingress
-  - Remote SG egress (OVS=>GW=>OVS)
+  - gRPC scalability report (AI: Xiaodong)
+  - MQ scalability design and implementation (AI: Piaoping/Min/Luyao)
+  - VPC slicing and on-demand programming (PubSub for remote SG) (AI: Xuwei)
+  - VxLan-GPE for remote SG ingress (AI: TBD), pending for remote SG egress (OVS=>GW=>OVS) 
+  - Dragonflow and OVN scalability investigation (AI: Eric/Liguang)
 * E2E Integration
   - L3 routing on VPC with subnet-level programming (AI:James/Kevin/Xiaodong)
   - Security Group workflow and implementation  (AI: Eric/Kevin/Piaoping)
-* Preliminary performance comparison with Neutron
+* Preliminary performance & scalability comparison with Neutron
   - Focus on 100x throughput (AI:James/Kevin)
   - Scalability test framework of 1M simulated nodes (AI:Wei/Jianwei)
   - Performance profiling with OpenTracing/Jaeger (AI:James/TBD)
@@ -36,7 +35,7 @@
   - OVS performance profiling (AI:Xiaodong/Eric)
 * Compatibility and Integration with OpenStack
 * Zeta Support from Alcor (AI: Eric/Team)
-  - Bucketized research with OVS
+  - Bucketized research with OVS (AI: Gongming/Mingli)
   - Memory leaking
   - Raising warning level
   - Stretch goal: Zeta plugin on DPM (w/ dependency on Zeta Management APIs)
@@ -44,8 +43,8 @@
 * Security
 * Fundamental
   - Istio (AI: Kevin)
-  - API spec automation (stretch goal)
+  - Stretch goal: API spec automation (AI: TBD)
 * Deployment, Monitoring and CI/CD
-  - Alcor Monitoring with Prometheus and Grafana (AI: TBD)
-  - OpenStack Exporter with Promotheus and Grafana (AI: TBD)
+  - Alcor Monitoring with Prometheus and Grafana (AI: Eric/Xiaodong)
+  - OpenStack Exporter with Promotheus and Grafana (AI: James)
 * Fix bugs
