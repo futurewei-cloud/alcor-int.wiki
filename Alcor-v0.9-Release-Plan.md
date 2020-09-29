@@ -14,21 +14,30 @@
   - Routing table and rules CURD
   - Route & router interface binding/unbinding
   - Quota CURD
+* Alcor Control Agent Development & Design
+  - Complete implementation of a distributed on-host DHCP component
+  - Design of security group
+* E2E Integration
+  - DHCP programming
+  - Port L3 routing (Neutron Router)
+* Performance tuning and E2E performance test
+  - Focus on 100x throughput
+  - Scalability test framework of 1M simulated nodes
+  - Performance profiling with OpenTracing/Jaeger (in progress)
+* Fundamental
+  - Istio (in progress)
+* Fix bugs
+
+### Move to 11/30
 * Alcor Client Design to Replace Nova Neutron Client
   - Support vpc and vpc routing
   - Compatible with Neutron network and Neutron router
   - Implementation (stretch goal)
 * Alcor Control Agent Development & Design
-  - Complete implementation of a two-layer distributed DHCP component
-  - Design and implementation of security group
+  - Implementation of security group
   - Design of Elastic IP and SNAT on the host
   - Design of NACL on the host (stretch goal)
-* E2E Integration
-  - DHCP programming
-  - Port L3 routing
 * Performance tuning and E2E performance test
-  - Focus on 100x throughput
-  - Scalability test framework of 1M simulated nodes
   - Performance profiling with OpenTracing/Jaeger
 * Fundamental
   - Istio
@@ -36,4 +45,3 @@
 * Deployment, Monitoring and CI/CD
   - Alcor Monitoring with Prometheus and Grafana (stretch goal)
   - OpenStack Exporter with Promotheus and Grafana (stretch goal)
-* Fix bugs
