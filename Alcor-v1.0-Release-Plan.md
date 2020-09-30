@@ -33,17 +33,18 @@
 
 ### Alcor Performance & Scalability
 * Scalability Design & Improvement 
-  - gRPC scalability report (AI: Xiaodong)
   - DPM performance tuning (AI: Jianwei/Xiaodong)
   - VPC slicing and on-demand programming (PubSub for remote SG) (AI: Xuwei)
   - VxLan-GPE for remote SG ingress (AI: TBD), pending for remote SG egress (OVS=>GW=>OVS) 
   - Dragonflow and OVN scalability investigation (AI: Eric/Liguang)
 * Preliminary performance & scalability comparison with Neutron
   - Focus on 100x throughput (AI:James/Kevin)
-  - Scalability test framework of 1M simulated nodes (AI:Wei/Jianwei)
-  - Performance profiling with OpenTracing/Jaeger (AI:James/TBD)
-  - ACA performance profiling (AI:Eric/TBD)
-  - OVS performance profiling (AI:Xiaodong/Eric)
+  - Scalability test framework of 1M simulated nodes (AI: Wei/Jianwei)
+  - gRPC scalability report (AI: Jianwei/Xiaodong)
+  - MQ scalability report (AI: Wei/Jianwei)
+  - Performance profiling with OpenTracing/Jaeger (AI: James/TBD)
+  - ACA performance profiling (AI: Eric/TBD)
+  - OVS performance profiling (AI: Xiaodong/Eric)
 * Compatibility and Integration with OpenStack
 
 ### Alcor Fundamental
