@@ -17,18 +17,23 @@
   - Design of Elastic IP and SNAT on the host (AI: Eric/James/Liguang) 
   - Design of NACL on the host (AI: Eric/TBD)
   - Implementation of security group (AI: Piaoping)
+* MQ Scaling Path Design & Implementation
+  - MQ scalability design (AI: Piaoping/Liguang)
+  - Implementation of Pulsar DPM client (AI: Min/Piaoping) 
+  - Implementation of Pulsar ACA client (AI: Luyao/Piaoping)
 * Feature E2E Integration
   - L3 routing on VPC with subnet-level programming (AI:James/Kevin/Xiaodong)
   - Security Group workflow and implementation  (AI: Eric/Kevin/Piaoping)
+  - Enable MQ path (AI: Piaoping/Min/Luyao)
 * Alcor Client Design to Replace Nova Neutron Client (AI: James/TBD)
   - Support vpc and vpc routing
   - Compatible with Neutron network and Neutron router
   - Implementation
 
 ### Alcor Performance & Scalability
-* Scalability Design 
+* Scalability Design & Improvement 
   - gRPC scalability report (AI: Xiaodong)
-  - MQ scalability design and implementation (AI: Piaoping/Min/Luyao)
+  - DPM performance tuning (AI: Jianwei/Xiaodong)
   - VPC slicing and on-demand programming (PubSub for remote SG) (AI: Xuwei)
   - VxLan-GPE for remote SG ingress (AI: TBD), pending for remote SG egress (OVS=>GW=>OVS) 
   - Dragonflow and OVN scalability investigation (AI: Eric/Liguang)
