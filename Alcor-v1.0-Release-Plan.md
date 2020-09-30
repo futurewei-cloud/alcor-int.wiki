@@ -17,6 +17,7 @@
   - Design of Elastic IP and SNAT on the host (AI: Eric/James/Liguang) 
   - Design of NACL on the host (AI: Eric/TBD)
   - Implementation of security group (AI: Piaoping)
+  - On-demand ovs rule programming for L3 routing (AI: Jianwei)
 * MQ Scaling Path Design & Implementation
   - MQ scalability design (AI: Piaoping/Liguang)
   - Implementation of Pulsar DPM client (AI: Min/Piaoping) 
