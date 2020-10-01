@@ -58,7 +58,7 @@
   - Stretch goal： OpenStack Exporter with Promotheus and Grafana (AI: James)
 * Fix bugs
 
-### Integration with Zeta
+### Integration with Zeta (TBD)
 * Zeta Support from Alcor (AI: Eric/Team)
   - Bucketized research with OVS (AI: Gongming/Mingli/Eric)
   - Stretch goal: Zeta plugin on DPM (w/ dependency on Zeta Management APIs)
