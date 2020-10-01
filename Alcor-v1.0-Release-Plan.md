@@ -7,9 +7,9 @@
 
 ### New Features Development
 * New MicroService design & development
+  - New subnet programming path via Subnet Mgr (AI: Kevin/Piaoping/James)
   - Gateway Manager integrated with Prod GW (AI: Liguang/Eric/James)
   - Node Health Monitor (AI: Xiaodong/TBD)
-  - New subnet programming path via Subnet Mgr (AI: Kevin/Piaoping/James)
 * Alcor Control Agent Design & Development
   - Implementation of security group (AI: Eric/Piaoping)
   - Design of Elastic IP and SNAT on the host (AI: Eric/James/Liguang) 
