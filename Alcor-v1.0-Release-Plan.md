@@ -8,7 +8,6 @@
 ### New Features Development
 * New MicroService design & development
   - New subnet programming path via Subnet Mgr (AI: Kevin/Piaoping/James)
-  - Gateway Manager integrated with Prod GW (AI: Liguang/Eric/James)
   - Node Health Monitor (AI: Xiaodong/TBD)
 * Alcor Control Agent Design & Development
   - Implementation of security group (AI: Eric/Piaoping)
@@ -20,10 +19,11 @@
   - MQ scaling path scalability design (AI: Piaoping/Liguang)
   - Implementation of Pulsar DPM client (AI: Min/Piaoping) 
   - Implementation of Pulsar ACA client (AI: Luyao/Piaoping)
+  - Enable MQ scaling  path (AI: Piaoping/Min/Luyao)
+  - MQ performance test report (AI: Xuwei)
 * Feature E2E Integration
   - L3 routing on VPC with subnet-level programming (AI:James/Kevin/Xiaodong)
   - Security Group workflow and implementation  (AI: Eric/Kevin/Piaoping)
-  - Enable MQ scaling  path (AI: Piaoping/Min/Luyao)
 * Alcor Client Design to Replace Nova Neutron Client (AI: James/TBD)
   - Support vpc and vpc routing
   - Compatible with Neutron network and Neutron router
@@ -40,7 +40,6 @@
   - Scalability test framework (AI: Wei/Jianwei)
   - gRPC scalability report (AI: Jianwei/Xiaodong)
   - MQ scaling path scalability report (AI: Wei/Jianwei)
-  - MQ performance test report (AI: Xuwei)
   - ACA performance profiling (AI: Eric/TBD)
   - OVS performance profiling (AI: Xiaodong/Eric)
   - Port Manager performance profiling (AI: Piaoping)
