@@ -33,16 +33,17 @@
 * Scalability Design & Improvement 
   - DPM performance tuning (AI: Jianwei/Xiaodong)
   - VPC slicing and on-demand programming (PubSub for remote SG) (AI: Xuwei)
-  - VxLan-GPE for remote SG ingress (AI: TBD), pending on remote SG egress 
+  - VxLan-GPE for remote SG ingress (AI: Eric/Liguang), pending on remote SG egress 
   - Dragonflow and OVN scalability investigation (AI: Eric/Liguang)
 * Preliminary performance & scalability comparison with Neutron
   - Focus on 100x throughput (AI: James/Kevin)
   - Scalability test framework (AI: Wei/Jianwei)
   - gRPC scalability report (AI: Jianwei/Xiaodong)
-  - MQ scalability report (AI: Wei/Jianwei)
-  - Performance profiling with OpenTracing/Jaeger (AI: James/TBD)
+  - MQ scaling path scalability report (AI: Wei/Jianwei)
+  - MQ performance test report (AI: Xuwei)
   - ACA performance profiling (AI: Eric/TBD)
   - OVS performance profiling (AI: Xiaodong/Eric)
+  - Performance profiling with OpenTracing/Jaeger (AI: James/TBD)
 * Compatibility and Integration with OpenStack
 
 ### Alcor Fundamental
