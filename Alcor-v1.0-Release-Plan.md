@@ -16,7 +16,8 @@
   - Design of NACL on the host (AI: Eric/TBD)
   - On-demand ovs rule programming for L3 routing (AI: Jianwei/Eric)
 * MQ Scaling Path Design & Implementation
-  - MQ scalability design (AI: Piaoping/Liguang)
+  - MQ comparison report (AI: Xuwei)
+  - MQ scaling path scalability design (AI: Piaoping/Liguang)
   - Implementation of Pulsar DPM client (AI: Min/Piaoping) 
   - Implementation of Pulsar ACA client (AI: Luyao/Piaoping)
 * Feature E2E Integration
