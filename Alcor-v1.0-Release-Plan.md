@@ -31,7 +31,7 @@
 
 ### Alcor Performance & Scalability
 * Scalability Design & Improvement 
-  - DPM performance tuning (AI: Jianwei/Xiaodong)
+  - DPM performance tuning and refactor (AI: Jianwei/Xiaodong/Kevin)
   - VPC slicing and on-demand programming (PubSub for remote SG) (AI: Xuwei)
   - VxLan-GPE for remote SG ingress (AI: Eric/Liguang), pending on remote SG egress 
   - Dragonflow and OVN scalability investigation (AI: Eric/Liguang)
