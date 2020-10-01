@@ -43,6 +43,8 @@
   - MQ performance test report (AI: Xuwei)
   - ACA performance profiling (AI: Eric/TBD)
   - OVS performance profiling (AI: Xiaodong/Eric)
+  - Port Manager performance profiling (AI: Piaoping)
+  - Mac Manager performance profiling (AI: Jianwei)
   - Performance profiling with OpenTracing/Jaeger (AI: James/TBD)
 * Compatibility and Integration with OpenStack
 
