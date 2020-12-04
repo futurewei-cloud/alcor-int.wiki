@@ -14,6 +14,7 @@
   - Design of Elastic IP and SNAT on the host (AI: Eric/James/Liguang) 
   - Design of NACL on the host (AI: Eric/TBD)
   - On-demand ovs rule programming for L3 routing (AI: Jianwei/Eric)
+  - Port & Neighbor deletion support on host (AI: Eric)
 * MQ Scaling Path Design & Implementation
   - MQ performance comparison report (AI: Xuwei)
   - MQ scaling path scalability design (AI: Piaoping/Liguang)
@@ -56,8 +57,9 @@
   - Stretch goal： OpenStack Exporter with Promotheus and Grafana (AI: James)
 * Fix bugs
 
-### Integration with Zeta (TBD)
+### Integration with Zeta
 * Zeta Support from Alcor (AI: Eric/Team)
-  - Bucketized research with OVS (AI: Gongming/Mingli/Eric)
-  - Stretch goal: Zeta plugin on DPM (w/ dependency on Zeta Management APIs)
-  - Stretch goal: Host OVS and GW integration (w/ dependency on VxLan-GPE)
+  - High-level design on Alcor & Zeta integration (AI: Eric/James)
+  - Basic framework of Zeta support implemented in ACA （AI: Eric/Mingli) including Host OVS and GW integration
+  - ACA & Zeta test setup (in progress)
+  - Bucketized research with OVS and basic implementation (AI: Gongming/Mingli/Eric)
