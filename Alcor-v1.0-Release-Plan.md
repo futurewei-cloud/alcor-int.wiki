@@ -1,7 +1,7 @@
-## Open-Source Plan for v1.2 Release
+## Open-Source Plan for v1.0 Release
 > **Tentative date: 02/28/2021**
 
-> **Release: Alcor v1.2**
+> **Release: Alcor v1.0**
 
 > **Release link: TBD**
 
