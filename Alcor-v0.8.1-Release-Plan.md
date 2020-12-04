@@ -1,7 +1,7 @@
 ## Open-Source Plan for v0.9 Release
 > **Tentative date: 09/30/2020**
 
-> **Release: Alcor v0.9**
+> **Release: Alcor v0.8.1**
 
 > **Release link: TBD**
 
