@@ -12,6 +12,7 @@
     - Data Plane Manager v2.0 (on port creation)
 * Alcor Control Agent Design & Development
     - On-demand engine
+    - Refactor packet parser
 * Feature E2E Integration
     - On-demand workflow with test controller
     - Alcor integration with Zeta Gateway
