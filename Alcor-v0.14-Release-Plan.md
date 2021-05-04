@@ -34,7 +34,7 @@
 * Fix bugs (20+)
 
 
-### Move to 7/30 release 
+## Move to 7/30 release 
 ### New Features Development
 * New MicroService design & development
     - Data Plane Manager for GS v2.0
