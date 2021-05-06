@@ -22,13 +22,12 @@
 * Scalability Design & Improvement
     - Private IP Manager improvement with IP address replacement support
 * Message Queue scale path design
-* Preliminary performance & scalability comparison with Neutron
 * Compatibility and Integration with OpenStack
-    - Rally test framework
+    - Rally test framework enhancement with OSprofile
 
 
 ### Alcor Fundamental
-* Alcor DevOps and CI/CD
+* Alcor DevOps and CI/CD enhancement
     - One-box development environment setup scripts
     - Alcor busybox pingtest
     - Alcor Jenkins CI workflows
@@ -40,6 +39,8 @@
 * New MicroService design & development
     - Data Plane Manager for GS v2.0
 ### Alcor Fundamental
+* Performance & scalability comparison with Neutron
+* Deployment enhancement
     - Enable Horizontal Pod Autoscaler (HPA) for Alcor deployment
     - Enable Cluster Autoscaler (CA) for Alcor deployment
     - Alcor scale out/in performance by K-Bench
