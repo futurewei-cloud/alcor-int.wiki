@@ -23,7 +23,7 @@
     - Private IP Manager improvement with IP address replacement support
 * Message Queue scale path design
 * Compatibility and Integration with OpenStack
-    - Rally test framework enhancement with OSprofile
+    - Rally test framework enhancement with OSProfiler
 
 
 ### Alcor Fundamental
