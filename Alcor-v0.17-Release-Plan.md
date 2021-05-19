@@ -6,17 +6,19 @@
 > **Release link: TBD**
 
 ### New Features Development
-* New MicroService design & development
+- New MicroService design & development
     - Network Configuration Manager with GS reconciliation support
-    - Data Plane Manager 3.0 (incl. L2/L3 end-to-end)
-* Alcor Control Agent Design & Development
+    - Data Plane Manager 3.0 with GS 2.0 support (incl. L2/L3 end-to-end)
+    .
+- Alcor Control Agent Design & Development
     - ACA perf profiling for ovsdb channel and ACA/OVS interaction improvement
     - Prototyping a threading-model framework  
-    - ACA memory footprint investigation and optimization 
-* Feature E2E Integration
+    - ACA memory footprint investigation and optimization
+    .
+- Feature E2E Integration
     - Goal State reconciliation algorithm
-         -- NCM ground-truth collector
-         -- NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
+       - NCM ground-truth collector
+       - NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
     - Routing Rule Update for Neutron Router/Subnet (incl. ACA side)
 
 ### Alcor Performance & Scalability
@@ -27,6 +29,7 @@
 * Compatibility and Integration with OpenStack
     - Rally test framework enhancement with OSProfiler
     - Containerized ACA to replace Neutron-OpenvSwitch-agent container in kolla-ansible
+* Performance & scalability comparison with Neutron
 
 
 ### Alcor Fundamental
@@ -34,16 +37,3 @@
     - Support ACA build and deployment in Jenkins pipeline
     - Alcor busybox pingtest fix
 * Fix bugs
-
-
-## Move to 7/30 release 
-### New Features Development
-* New MicroService design & development
-    - Data Plane Manager for GS v2.0
-### Alcor Fundamental
-* Performance & scalability comparison with Neutron
-* Deployment enhancement
-    - Enable Horizontal Pod Autoscaler (HPA) for Alcor deployment
-    - Enable Cluster Autoscaler (CA) for Alcor deployment
-    - Alcor scale out/in performance by K-Bench
-    - Alcor inter-services communication performance by K-Bench
