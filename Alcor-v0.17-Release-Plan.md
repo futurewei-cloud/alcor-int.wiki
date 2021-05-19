@@ -8,7 +8,7 @@
 ### New Features Development
 - New MicroService design & development
     - Network Configuration Manager with GS reconciliation support
-    - Data Plane Manager 3.0 with GS 2.0 support (incl. L2/L3 end-to-end)
+    - Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end
     .
 - Alcor Control Agent Design & Development
     - ACA perf profiling for ovsdb channel and ACA/OVS interaction improvement
