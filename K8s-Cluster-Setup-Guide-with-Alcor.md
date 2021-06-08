@@ -1,5 +1,5 @@
-# Instructions to deploy a new Kubernetes cluster with Mizar-MP
-This Kubernetes cluster setup guide shows how to deploy Mizar MP Control Plane and Mizar Data Plane to a new Kubernetes cluster or an existing cluster for container network provisioning.
+# Instructions to deploy a new Kubernetes cluster with Alcor
+This Kubernetes cluster setup guide shows how to deploy Alcor (a.k.a. Mizar MP) Control Plane and Mizar Data Plane to a new Kubernetes cluster or an existing cluster for container network provisioning.
 
 Tested version:
 * mizar-mp:7e4d0c3 + mizar:856d5e9
