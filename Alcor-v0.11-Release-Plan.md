@@ -3,7 +3,7 @@
 
 > **Release: Alcor v0.11**
 
-> **Release link: TBD**
+> **Release link: Moved to v0.14 release**
 
 ### New Features Development
 * New MicroService design & development
