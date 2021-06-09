@@ -3,7 +3,7 @@
 
 > **Release: Alcor v0.14**
 
-> **Release link: TBD**
+> **Release link: https://github.com/futurewei-cloud/alcor/releases/tag/v0.14-alpha**
 
 ### New Features Development
 * New MicroService design & development
