@@ -20,27 +20,29 @@
     - [ ] ACA threading model to support high-concurrency
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * Alcor Control Agent refactor
+    - [ ] ACA perf profiling for ovsdb channel and ACA/OVS interaction improvement
     - [ ] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
     - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251)
+    - [ ] ACA memory footprint investigation and optimization (stretch goal)
 * VPC-based implementation for Message Queue scale path 
 * Scalability performance test framework for 100K nodes regions and 100K ports VPC
 
-### New Features Development
+### Alcor Fundamental
+* Alcor DevOps and CI/CD enhancement
+    - [ ] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
+    - [ ] Alcor busybox pingtest fix
+* Fix bugs
+    - [ ] [VPC mgr: /segments/createDefaultTable API creating default segment table for network takes too long](https://github.com/futurewei-cloud/alcor/issues/626)
+
+### New Features Development (stretch goal)
 - New MicroService design & development
     - Network Configuration Manager with GS reconciliation support
     - Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end
 - Alcor Control Agent Design & Development
-    - ACA perf profiling for ovsdb channel and ACA/OVS interaction improvement
     - Prototyping a threading-model framework  
-    - ACA memory footprint investigation and optimization
 - Feature E2E Integration
     - Goal State reconciliation algorithm
        - NCM ground-truth collector
        - NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
     - Routing Rule Update for Neutron Router/Subnet (incl. ACA side)
 
-### Alcor Fundamental
-* Alcor DevOps and CI/CD enhancement
-    - Support ACA build and deployment in Jenkins pipeline
-    - Alcor busybox pingtest fix
-* Fix bugs
