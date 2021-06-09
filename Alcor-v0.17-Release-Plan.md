@@ -6,13 +6,23 @@
 > **Release link: TBD**
 
 ### Alcor Performance & Scalability
-* Scalability Design & Improvement
-    - On-demand perf profiling with test controller
-    - Data plane perf test using Rally or other tools
+* [OpenStack Cross-Service Request-Level Profiling](https://github.com/futurewei-cloud/alcor/issues/631)
+    - [x] Set up OpenStack cluster with kolla-ansible, and enable OSProfiler and Rally
+    - [x] Set up Alcor Controller service with K8s
+    - [x] [Containerized ACA to replace Neutron-OpenvSwitch-agent container in kolla-ansible](https://github.com/futurewei-cloud/alcor/issues/630)
+    - [ ] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632)
+    - [ ] [Set up elasticsearch storage cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
+    - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
+* On-demand perf profiling with test controller
+    - [X] Latency measurement on on-demand E2E 
+    - [ ] NCM Database access optimization for goal state provisioning and on-demand requests
+    - [ ] NCM-ACA communication channel optimization with long-lived connection
+    - [ ] ACA threading model to support high-concurrency
+    - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
+* Alcor Control Agent refactor
+    - [ ] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
+    - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251)
 * VPC-based implementation for Message Queue scale path 
-* Compatibility and Integration with OpenStack
-    - Rally test framework enhancement with OSProfiler
-    - Containerized ACA to replace Neutron-OpenvSwitch-agent container in kolla-ansible
 * Scalability performance test framework for 100K nodes regions and 100K ports VPC
 
 ### New Features Development
