@@ -3,7 +3,7 @@
 
 > **Release: Alcor v0.9**
 
-> **Release link: TBD**
+> **Release link: Move to v0.10 release**
 
 * New MicroService Design & Development
   - NACL Manager
