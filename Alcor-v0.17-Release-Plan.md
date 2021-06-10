@@ -16,7 +16,7 @@
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E 
     - [ ] NCM Database access optimization for goal state provisioning and on-demand requests
-    - [ ] [NCM-ACA communication channel optimization with shared long-lived connection](https://github.com/futurewei-cloud/alcor/issues/638)
+    - [X] [NCM-ACA communication channel optimization with shared long-lived connection](https://github.com/futurewei-cloud/alcor/issues/638)
     - [ ] ACA threading model to support high-concurrency
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * Alcor Control Agent refactor
@@ -31,7 +31,7 @@
 ### Alcor Fundamental
 * Alcor DevOps and CI/CD enhancement
     - [ ] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
-    - [ ] Alcor busybox pingtest fix
+    - [X] Alcor busybox pingtest fix
 * Fix bugs
     - [ ] [VPC mgr: /segments/createDefaultTable API creating default segment table for network takes too long](https://github.com/futurewei-cloud/alcor/issues/626)
 
