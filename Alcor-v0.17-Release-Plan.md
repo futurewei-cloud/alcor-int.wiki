@@ -20,7 +20,7 @@
     - [X] [NCM-ACA communication channel optimization with shared long-lived connection](https://github.com/futurewei-cloud/alcor/issues/638)
     - [ ] ACA threading model to support high-concurrency
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
-* Alcor Control Agent refactor
+* [Alcor Control Agent major refactor for ultimate performance](https://github.com/futurewei-cloud/alcor/issues/639)
     - [ ] ACA perf profiling for ovsdb channel and ACA/OVS interaction improvement
     - [ ] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
     - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251)
