@@ -33,6 +33,7 @@
 * Alcor DevOps and CI/CD enhancement
     - [ ] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
     - [X] Alcor busybox pingtest fix
+    - [ ] Cover Alcor API GW in the busybox ping test
 * Fix bugs
     - [ ] [VPC mgr: /segments/createDefaultTable API creating default segment table for network takes too long](https://github.com/futurewei-cloud/alcor/issues/626)
 
