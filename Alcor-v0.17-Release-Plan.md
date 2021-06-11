@@ -12,6 +12,7 @@
     - [x] [Containerized ACA to replace Neutron-OpenvSwitch-agent container in kolla-ansible](https://github.com/futurewei-cloud/alcor/issues/630)
     - [ ] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632)
     - [ ] [Set up elasticsearch storage cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
+    - [ ] Upgrade Rally and OSProfiler version in Medina perf test cluster
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E 
