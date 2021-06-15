@@ -14,6 +14,8 @@
     - [ ] [Set up elasticsearch storage cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
     - [ ] Upgrade Rally and OSProfiler version in Medina perf test cluster
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
+    - [X] Service level tracing support
+    - [ ] Function level tracing support
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E 
     - [ ] NCM Database access optimization for goal state provisioning and on-demand requests
