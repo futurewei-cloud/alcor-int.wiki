@@ -6,6 +6,12 @@
 > **Release link: TBD**
 
 ### Alcor Performance & Scalability
+* Run performance and scalability test via Rally
+    - [ ] v0.17 perf test plane
+    - [ ] Consolidate Rally test script to run all test at once
+    - [ ] Run new Rally test create-and-list-routers for L3 testing
+    - [ ] Fix DPM v2.0 routing rule update codes
+    - [ ] Write new Rally tests for routing rule update  
 * [OpenStack Cross-Service Request-Level Profiling](https://github.com/futurewei-cloud/alcor/issues/631)
     - [x] Set up OpenStack cluster with kolla-ansible, and enable OSProfiler and Rally
     - [x] Set up Alcor Controller service with K8s
@@ -27,7 +33,6 @@
     - [ ] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
     - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251)
     - [ ] ACA memory footprint investigation and optimization (stretch goal)
-* Performance investigation for new Ignite feature watch list
 * VPC-based implementation for Message Queue scale path 
 * Scalability performance test framework for 100K nodes regions and 100K ports VPC
 
@@ -43,12 +48,13 @@
     - [X] [VPC mgr: /segments/createDefaultTable API creating default segment table for network takes too long](https://github.com/futurewei-cloud/alcor/issues/626)
 
 ### New Features Development (stretch goal)
-- New MicroService design & development
+* New MicroService design & development
     - Network Configuration Manager with GS reconciliation support
     - Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end
-- Alcor Control Agent Design & Development
+* Performance investigation for new Ignite feature watch list
+* Alcor Control Agent Design & Development
     - Prototyping a threading-model framework  
-- Feature E2E Integration
+* Feature E2E Integration
     - Goal State reconciliation algorithm
        - NCM ground-truth collector
        - NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
