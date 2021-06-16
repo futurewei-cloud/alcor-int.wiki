@@ -6,12 +6,6 @@
 > **Release link: TBD**
 
 ### Alcor Performance & Scalability
-* Run performance and scalability test via Rally
-    - [ ] v0.17 perf test plane
-    - [ ] Consolidate Rally test script to run all test at once
-    - [ ] Run new Rally test create-and-list-routers for L3 testing
-    - [ ] Fix DPM v2.0 routing rule update codes
-    - [ ] Write new Rally tests for routing rule update  
 * [OpenStack Cross-Service Request-Level Profiling](https://github.com/futurewei-cloud/alcor/issues/631)
     - [x] Set up OpenStack cluster with kolla-ansible, and enable OSProfiler and Rally
     - [x] Set up Alcor Controller service with K8s
@@ -33,6 +27,12 @@
     - [ ] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
     - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251)
     - [ ] ACA memory footprint investigation and optimization (stretch goal)
+* Run performance and scalability test via Rally
+    - [ ] v0.17 perf test plane
+    - [ ] Consolidate Rally test script to run all test at once
+    - [ ] Run new Rally test create-and-list-routers for L3 testing
+    - [ ] Fix DPM v2.0 routing rule update codes
+    - [ ] Write new Rally tests for routing rule update  
 * VPC-based implementation for Message Queue scale path 
 * Scalability performance test framework for 100K nodes regions and 100K ports VPC
 
