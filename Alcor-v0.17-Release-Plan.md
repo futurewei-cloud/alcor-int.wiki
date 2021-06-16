@@ -28,7 +28,7 @@
     - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251)
     - [ ] ACA memory footprint investigation and optimization (stretch goal)
 * Run performance and scalability test via Rally
-    - [ ] v0.17 perf test plane
+    - [ ] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
     - [ ] Consolidate Rally test script to run all test at once
     - [ ] Run new Rally test create-and-list-routers for L3 testing
     - [ ] Fix DPM v2.0 routing rule update codes
