@@ -33,7 +33,7 @@
     - [ ] Consolidate Rally test script to run all test at once
     - [ ] Run new Rally test create-and-list-routers for L3 testing
     - [ ] Fix DPM v2.0 routing rule update codes
-    - [ ] Write new Rally tests for routing rule update  
+    - [ ] Write new Rally plugin and test configuration for routing rule update  
 * VPC-based implementation for Message Queue scale path 
 * Scalability performance test framework for 100K nodes regions and 100K ports VPC
 
