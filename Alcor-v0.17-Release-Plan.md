@@ -21,6 +21,7 @@
     - [X] Latency measurement on on-demand E2E 
     - [ ] NCM Database access optimization for goal state provisioning and on-demand requests
     - [X] [NCM-ACA communication channel optimization with shared long-lived connection](https://github.com/futurewei-cloud/alcor/issues/638)
+    - [ ] [Comparing performance for synchronous and asynchronous gRPC servers on ACA](https://github.com/futurewei-cloud/alcor-control-agent/issues/253)
     - [ ] ACA threading model to support high-concurrency
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * [Alcor Control Agent major refactor for ultimate performance](https://github.com/futurewei-cloud/alcor/issues/639)
