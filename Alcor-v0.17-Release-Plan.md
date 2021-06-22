@@ -16,6 +16,7 @@
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
     - [X] Service level tracing support
     - [ ] Function level tracing support
+    - [ ] OSProfiler to Jaeger trace convertor 
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E 
     - [ ] NCM Database access optimization for goal state provisioning and on-demand requests
