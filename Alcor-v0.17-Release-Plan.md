@@ -14,9 +14,19 @@
     - [ ] [Set up elasticsearch storage cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
     - [ ] Upgrade Rally and OSProfiler version in Medina perf test cluster
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
-    - [X] Service level tracing support
-    - [ ] Function level tracing support
+        - [X] Service level tracing support
+        - [ ] Function level tracing support
     - [ ] OSProfiler to Jaeger trace convertor 
+* Run Alcor performance test via Rally
+    - [ ] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
+    - [ ] Routing rule update scenario E2E fix
+       - [ ] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624) (__Under Testing!__)
+       - [ ] Fix DPM v2.0 codes on routing rule update
+    - [ ] Fix existing Rally test cases and Alcor bugs
+        - [ ] Router-related resource cleanup issue
+    - [ ] Run new Rally test create-and-list-routers for L3 testing
+    - [ ] Consolidate Rally test script to run all test at once
+    - [ ] Write new Rally plugin and test configuration for routing rule update
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E 
     - [ ] NCM Database access optimization for goal state provisioning and on-demand requests
@@ -30,13 +40,6 @@
     - [ ] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
     - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251)
     - [ ] ACA memory footprint investigation and optimization (stretch goal)
-* Run performance and scalability test via Rally
-    - [ ] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
-    - [ ] Fix existing Rally test cases and Alcor bugs
-    - [ ] Consolidate Rally test script to run all test at once
-    - [ ] Run new Rally test create-and-list-routers for L3 testing
-    - [ ] Fix DPM v2.0 routing rule update codes
-    - [ ] Write new Rally plugin and test configuration for routing rule update  
 * VPC-based implementation for Message Queue scale path 
 * Scalability performance test framework for 100K nodes regions and 100K ports VPC
 
@@ -46,7 +49,7 @@
     - [X] Alcor busybox pingtest script fix and enhancement to support all existing E2E scenarios. 
     - [X] Cover Alcor API GW in the busybox ping test
 * Alcor autoscaling support
-    - [ ] [Enable Horizontal Pod Autoscaler (HPA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/635)
+    - [ ] [Enable Horizontal Pod Autoscaler (HPA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/635) (__Under Testing!__)
     - [ ] [Enable Cluster Autoscaler (CA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/636)
 * Fix bugs
     - [X] [VPC mgr: /segments/createDefaultTable API creating default segment table for network takes too long](https://github.com/futurewei-cloud/alcor/issues/626)
