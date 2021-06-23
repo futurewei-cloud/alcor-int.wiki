@@ -22,6 +22,8 @@
     - [ ] Routing rule update scenario E2E fix
        - [ ] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624) (__Under Testing!__)
        - [ ] Fix DPM v2.0 codes on routing rule update
+       - [ ] [Add a flag to getOrCreateVpcRouter to allow customize router creation](https://github.com/futurewei-cloud/alcor/issues/646)
+       - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647) 
     - [ ] Fix existing Rally test cases and Alcor bugs
         - [ ] Router-related resource cleanup issue
     - [ ] Run new Rally test create-and-list-routers for L3 testing
