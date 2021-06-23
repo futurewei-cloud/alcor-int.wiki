@@ -23,7 +23,8 @@
        - [ ] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624) (__Under Testing!__)
        - [ ] Fix DPM v2.0 codes on routing rule update
        - [ ] [Add a flag to getOrCreateVpcRouter to allow customize router creation](https://github.com/futurewei-cloud/alcor/issues/646)
-       - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647) 
+       - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647)
+       - [ ] [Allow to delete subnet w/o a gateway port](https://github.com/futurewei-cloud/alcor/issues/648)
     - [ ] Fix existing Rally test cases and Alcor bugs
         - [ ] Router-related resource cleanup issue
     - [ ] Run new Rally test create-and-list-routers for L3 testing
