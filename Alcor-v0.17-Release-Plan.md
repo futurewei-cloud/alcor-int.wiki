@@ -18,13 +18,13 @@
         - [ ] Function level tracing support
     - [ ] OSProfiler to Jaeger trace convertor 
 * Run Alcor performance test via Rally
-    - [ ] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
+    - [ ] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643) (__Reviewed!__)
     - [ ] Routing rule update scenario E2E fix
        - [ ] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624) (__Under Testing!__)
-       - [ ] Fix DPM v2.0 codes on routing rule update
-       - [ ] [Add a flag to getOrCreateVpcRouter to allow customize router creation](https://github.com/futurewei-cloud/alcor/issues/646)
-       - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647)
-       - [ ] [Allow to delete subnet w/o a gateway port](https://github.com/futurewei-cloud/alcor/issues/648)
+       - [ ] Fix DPM v2.0 codes on routing rule update (__Local test done, E2E test ongoing!__)
+       - [ ] [Add a flag to getOrCreateVpcRouter to allow customize router creation](https://github.com/futurewei-cloud/alcor/issues/646) (__Reviewed!__)
+       - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647) (__Reviewed!__)
+       - [ ] [Allow to delete subnet w/o a gateway port](https://github.com/futurewei-cloud/alcor/issues/648) (__Reviewed!__)
     - [ ] Fix existing Rally test cases and Alcor bugs
         - [ ] Router-related resource cleanup issue
     - [ ] Run new Rally test create-and-list-routers for L3 testing
