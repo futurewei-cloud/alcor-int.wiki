@@ -7,29 +7,31 @@
 
 ### Alcor Performance & Scalability
 * [OpenStack Cross-Service Request-Level Profiling](https://github.com/futurewei-cloud/alcor/issues/631)
-    - [x] Set up OpenStack cluster with kolla-ansible, and enable OSProfiler and Rally
-    - [x] Set up Alcor Controller service with K8s
-    - [x] [Containerized ACA to replace Neutron-OpenvSwitch-agent container in kolla-ansible](https://github.com/futurewei-cloud/alcor/issues/630)
-    - [ ] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632)
-    - [ ] [Set up elasticsearch storage cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
-    - [ ] Upgrade Rally and OSProfiler version in Medina perf test cluster
+    - [ ] Environment Setup
+        - [x] Set up OpenStack cluster with kolla-ansible, and enable OSProfiler and Rally
+        - [x] Set up Alcor Controller service with K8s
+        - [ ] [Set up elasticsearch storage cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
+        - [ ] Upgrade Rally and OSProfiler version in Medina perf test cluster.
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
         - [X] Service level tracing support
         - [ ] Function level tracing support
-    - [ ] OSProfiler to Jaeger trace convertor 
+    - [ ] Tool and script development
+        - [x] [Containerized ACA to replace Neutron-OpenvSwitch-agent container in kolla-ansible](https://github.com/futurewei-cloud/alcor/issues/630)
+        - [ ] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632)
+        - [ ] OSProfiler to Jaeger trace convertor 
 * Run Alcor performance test via Rally
     - [ ] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643) (__Reviewed!__)
-    - [ ] Routing rule update scenario E2E fix
+    - [ ] Routing rule update new scenario E2E
        - [ ] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624) (__Under Testing!__)
        - [ ] Fix DPM v2.0 codes on routing rule update (__Local test done, E2E test ongoing!__)
+       - [ ] Run new Rally test create-and-list-routers for L3 testing
+       - [ ] Write new Rally plugin and test configuration for routing rule update
+    - [ ] Fix existing Rally test cases and Alcor bugs
+        - [ ] Router-related resource cleanup issue
        - [ ] [Add a flag to getOrCreateVpcRouter to allow customize router creation](https://github.com/futurewei-cloud/alcor/issues/646) (__Reviewed!__)
        - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647) (__Reviewed!__)
        - [ ] [Allow to delete subnet w/o a gateway port](https://github.com/futurewei-cloud/alcor/issues/648) (__Reviewed!__)
-    - [ ] Fix existing Rally test cases and Alcor bugs
-        - [ ] Router-related resource cleanup issue
-    - [ ] Run new Rally test create-and-list-routers for L3 testing
     - [ ] Consolidate Rally test script to run all test at once
-    - [ ] Write new Rally plugin and test configuration for routing rule update
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E 
     - [ ] NCM Database access optimization for goal state provisioning and on-demand requests
