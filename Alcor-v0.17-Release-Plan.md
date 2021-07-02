@@ -14,7 +14,8 @@
         - [ ] Upgrade Rally and OSProfiler version in Medina perf test cluster.
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
         - [X] Service level tracing support
-        - [ ] Function level tracing support
+        - [X] Function level tracing support
+        - [ ] Pass trace from PM to DPM 
     - [ ] Tool and script development
         - [x] [Containerized ACA to replace Neutron-OpenvSwitch-agent container in kolla-ansible](https://github.com/futurewei-cloud/alcor/issues/630)
         - [ ] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632)
@@ -73,3 +74,5 @@
        - NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
     - Routing Rule Update for Neutron Router/Subnet (incl. ACA side)
 
+### Nice to have 
+* [Rest Documents](https://github.com/futurewei-cloud/alcor/pull/177) 
