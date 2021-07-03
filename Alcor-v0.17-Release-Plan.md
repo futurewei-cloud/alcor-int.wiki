@@ -13,7 +13,7 @@
         - [ ] [Set up elasticsearch storage cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
         - [ ] Upgrade Rally and OSProfiler version in Medina perf test cluster.
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
-        - [X] Service level tracing support
+        - [X] [Service level tracing support](https://github.com/futurewei-cloud/alcor/pull/651)
         - [X] Function level tracing support
         - [ ] Pass trace from PM to DPM 
     - [ ] Tool and script development
@@ -33,6 +33,7 @@
        - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647) (__Reviewed!__)
        - [ ] [Allow to delete subnet w/o a gateway port](https://github.com/futurewei-cloud/alcor/issues/648) (__Reviewed!__)
        - [ ] [Separate RM getOrCreateSubnetRouteTable into two APIs and consolidate POST with createNeutronSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647)
+       - [X] [Remove DB transaction for a single cache operation in RM](https://github.com/futurewei-cloud/alcor/pull/658)
     - [ ] Consolidate Rally test script to run all test at once
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E
