@@ -35,10 +35,14 @@
        - [ ] [Separate RM getOrCreateSubnetRouteTable into two APIs and consolidate POST with createNeutronSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647)
     - [ ] Consolidate Rally test script to run all test at once
 * On-demand perf profiling with test controller
-    - [X] Latency measurement on on-demand E2E 
-    - [ ] NCM Database access optimization for goal state provisioning and on-demand requests
-    - [X] [NCM-ACA communication channel optimization with shared long-lived connection](https://github.com/futurewei-cloud/alcor/issues/638)
-    - [ ] [Comparing performance for synchronous and asynchronous gRPC servers on ACA](https://github.com/futurewei-cloud/alcor-control-agent/issues/253)
+    - [X] Latency measurement on on-demand E2E
+    - [ ] Ignite R/W optimization
+       - [ ] NCM to Ignite profiling and latency data collection for both goal state provisioning and on-demand requests
+       - [X] [NCM cache write optimization](https://github.com/futurewei-cloud/alcor/pull/659)
+       - [ ] Batch cache write
+    - [X] [NCM-ACA communication channel optimization](https://github.com/futurewei-cloud/alcor/issues/638)
+       - [X] [gRPC channel/stub pool and keepalive for channels](https://github.com/futurewei-cloud/alcor/pull/637)
+       - [ ] [Comparing performance for synchronous and asynchronous gRPC servers on ACA](https://github.com/futurewei-cloud/alcor-control-agent/issues/253)
     - [ ] ACA threading model to support high-concurrency
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * [Alcor Control Agent major refactor for ultimate performance](https://github.com/futurewei-cloud/alcor/issues/639)
