@@ -21,7 +21,7 @@
         - [ ] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632)
         - [ ] OSProfiler to Jaeger trace convertor 
 * Run Alcor performance test via Rally
-    - [ ] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643) (__Reviewed!__)
+    - [X] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643) (__Reviewed!__)
     - [ ] Routing rule update new scenario E2E
        - [ ] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624) (__Under Testing!__)
        - [ ] Fix DPM v2.0 codes on routing rule update (__Local test done, E2E test ongoing!__)
