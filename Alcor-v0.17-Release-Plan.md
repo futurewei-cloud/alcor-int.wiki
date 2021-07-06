@@ -10,7 +10,8 @@
     - [ ] Environment Setup
         - [x] Set up OpenStack cluster with kolla-ansible, and enable OSProfiler and Rally
         - [x] Set up Alcor Controller service with K8s
-        - [ ] [Set up elasticsearch storage cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
+        - [ ] [Set up ElasticSearch search and analytics cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
+        - [ ] [Set up portworx storage cluster](https://portworx.com/)
         - [ ] Upgrade Rally and OSProfiler version in Medina perf test cluster.
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
         - [X] [Service level tracing support](https://github.com/futurewei-cloud/alcor/pull/651)
@@ -19,7 +20,7 @@
     - [ ] Tool and script development
         - [x] [Containerized ACA to replace Neutron-OpenvSwitch-agent container in kolla-ansible](https://github.com/futurewei-cloud/alcor/issues/630)
         - [ ] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632)
-        - [ ] OSProfiler to Jaeger trace convertor 
+        - [ ] OSProfiler to Jaeger trace convertor
 * Run Alcor performance test via Rally
     - [X] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643) (__Reviewed!__)
     - [ ] Routing rule update new scenario E2E
