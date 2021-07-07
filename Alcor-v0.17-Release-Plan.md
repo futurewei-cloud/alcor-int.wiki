@@ -30,10 +30,10 @@
        - [ ] Write new Rally plugin and test configuration for routing rule update
     - [ ] Fix existing Rally test cases and Alcor bugs
         - [ ] Router-related resource cleanup issue
-       - [ ] [Add a flag to getOrCreateVpcRouter to allow customize router creation](https://github.com/futurewei-cloud/alcor/issues/646) (__Reviewed!__)
+       - [X] [Issue 646: Add a flag to getOrCreateVpcRouter to allow customize router creation](https://github.com/futurewei-cloud/alcor/issues/646)
        - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647) (__Reviewed!__)
        - [ ] [Allow to delete subnet w/o a gateway port](https://github.com/futurewei-cloud/alcor/issues/648) (__Reviewed!__)
-       - [ ] [Separate RM getOrCreateSubnetRouteTable into two APIs and consolidate POST with createNeutronSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647)
+       - [X] [Issue 654: Separate RM getOrCreateSubnetRouteTable into two APIs and consolidate POST with createNeutronSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647)
        - [X] [Remove DB transaction for a single cache operation in RM](https://github.com/futurewei-cloud/alcor/pull/658)
     - [ ] Consolidate Rally test script to run all test at once
 * On-demand perf profiling with test controller
