@@ -22,10 +22,11 @@
         - [ ] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632)
         - [ ] OSProfiler to Jaeger trace convertor
 * Run Alcor performance test via Rally
-    - [X] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643) (__Reviewed!__)
+    - [X] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
     - [ ] Routing rule update new scenario E2E
-       - [ ] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624) (__Under Testing!__)
-       - [ ] Fix DPM v2.0 codes on routing rule update (__Local test done, E2E test ongoing!__)
+       - [X] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624)
+       - [ ] Fix DPM v2.0 codes on routing rule update (__Tested!__)
+       - [ ] Support OVS programming of routing rules in ACA
        - [ ] Run new Rally test create-and-list-routers for L3 testing
        - [ ] Write new Rally plugin and test configuration for routing rule update
     - [ ] Fix existing Rally test cases and Alcor bugs
@@ -34,6 +35,7 @@
        - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647) (__Reviewed!__)
        - [ ] [Allow to delete subnet w/o a gateway port](https://github.com/futurewei-cloud/alcor/issues/648) (__Reviewed!__)
        - [X] [Issue 654: Separate RM getOrCreateSubnetRouteTable into two APIs and consolidate POST with createNeutronSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647)
+       - [ ] [Issue 662: Fix race condition in subnet deletion API](https://github.com/futurewei-cloud/alcor/issues/662)
        - [X] [Remove DB transaction for a single cache operation in RM](https://github.com/futurewei-cloud/alcor/pull/658)
     - [ ] Consolidate Rally test script to run all test at once
 * On-demand perf profiling with test controller
