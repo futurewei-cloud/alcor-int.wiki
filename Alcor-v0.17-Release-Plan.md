@@ -33,7 +33,7 @@
         - [ ] Router-related resource cleanup issue
        - [X] [Issue 646: Add a flag to getOrCreateVpcRouter to allow customize router creation](https://github.com/futurewei-cloud/alcor/issues/646)
        - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647) (__Reviewed!__)
-       - [ ] [Allow to delete subnet w/o a gateway port](https://github.com/futurewei-cloud/alcor/issues/648) (__Reviewed!__)
+       - [X] [Issue 648: Allow to delete subnet w/o a gateway port](https://github.com/futurewei-cloud/alcor/issues/648)
        - [X] [Issue 654: Separate RM getOrCreateSubnetRouteTable into two APIs and consolidate POST with createNeutronSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647)
        - [X] [PR 661: Fix gateway port duplicated creation issue](https://github.com/futurewei-cloud/alcor/pull/661)
        - [ ] [Issue 662: Fix race condition in subnet deletion API](https://github.com/futurewei-cloud/alcor/issues/662) (fixed in [PR 663]( https://github.com/futurewei-cloud/alcor/pull/663))
