@@ -28,7 +28,7 @@
        - [ ] Fix DPM v2.0 codes on routing rule update (__PR under review and e2e tested!__)
        - [ ] Support OVS programming of routing rules in ACA (__PR under review and e2e tested!__)
        - [ ] [Routing rule scenario tests](https://github.com/futurewei-cloud/alcor/issues/669)
-         - [ ] Network-level routing table update (happy path verified)
+         - [ ] Network-level routing table update (__happy path verified__)
          - [ ] Subnet-level routing table update
          - [ ] Scenario 1: Step 1 Create subnet/port/router, Step 2 attach Subnet to router, Step 3 Add routing rule
          - [ ] Scenario 2: Step 1 Create subnet/router and attach subnet with router, Step 2 create port, Step 3 add routing rule
