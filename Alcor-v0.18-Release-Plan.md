@@ -50,6 +50,7 @@
     - [ ] Consolidate Rally test script to run all test at once
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E
+    - [ ] On-demand test automation script (stretch goal)
     - [ ] Ignite R/W optimization
        - [ ] NCM to Ignite profiling and latency data collection for both goal state provisioning and on-demand requests
        - [X] [NCM cache write optimization](https://github.com/futurewei-cloud/alcor/pull/659)
@@ -64,13 +65,13 @@
          - [X] [ACA Async gRPC server and thread pool implementation](https://github.com/futurewei-cloud/alcor-control-agent/pull/255)
          - [ ] Adjustable thread pool size based on host core number (stretch goal)
          - [ ] Change from shared completion queue to one completion queue (stretch goal)
-    - [ ] ACA threading model to support high-concurrency
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * [Alcor Control Agent major refactor for ultimate performance](https://github.com/futurewei-cloud/alcor/issues/639)
     - [ ] ACA perf profiling for ovsdb channel and ACA/OVS interaction improvement
     - [ ] Flow table installation latency improvement
     - [ ] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
     - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251)
+    - [ ] ACA threading model to support high-concurrency (stretch goal)
     - [ ] ACA memory footprint investigation and optimization (stretch goal)
 * VPC-based implementation for Message Queue scale path 
 * Scalability performance test framework for 100K nodes regions and 100K ports VPC
