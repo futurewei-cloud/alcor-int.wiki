@@ -27,6 +27,12 @@
        - [X] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624)
        - [ ] Fix DPM v2.0 codes on routing rule update (__PR under review and e2e tested!__)
        - [ ] Support OVS programming of routing rules in ACA (__PR under review and e2e tested!__)
+       - [ ] [Routing rule scenario tests](https://github.com/futurewei-cloud/alcor/issues/669)
+         - [ ] Network-level routing table update
+         - [ ] Subnet-level routing table update
+         - [ ] Scenario 1: Step 1 Create subnet/port/router, Step 2 attach Subnet to router, Step 3 Add routing rule
+         - [ ] Scenario 2: Step 1 Create subnet/router and attach subnet with router, Step 2 create port, Step 3 add routing rule
+         - [ ] Scenario 3: Step 1 Create subnet/router and attach subnet with router, Step 2 add routing rule, Step 3 create port 
        - [ ] Run new Rally test create-and-list-routers for L3 testing
        - [ ] Write new Rally plugin and test configuration for routing rule update
     - [ ] Fix existing Rally test cases and Alcor bugs
