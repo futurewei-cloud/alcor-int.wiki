@@ -1,7 +1,7 @@
-## Open-Source Plan for v0.17 Release
-> **Tentative date: 07/30/2021**
+## Open-Source Plan for v0.18 Release
+> **Tentative date: 08/30/2021**
 
-> **Release: Alcor v0.17**
+> **Release: Alcor v0.18**
 
 > **Release link: TBD**
 
@@ -25,8 +25,8 @@
     - [X] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
     - [ ] Routing rule update new scenario E2E
        - [X] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624)
-       - [ ] Fix DPM v2.0 codes on routing rule update (__Tested!__)
-       - [ ] Support OVS programming of routing rules in ACA
+       - [ ] Fix DPM v2.0 codes on routing rule update (__PR under review and e2e tested!__)
+       - [ ] Support OVS programming of routing rules in ACA (__PR under review and e2e tested!__)
        - [ ] Run new Rally test create-and-list-routers for L3 testing
        - [ ] Write new Rally plugin and test configuration for routing rule update
     - [ ] Fix existing Rally test cases and Alcor bugs
@@ -35,9 +35,12 @@
        - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647) (__Reviewed!__)
        - [X] [Issue 648: Allow to delete subnet w/o a gateway port](https://github.com/futurewei-cloud/alcor/issues/648)
        - [X] [Issue 654: Separate RM getOrCreateSubnetRouteTable into two APIs and consolidate POST with createNeutronSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647)
+       - [X] [Issue 656: Routing entry concurrent insertion can't be handled by RM](https://github.com/futurewei-cloud/alcor/issues/656) (fixed in [PR 658](https://github.com/futurewei-cloud/alcor/pull/658))
        - [X] [PR 661: Fix gateway port duplicated creation issue](https://github.com/futurewei-cloud/alcor/pull/661)
-       - [ ] [Issue 662: Fix race condition in subnet deletion API](https://github.com/futurewei-cloud/alcor/issues/662) (fixed in [PR 663]( https://github.com/futurewei-cloud/alcor/pull/663))
-       - [X] [Remove DB transaction for a single cache operation in RM](https://github.com/futurewei-cloud/alcor/pull/658)
+       - [X] [Issue 662: Fix race condition in subnet deletion API](https://github.com/futurewei-cloud/alcor/issues/662) (fixed in [PR 663]( https://github.com/futurewei-cloud/alcor/pull/663))
+       - [ ] [Issue 666: Ip address allocation not found, 404 error by IP manager](https://github.com/futurewei-cloud/alcor/issues/666)
+       - [ ] [Issue 667: 412 Precondition Failed Ip address conflict with exist](https://github.com/futurewei-cloud/alcor/issues/667)
+       - [ ] [Issue 668: DPM Failed Handle Request](https://github.com/futurewei-cloud/alcor/issues/668)
     - [ ] Consolidate Rally test script to run all test at once
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E
