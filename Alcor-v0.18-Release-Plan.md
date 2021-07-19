@@ -12,7 +12,8 @@
         - [x] Set up Alcor Controller service with K8s
         - [ ] [Set up ElasticSearch search and analytics cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
         - [ ] [Set up portworx storage cluster](https://portworx.com/)
-        - [ ] Upgrade Rally and OSProfiler version in Medina perf test cluster.
+        - [X] Upgrade Rally version in Medina perf test cluster
+        - [ ] Upgrade OSProfiler version in Medina perf test cluster
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
         - [X] [Service level tracing support](https://github.com/futurewei-cloud/alcor/pull/651)
         - [X] Function level tracing support
@@ -56,7 +57,7 @@
        - [X] [NCM cache write optimization](https://github.com/futurewei-cloud/alcor/pull/659)
        - [ ] Batch cache write
     - [X] [NCM-ACA communication channel optimization](https://github.com/futurewei-cloud/alcor/issues/638)
-       - [X] Push GoalState Channel optimization
+       - [X] Push On-demand Channel optimization
          - [X] [ACA async gRPC client for unblocking on-demand calls](https://github.com/futurewei-cloud/alcor-control-agent/pull/241)
          - [X] [ACA intelligent thread sleep for pushed GS](https://github.com/futurewei-cloud/alcor-control-agent/pull/241)
        - [ ] Push GoalState Channel optimization
