@@ -25,15 +25,6 @@
 * Run Alcor performance test via Rally
     - [X] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
     - [ ] Routing rule update new scenario E2E
-       - [X] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624)
-       - [ ] Fix DPM v2.0 codes on routing rule update (__PR under review and e2e tested!__)
-       - [ ] Support OVS programming of routing rules in ACA (__PR under review and e2e tested!__)
-       - [ ] [Routing rule scenario tests](https://github.com/futurewei-cloud/alcor/issues/669)
-         - [ ] Network-level routing table update (__happy path verified__)
-         - [ ] Subnet-level routing table update
-         - [ ] Scenario 1: Step 1 Create subnet/port/router, Step 2 attach Subnet to router, Step 3 Add routing rule
-         - [ ] Scenario 2: Step 1 Create subnet/router and attach subnet with router, Step 2 create port, Step 3 add routing rule
-         - [ ] Scenario 3: Step 1 Create subnet/router and attach subnet with router, Step 2 add routing rule, Step 3 create port 
        - [ ] Run new Rally test create-and-list-routers for L3 testing
        - [ ] Write new Rally plugin and test configuration for routing rule update
     - [ ] Fix existing Rally test cases and Alcor bugs
@@ -67,6 +58,7 @@
          - [ ] [gRPC channel warm-up](https://github.com/futurewei-cloud/alcor/pull/670)
          - [ ] Adjustable thread pool size based on host core number (stretch goal)
          - [ ] Change from shared completion queue to one completion queue (stretch goal)
+       - [ ] Performance report for channel optimization
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * [Alcor Control Agent major refactor for ultimate performance](https://github.com/futurewei-cloud/alcor/issues/639)
     - [ ] ACA perf profiling for ovsdb channel and ACA/OVS interaction improvement
@@ -78,6 +70,28 @@
 * VPC-based implementation for Message Queue scale path 
 * Scalability performance test framework for 100K nodes regions and 100K ports VPC
 
+### New Features Development (stretch goal)
+- [ ] New MicroService design & development
+    - [ ] Network Configuration Manager with GS reconciliation support
+    - [ ] Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end (stretch goal)
+- [ ] Performance investigation for new Ignite feature watch list
+- [ ] Alcor Control Agent Design & Development
+- [ ] Feature E2E Integration
+    - [ ] Routing rule update new scenario E2E
+       - [X] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624)
+       - [ ] Fix DPM v2.0 codes on routing rule update (__PR under review and e2e tested!__)
+       - [ ] Support OVS programming of routing rules in ACA (__PR under review and e2e tested!__)
+       - [ ] [Routing rule scenario tests](https://github.com/futurewei-cloud/alcor/issues/669)
+         - [ ] Network-level routing table update (__happy path verified__)
+         - [ ] Subnet-level routing table update
+         - [ ] Scenario 1: Step 1 Create subnet/port/router, Step 2 attach Subnet to router, Step 3 Add routing rule
+         - [ ] Scenario 2: Step 1 Create subnet/router and attach subnet with router, Step 2 create port, Step 3 add routing rule
+         - [ ] Scenario 3: Step 1 Create subnet/router and attach subnet with router, Step 2 add routing rule, Step 3 create port 
+   - [ ] Prototype per-VM multi ports scenarios
+   - [ ] Goal State reconciliation algorithm (stretch goal)
+       - [ ] NCM ground-truth collector
+       - [ ] NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
+
 ### Alcor Fundamental
 * Alcor DevOps and CI/CD enhancement
     - [ ] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
@@ -88,19 +102,6 @@
     - [ ] [Enable Cluster Autoscaler (CA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/636)
 * Fix bugs
     - [X] [VPC mgr: /segments/createDefaultTable API creating default segment table for network takes too long](https://github.com/futurewei-cloud/alcor/issues/626)
-
-### New Features Development (stretch goal)
-* New MicroService design & development
-    - Network Configuration Manager with GS reconciliation support
-    - Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end
-* Performance investigation for new Ignite feature watch list
-* Alcor Control Agent Design & Development
-    - Prototyping a threading-model framework  
-* Feature E2E Integration
-    - Goal State reconciliation algorithm
-       - NCM ground-truth collector
-       - NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
-    - Routing Rule Update for Neutron Router/Subnet (incl. ACA side)
 
 ### Nice to have 
 * [Rest Documents](https://github.com/futurewei-cloud/alcor/pull/177) 
