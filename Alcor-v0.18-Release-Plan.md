@@ -47,7 +47,7 @@
        - [X] [Issue 662: Fix race condition in subnet deletion API](https://github.com/futurewei-cloud/alcor/issues/662) (fixed in [PR 663]( https://github.com/futurewei-cloud/alcor/pull/663))
        - [ ] [Issue 666: Ip address allocation not found, 404 error by IP manager](https://github.com/futurewei-cloud/alcor/issues/666)
        - [ ] [Issue 667: 412 Precondition Failed Ip address conflict with exist](https://github.com/futurewei-cloud/alcor/issues/667)
-       - [X] [Issue 668: DPM Failed Handle Request](https://github.com/futurewei-cloud/alcor/issues/668)
+       - [X] [Issue 668: Fix handling of failed compute node in DPM](https://github.com/futurewei-cloud/alcor/issues/668)
     - [ ] Consolidate Rally test script to run all test at once
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E
@@ -57,13 +57,14 @@
        - [X] [NCM cache write optimization](https://github.com/futurewei-cloud/alcor/pull/659)
        - [ ] Batch cache write
     - [X] [NCM-ACA communication channel optimization](https://github.com/futurewei-cloud/alcor/issues/638)
-       - [X] Push On-demand Channel optimization
+       - [X] On-demand Query Channel optimization
          - [X] [ACA async gRPC client for unblocking on-demand calls](https://github.com/futurewei-cloud/alcor-control-agent/pull/241)
          - [X] [ACA intelligent thread sleep for pushed GS](https://github.com/futurewei-cloud/alcor-control-agent/pull/241)
-       - [ ] Push GoalState Channel optimization
+       - [ ] GoalState Push Channel optimization
          - [X] [NCM gRPC client: gRPC channel/stub pool and keepalive for channels](https://github.com/futurewei-cloud/alcor/pull/637)
          - [X] [Comparing performance for synchronous and asynchronous gRPC servers on ACA](https://github.com/futurewei-cloud/alcor-control-agent/issues/253)
          - [X] [ACA Async gRPC server and thread pool implementation](https://github.com/futurewei-cloud/alcor-control-agent/pull/255)
+         - [ ] [gRPC channel warm-up](https://github.com/futurewei-cloud/alcor/pull/670)
          - [ ] Adjustable thread pool size based on host core number (stretch goal)
          - [ ] Change from shared completion queue to one completion queue (stretch goal)
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
