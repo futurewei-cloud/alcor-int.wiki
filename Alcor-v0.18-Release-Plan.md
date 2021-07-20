@@ -10,8 +10,8 @@
     - [ ] Environment Setup
         - [x] Set up OpenStack cluster with kolla-ansible, and enable OSProfiler and Rally
         - [x] Set up Alcor Controller service with K8s
-        - [ ] [Set up ElasticSearch search and analytics cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
-        - [ ] [Set up portworx storage cluster](https://portworx.com/)
+        - [X] [Set up ElasticSearch search and analytics cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
+        - [X] [Set up SIG storage local cluster]()
         - [X] Upgrade Rally version in Medina perf test cluster
         - [ ] Upgrade OSProfiler version in Medina perf test cluster
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
@@ -47,7 +47,7 @@
        - [X] [Issue 662: Fix race condition in subnet deletion API](https://github.com/futurewei-cloud/alcor/issues/662) (fixed in [PR 663]( https://github.com/futurewei-cloud/alcor/pull/663))
        - [ ] [Issue 666: Ip address allocation not found, 404 error by IP manager](https://github.com/futurewei-cloud/alcor/issues/666)
        - [ ] [Issue 667: 412 Precondition Failed Ip address conflict with exist](https://github.com/futurewei-cloud/alcor/issues/667)
-       - [ ] [Issue 668: DPM Failed Handle Request](https://github.com/futurewei-cloud/alcor/issues/668)
+       - [X] [Issue 668: DPM Failed Handle Request](https://github.com/futurewei-cloud/alcor/issues/668)
     - [ ] Consolidate Rally test script to run all test at once
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E
