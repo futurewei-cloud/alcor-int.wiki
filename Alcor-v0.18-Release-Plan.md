@@ -67,8 +67,6 @@
     - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251)
     - [ ] ACA threading model to support high-concurrency (stretch goal)
     - [ ] ACA memory footprint investigation and optimization (stretch goal)
-* VPC-based implementation for Message Queue scale path 
-* Scalability performance test framework for 100K nodes regions and 100K ports VPC
 
 ### New Features Development (stretch goal)
 - [ ] New MicroService design & development
@@ -102,6 +100,10 @@
     - [ ] [Enable Cluster Autoscaler (CA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/636)
 * Fix bugs
     - [X] [VPC mgr: /segments/createDefaultTable API creating default segment table for network takes too long](https://github.com/futurewei-cloud/alcor/issues/626)
+
+### University Collaboration (stretch goal)
+* VPC-based implementation for Message Queue scale path
+* Scalability performance test framework for 100K nodes regions and 100K ports VPC
 
 ### Nice to have 
 * [Rest Documents](https://github.com/futurewei-cloud/alcor/pull/177) 
