@@ -68,12 +68,7 @@
     - [ ] ACA threading model to support high-concurrency (stretch goal)
     - [ ] ACA memory footprint investigation and optimization (stretch goal)
 
-### New Features Development (stretch goal)
-- [ ] New MicroService design & development
-    - [ ] Network Configuration Manager with GS reconciliation support
-    - [ ] Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end (stretch goal)
-- [ ] Performance investigation for new Ignite feature watch list
-- [ ] Alcor Control Agent Design & Development
+### New Features Development 
 - [ ] Feature E2E Integration
     - [ ] Routing rule update new scenario E2E
        - [X] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624)
@@ -89,6 +84,11 @@
    - [ ] Goal State reconciliation algorithm (stretch goal)
        - [ ] NCM ground-truth collector
        - [ ] NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
+- [ ] New MicroService design & development
+    - [ ] Network Configuration Manager with GS reconciliation support
+    - [ ] Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end (stretch goal)
+- [ ] Performance investigation for new Ignite feature watch list
+- [ ] Alcor Control Agent Design & Development
 
 ### Alcor Fundamental
 * Alcor DevOps and CI/CD enhancement
