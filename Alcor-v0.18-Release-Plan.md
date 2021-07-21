@@ -84,6 +84,16 @@
    - [ ] Goal State reconciliation algorithm (stretch goal)
        - [ ] NCM ground-truth collector
        - [ ] NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
+- [ ] Cloud Messaging Service Design
+   - [ ] High-level requirement and challenges
+   - [ ] Client-to-service communication pattern
+   - [ ] Service API
+   - [ ] Partitioned and cache service
+   - [ ] In-service messaging
+   - [ ] Service-to-host communication pattern
+   - [ ] Goal state communication
+   - [ ] Light-weighted agent
+   - [ ] Distributed tracing and monitoring
 - [ ] New MicroService design & development
     - [ ] Network Configuration Manager with GS reconciliation support
     - [ ] Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end (stretch goal)
