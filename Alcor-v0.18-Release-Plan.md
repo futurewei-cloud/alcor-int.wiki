@@ -39,6 +39,7 @@
        - [ ] [Issue 666: Ip address allocation not found, 404 error by IP manager](https://github.com/futurewei-cloud/alcor/issues/666)
        - [ ] [Issue 667: 412 Precondition Failed Ip address conflict with exist](https://github.com/futurewei-cloud/alcor/issues/667)
        - [X] [Issue 668: Fix handling of failed compute node in DPM](https://github.com/futurewei-cloud/alcor/issues/668)
+       - [X] [Regression Fix: Allow empty routing table when creating router state](https://github.com/futurewei-cloud/alcor/pull/671)
     - [ ] Consolidate Rally test script to run all test at once
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E
@@ -56,7 +57,7 @@
          - [X] [Comparing performance for synchronous and asynchronous gRPC servers on ACA](https://github.com/futurewei-cloud/alcor-control-agent/issues/253)
          - [X] [ACA Async gRPC server and thread pool implementation](https://github.com/futurewei-cloud/alcor-control-agent/pull/255)
          - [X] [gRPC channel warm-up](https://github.com/futurewei-cloud/alcor/pull/670)
-         - [ ] [ACA adjustable thread pool size based on host core number](https://github.com/futurewei-cloud/alcor-control-agent/pull/256) (stretch goal)
+         - [X] [ACA adjustable thread pool size based on host core number](https://github.com/futurewei-cloud/alcor-control-agent/pull/256) (stretch goal)
          - [ ] Change from shared completion queue to one completion queue (stretch goal)
        - [ ] Performance report for channel optimization
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
