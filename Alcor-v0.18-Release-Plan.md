@@ -55,8 +55,8 @@
          - [X] [NCM gRPC client: gRPC channel/stub pool and keepalive for channels](https://github.com/futurewei-cloud/alcor/pull/637)
          - [X] [Comparing performance for synchronous and asynchronous gRPC servers on ACA](https://github.com/futurewei-cloud/alcor-control-agent/issues/253)
          - [X] [ACA Async gRPC server and thread pool implementation](https://github.com/futurewei-cloud/alcor-control-agent/pull/255)
-         - [ ] [gRPC channel warm-up](https://github.com/futurewei-cloud/alcor/pull/670)
-         - [ ] Adjustable thread pool size based on host core number (stretch goal)
+         - [X] [gRPC channel warm-up](https://github.com/futurewei-cloud/alcor/pull/670)
+         - [ ] [ACA adjustable thread pool size based on host core number](https://github.com/futurewei-cloud/alcor-control-agent/pull/256) (stretch goal)
          - [ ] Change from shared completion queue to one completion queue (stretch goal)
        - [ ] Performance report for channel optimization
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
@@ -71,9 +71,9 @@
 ### New Features Development 
 - [ ] Feature E2E Integration
     - [ ] Routing rule update new scenario E2E
-       - [X] [Fix RM codes on routing rule update](https://github.com/futurewei-cloud/alcor/pull/624)
-       - [ ] Fix DPM v2.0 codes on routing rule update (__PR under review and e2e tested!__)
-       - [ ] Support OVS programming of routing rules in ACA (__PR under review and e2e tested!__)
+       - [X] [RM supports routing rule update](https://github.com/futurewei-cloud/alcor/pull/624)
+       - [ ] [DPM v2.0 supports routing rule update](https://github.com/futurewei-cloud/alcor/pull/664) (__PR under review and e2e tested!__)
+       - [ ] [Support OVS programming of routing rules in ACA](https://github.com/futurewei-cloud/alcor-control-agent/pull/254) (__PR under review and e2e tested!__)
        - [ ] [Routing rule scenario tests](https://github.com/futurewei-cloud/alcor/issues/669)
          - [ ] Network-level routing table update (__happy path verified__)
          - [ ] Subnet-level routing table update
@@ -81,9 +81,7 @@
          - [ ] Scenario 2: Step 1 Create subnet/router and attach subnet with router, Step 2 create port, Step 3 add routing rule
          - [ ] Scenario 3: Step 1 Create subnet/router and attach subnet with router, Step 2 add routing rule, Step 3 create port 
    - [ ] Prototype per-VM multi ports scenarios
-   - [ ] Goal State reconciliation algorithm (stretch goal)
-       - [ ] NCM ground-truth collector
-       - [ ] NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
+   - [ ] Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end (stretch goal)
 - [ ] Cloud Messaging Service Design
    - [ ] High-level requirement and challenges
    - [ ] Client-to-service communication pattern
@@ -94,11 +92,12 @@
    - [ ] Goal state communication
    - [ ] Light-weighted agent
    - [ ] Distributed tracing and monitoring
-- [ ] New MicroService design & development
-    - [ ] Network Configuration Manager with GS reconciliation support
-    - [ ] Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end (stretch goal)
-- [ ] Performance investigation for new Ignite feature watch list
-- [ ] Alcor Control Agent Design & Development
+   - [ ] Goal State reconciliation algorithm
+       - [ ] NCM ground-truth collector design
+       - [ ] NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
+       - [ ] Network Configuration Manager with GS reconciliation support (stretch goal)
+   - [ ] Performance investigation for new Ignite feature watch list
+- [ ] [Rule optimizer for fast lookup](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
 
 ### Alcor Fundamental
 * Alcor DevOps and CI/CD enhancement
