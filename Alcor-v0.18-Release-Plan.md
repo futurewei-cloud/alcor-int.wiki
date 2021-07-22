@@ -112,8 +112,9 @@
     - [X] [VPC mgr: /segments/createDefaultTable API creating default segment table for network takes too long](https://github.com/futurewei-cloud/alcor/issues/626)
 
 ### University Collaboration (stretch goal)
-* VPC-based implementation for Message Queue scale path
-* Scalability performance test framework for 100K nodes regions and 100K ports VPC
+* VPC-based implementation for Message Queue scale path (Min Chen/Luyao)
+* Scalability performance test framework for 100K nodes regions and 100K ports VPC (Jiawei)
+* ML-based on-demand programming (Yan Yu/Shuang Liang)
 
 ### Nice to have 
 * [Rest Documents](https://github.com/futurewei-cloud/alcor/pull/177) 
