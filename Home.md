@@ -1,1 +1,1 @@
-Welcome to the mizar-mp wiki!
+Welcome to the Alcor integration wiki!
