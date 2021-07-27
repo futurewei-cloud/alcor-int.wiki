@@ -62,9 +62,14 @@
        - [ ] Performance report for channel optimization
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * [Alcor Control Agent major refactor for ultimate performance](https://github.com/futurewei-cloud/alcor/issues/639)
-    - [ ] ACA perf profiling for ovsdb channel and ACA/OVS interaction improvement
-    - [ ] Flow table installation latency improvement
+    - [ ] ACA perf profiling for aca/ovs interaction improvement
+       - [X] perf profiling for new channel mechanism of ovs connection/flows
+       - [ ] perf profiling for new channel mechanism of ovsdb connection/records
+    - [X] Flow table installation latency improvement
     - [ ] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
+       - [X] lib-fluid library (for connection control) importing and wrapper migration
+       - [X] openvswitch library (for flow control) importing and wrapper migration 
+       - [ ] integration with existing ovs control based on vconn
     - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251)
     - [ ] ACA threading model to support high-concurrency (stretch goal)
     - [ ] ACA memory footprint investigation and optimization (stretch goal)
