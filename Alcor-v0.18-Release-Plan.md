@@ -79,15 +79,15 @@
 - [ ] Feature E2E Integration
     - [ ] Routing rule update new scenario E2E
        - [X] [RM supports routing rule update](https://github.com/futurewei-cloud/alcor/pull/624)
-       - [ ] [DPM v2.0 supports routing rule update](https://github.com/futurewei-cloud/alcor/pull/664) (__PR under review and e2e tested!__)
-       - [ ] [Support OVS programming of routing rules in ACA](https://github.com/futurewei-cloud/alcor-control-agent/pull/254) (__PR under review and e2e tested!__)
+       - [X] [DPM v2.0 supports routing rule update](https://github.com/futurewei-cloud/alcor/pull/664)
+       - [X] [Support OVS programming of routing rules in ACA](https://github.com/futurewei-cloud/alcor-control-agent/pull/254)
        - [X] [Routing rule scenario tests](https://github.com/futurewei-cloud/alcor/issues/669)
          - [X] Network-level routing table update
          - [X] Subnet-level routing table update
          - [X] Scenario 1: Step 1 Create subnet/port/router, Step 2 attach Subnet to router, Step 3 Add routing rule
          - [X] Scenario 2: Step 1 Create subnet/router and attach subnet with router, Step 2 create port, Step 3 add routing rule
          - [X] Scenario 3: Step 1 Create subnet/router and attach subnet with router, Step 2 add routing rule, Step 3 create port 
-   - [ ] Prototype per-VM multi ports scenarios
+   - [X] Prototype per-VM multi ports scenarios
    - [ ] Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end (stretch goal)
 - [ ] Cloud Messaging Service Design
    - [ ] High-level requirement and challenges
@@ -118,8 +118,8 @@
     - [X] [VPC mgr: /segments/createDefaultTable API creating default segment table for network takes too long](https://github.com/futurewei-cloud/alcor/issues/626)
 
 ### University Collaboration (stretch goal)
-* VPC-based implementation for Message Queue scale path (Min Chen/Luyao) - 8/15 e2e func, start perf testing
-* Scalability test framework for 1M nodes regions and 100K ports VPC (Jiawei/Min Chen) - ETA for ETA 07/28
+* VPC-based implementation for Message Queue scale path (Min Chen/Luyao) - ETA 8/15 e2e func, start perf testing
+* Scalability test framework for 1M nodes regions and 100K ports VPC (Jiawei/Min Chen) - ETA 8/30
 * ML-based on-demand programming (Yan Yu/Shuang Liang) - Req. cleared, ETA 8/4 for related works
 
 ### Nice to have 
