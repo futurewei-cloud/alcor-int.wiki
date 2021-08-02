@@ -104,7 +104,10 @@
        - [ ] NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
        - [ ] Network Configuration Manager with GS reconciliation support (stretch goal)
    - [ ] Performance investigation for new Ignite feature watch list
-- [ ] [Rule optimizer for fast lookup](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
+- [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
+   - [ ] Topic I: Rule optimizer for fast lookup
+   - [ ] Topic II: Topology-aware state reconciliation (stretch goal)
+   - [ ] Topic III: Multi-service rule conflict detection and resolution (stretch goal)
 
 ### Alcor Fundamental
 * Alcor DevOps and CI/CD enhancement
