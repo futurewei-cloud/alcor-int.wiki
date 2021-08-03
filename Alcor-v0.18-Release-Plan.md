@@ -69,8 +69,10 @@
     - [ ] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
        - [X] lib-fluid library (for connection control) importing and wrapper migration
        - [X] openvswitch library (for flow control) importing and wrapper migration 
-       - [ ] integration with existing ovs control based on vconn
-    - [ ] Coding style alighment
+       - [X] integration with existing ovs control based on vconn
+       - [X] support of normal flow operations (add/mod/del etc.)
+       - [ ] support of advanced feature of bundling (requires OF1.4 and above)
+    - [ ] Coding style alignment across ACA codes
     - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251)
     - [ ] ACA threading model to support high-concurrency (stretch goal)
     - [ ] ACA memory footprint investigation and optimization (stretch goal)
