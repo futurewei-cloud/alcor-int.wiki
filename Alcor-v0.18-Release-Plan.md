@@ -14,6 +14,7 @@
         - [X] [Set up SIG storage local cluster]()
         - [X] Upgrade Rally version in Medina perf test cluster
         - [ ] Upgrade OSProfiler version in Medina perf test cluster
+        - [X] Install Jaeger in Medina perf test cluster
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
         - [X] [Service level tracing support](https://github.com/futurewei-cloud/alcor/pull/651)
         - [X] Function level tracing support
