@@ -73,7 +73,9 @@
        - [X] support of normal flow operations (add/mod/del etc.)
        - [ ] support of advanced feature of bundling (requires OF1.4 and above)
     - [ ] Coding style alignment across ACA codes
-    - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251)
+    - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251) (stretch goal)
+       - [ ] evaluation of cpp logic agnostic high performance framework
+       - [ ] migration of existing goal-state to flow manipulation to new mechanism
     - [ ] ACA threading model to support high-concurrency (stretch goal)
     - [ ] ACA memory footprint investigation and optimization (stretch goal)
 
