@@ -28,6 +28,7 @@
     - [ ] Routing rule update new scenario E2E
        - [ ] Run new Rally test create-and-list-routers for L3 testing
        - [ ] Write new Rally plugin and test configuration for routing rule update
+    - [ ] [Consolidate Rally test script to run all test at once](https://github.com/futurewei-cloud/alcor-perf/pull/6)
     - [ ] Fix existing Rally test cases and Alcor bugs
         - [ ] Router-related resource cleanup issue
        - [X] [Issue 646: Add a flag to getOrCreateVpcRouter to allow customize router creation](https://github.com/futurewei-cloud/alcor/issues/646)
@@ -41,7 +42,6 @@
        - [ ] [Issue 667: 412 Precondition Failed Ip address conflict with exist](https://github.com/futurewei-cloud/alcor/issues/667)
        - [X] [Issue 668: Fix handling of failed compute node in DPM](https://github.com/futurewei-cloud/alcor/issues/668)
        - [X] [Regression Fix: Allow empty routing table when creating router state](https://github.com/futurewei-cloud/alcor/pull/671)
-    - [ ] Consolidate Rally test script to run all test at once
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E
     - [ ] On-demand test automation script (stretch goal)
@@ -121,6 +121,7 @@
     - [ ] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
     - [X] Alcor busybox pingtest script fix and enhancement to support all existing E2E scenarios. 
     - [X] Cover Alcor API GW in the busybox ping test
+    - [ ] AWS Jenkins environment hot fix (__HOT__)
 * Alcor autoscaling support
     - [ ] [Enable Horizontal Pod Autoscaler (HPA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/635) (__Under Testing!__)
     - [ ] [Enable Cluster Autoscaler (CA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/636)
