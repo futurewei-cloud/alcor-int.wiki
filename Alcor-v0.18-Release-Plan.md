@@ -60,7 +60,7 @@
          - [X] [gRPC channel warm-up](https://github.com/futurewei-cloud/alcor/pull/670)
          - [X] [ACA adjustable thread pool size based on host core number](https://github.com/futurewei-cloud/alcor-control-agent/pull/256) (stretch goal)
          - [ ] Change from shared completion queue to one completion queue (stretch goal)
-       - [ ] Performance report for channel optimization
+       - [X] [Performance report for channel optimization](https://github.com/futurewei-cloud/alcor-perf/pull/7)
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * [Alcor Control Agent major refactor for ultimate performance](https://github.com/futurewei-cloud/alcor/issues/639)
     - [ ] ACA perf profiling for aca/ovs interaction improvement
@@ -82,7 +82,7 @@
 
 ### New Features Development 
 - [ ] Feature E2E Integration
-    - [ ] Routing rule update new scenario E2E
+    - [X] Routing rule update new scenario E2E
        - [X] [RM supports routing rule update](https://github.com/futurewei-cloud/alcor/pull/624)
        - [X] [DPM v2.0 supports routing rule update](https://github.com/futurewei-cloud/alcor/pull/664)
        - [X] [Support OVS programming of routing rules in ACA](https://github.com/futurewei-cloud/alcor-control-agent/pull/254)
@@ -93,6 +93,8 @@
          - [X] Scenario 2: Step 1 Create subnet/router and attach subnet with router, Step 2 create port, Step 3 add routing rule
          - [X] Scenario 3: Step 1 Create subnet/router and attach subnet with router, Step 2 add routing rule, Step 3 create port 
    - [X] Prototype per-VM multi ports scenarios
+   - [ ] UT enhancement for routing rule update in ACA and DPM
+   - [ ] ACA to support GS 2.0 for routing rule update (stretch goal)
    - [ ] Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end (stretch goal)
 - [ ] Cloud Messaging Service Design
    - [ ] High-level requirement and challenges
