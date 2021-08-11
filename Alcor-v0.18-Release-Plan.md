@@ -97,7 +97,7 @@
    - [ ] ACA to support GS 2.0 for routing rule update (stretch goal)
    - [ ] Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end (stretch goal)
 - [ ] Cloud Messaging Service Design
-   - [ ] High-level requirement and challenges
+   - [X] High-level requirement and challenges
    - [ ] Client-to-service communication pattern
    - [ ] Service API
    - [ ] Partitioned and cache service
@@ -121,7 +121,7 @@
     - [ ] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
     - [X] Alcor busybox pingtest script fix and enhancement to support all existing E2E scenarios. 
     - [X] Cover Alcor API GW in the busybox ping test
-    - [ ] AWS Jenkins environment hot fix (__HOT__)
+    - [X] AWS Jenkins environment hot fix (__HOT__)
 * Alcor autoscaling support
     - [ ] [Enable Horizontal Pod Autoscaler (HPA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/635) (__Under Testing!__)
     - [ ] [Enable Cluster Autoscaler (CA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/636)
