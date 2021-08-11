@@ -13,7 +13,7 @@
         - [X] [Set up ElasticSearch search and analytics cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
         - [X] [Set up SIG storage local cluster]()
         - [X] Upgrade Rally version in Medina perf test cluster
-        - [ ] Upgrade OSProfiler version in Medina perf test cluster
+        - [X] Upgrade OSProfiler version in Medina perf test cluster (Nova, KeyStone, Cinder, Glance)
         - [X] Install Jaeger in Medina perf test cluster
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
         - [X] [Service level tracing support](https://github.com/futurewei-cloud/alcor/pull/651)
