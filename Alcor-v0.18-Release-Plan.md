@@ -60,6 +60,7 @@
          - [X] [ACA Async gRPC server and thread pool implementation](https://github.com/futurewei-cloud/alcor-control-agent/pull/255)
          - [X] [gRPC channel warm-up](https://github.com/futurewei-cloud/alcor/pull/670)
          - [X] [ACA adjustable thread pool size based on host core number](https://github.com/futurewei-cloud/alcor-control-agent/pull/256) (stretch goal)
+         - [ ] [Host ip lookup optimization](https://github.com/futurewei-cloud/alcor-control-agent/pull/258)
          - [ ] Change from shared completion queue to one completion queue (stretch goal)
        - [X] [Performance report for channel optimization](https://github.com/futurewei-cloud/alcor-perf/pull/7)
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
