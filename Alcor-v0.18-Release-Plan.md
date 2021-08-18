@@ -18,16 +18,16 @@
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
         - [X] [Service level tracing support](https://github.com/futurewei-cloud/alcor/pull/651)
         - [X] Function level tracing support
-        - [ ] Pass trace from PM to DPM 
+        - [X] Pass trace from PM to DPM (__Completed__)
     - [ ] Tool and script development
         - [x] [Containerized ACA to replace Neutron-OpenvSwitch-agent container in kolla-ansible](https://github.com/futurewei-cloud/alcor/issues/630)
-        - [ ] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632)
+        - [X] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632) (__Completed__)
         - [ ] OSProfiler to Jaeger trace convertor
 * Run Alcor performance test via Rally
     - [X] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
     - [ ] Routing rule update new scenario E2E
-       - [ ] [Write new Rally plugin and test configuration for routing rule update](https://github.com/futurewei-cloud/rally-openstack-alcor/pull/1) (__Under Test__)
-       - [ ] [Customize Python Neutron client to support update/delete subnet route table](https://github.com/futurewei-cloud/python-alcorclient/pull/1) (__Under Test__)
+       - [X] [Write new Rally plugin and test configuration for routing rule update](https://github.com/futurewei-cloud/rally-openstack-alcor/pull/1) (__Completed__)
+       - [X] [Customize Python Neutron client to support update/delete subnet route table](https://github.com/futurewei-cloud/python-alcorclient/pull/1) (__Completed__)
        - [ ] Run new Rally test create-and-list-routers for L3 testing
     - [ ] [Consolidate Rally test script to run all test at once](https://github.com/futurewei-cloud/alcor-perf/pull/6)
     - [ ] Fix existing Rally test cases and Alcor bugs
@@ -60,7 +60,7 @@
          - [X] [ACA Async gRPC server and thread pool implementation](https://github.com/futurewei-cloud/alcor-control-agent/pull/255)
          - [X] [gRPC channel warm-up](https://github.com/futurewei-cloud/alcor/pull/670)
          - [X] [ACA adjustable thread pool size based on host core number](https://github.com/futurewei-cloud/alcor-control-agent/pull/256) (stretch goal)
-         - [ ] [Host ip lookup optimization](https://github.com/futurewei-cloud/alcor-control-agent/pull/258)
+         - [ ] [Host ip lookup optimization](https://github.com/futurewei-cloud/alcor-control-agent/pull/258) (__Under Review__)
          - [ ] Change from shared completion queue to one completion queue (stretch goal)
        - [X] [Performance report for channel optimization](https://github.com/futurewei-cloud/alcor-perf/pull/7)
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
@@ -125,7 +125,7 @@
     - [X] Cover Alcor API GW in the busybox ping test
     - [X] AWS Jenkins environment hot fix
 * Alcor autoscaling support
-    - [ ] [Enable Horizontal Pod Autoscaler (HPA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/635) (__Under Testing!__)
+    - [ ] [Enable Horizontal Pod Autoscaler (HPA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/635) (__PR under review!__)
     - [ ] [Enable Cluster Autoscaler (CA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/636)
 * Fix bugs
     - [X] [VPC mgr: /segments/createDefaultTable API creating default segment table for network takes too long](https://github.com/futurewei-cloud/alcor/issues/626)
