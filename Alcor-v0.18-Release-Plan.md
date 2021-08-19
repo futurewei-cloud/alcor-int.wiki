@@ -66,7 +66,7 @@
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * [Alcor Control Agent major refactor for ultimate performance](https://github.com/futurewei-cloud/alcor/issues/639)
     - [ ] ACA perf profiling for aca/ovs interaction improvement
-       - [X] perf profiling for new channel mechanism of ovs connection/flows
+       - [X] [perf profiling for new channel mechanism of ovs connection/flows](https://github.com/futurewei-cloud/alcor-perf/pull/8)
        - [ ] perf profiling for new channel mechanism of ovsdb connection/records
     - [X] Flow table installation latency improvement
     - [ ] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
