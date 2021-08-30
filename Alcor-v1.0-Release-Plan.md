@@ -9,16 +9,11 @@
 * [OpenStack Cross-Service Request-Level Profiling](https://github.com/futurewei-cloud/alcor/issues/631)
     - [ ] Environment Setup
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
-        - [ ] Pass trace from PM to DPM 
     - [ ] Tool and script development
-        - [ ] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632)
         - [ ] OSProfiler to Jaeger trace convertor
 * Run Alcor performance test via Rally
     - [X] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
     - [ ] Routing rule update new scenario E2E
-       - [ ] [Write new Rally plugin and test configuration for routing rule update](https://github.com/futurewei-cloud/rally-openstack-alcor/pull/1) (__Under Test__)
-       - [ ] [Customize Python Neutron client to support update/delete subnet route table](https://github.com/futurewei-cloud/python-alcorclient/pull/1) (__Under Test__)
-       - [ ] Run new Rally test create-and-list-routers for L3 testing
     - [ ] [Consolidate Rally test script to run all test at once](https://github.com/futurewei-cloud/alcor-perf/pull/6)
     - [ ] Fix existing Rally test cases and Alcor bugs
         - [ ] Router-related resource cleanup issue
