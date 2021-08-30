@@ -22,37 +22,16 @@
     - [ ] [Consolidate Rally test script to run all test at once](https://github.com/futurewei-cloud/alcor-perf/pull/6)
     - [ ] Fix existing Rally test cases and Alcor bugs
         - [ ] Router-related resource cleanup issue
-       - [X] [Issue 646: Add a flag to getOrCreateVpcRouter to allow customize router creation](https://github.com/futurewei-cloud/alcor/issues/646)
        - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647) 
-       - [X] [Issue 648: Allow to delete subnet w/o a gateway port](https://github.com/futurewei-cloud/alcor/issues/648)
-       - [X] [Issue 654: Separate RM getOrCreateSubnetRouteTable into two APIs and consolidate POST with createNeutronSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647)
-       - [X] [Issue 656: Routing entry concurrent insertion can't be handled by RM](https://github.com/futurewei-cloud/alcor/issues/656) (fixed in [PR 658](https://github.com/futurewei-cloud/alcor/pull/658))
-       - [X] [PR 661: Fix gateway port duplicated creation issue](https://github.com/futurewei-cloud/alcor/pull/661)
-       - [X] [Issue 662: Fix race condition in subnet deletion API](https://github.com/futurewei-cloud/alcor/issues/662) (fixed in [PR 663]( https://github.com/futurewei-cloud/alcor/pull/663))
        - [ ] [Issue 666: Ip address allocation not found, 404 error by IP manager](https://github.com/futurewei-cloud/alcor/issues/666) (__Under Test__)
        - [ ] [Issue 667: 412 Precondition Failed Ip address conflict with exist](https://github.com/futurewei-cloud/alcor/issues/667) (__Under Test__)
-       - [X] [Issue 668: Fix handling of failed compute node in DPM](https://github.com/futurewei-cloud/alcor/issues/668)
-       - [X] [Regression Fix: Allow empty routing table when creating router state](https://github.com/futurewei-cloud/alcor/pull/671)
 * On-demand perf profiling with test controller
-    - [X] Latency measurement on on-demand E2E
+    - [ ] Throughput measurement on on-demand E2E
     - [ ] On-demand test automation script (stretch goal)
     - [ ] Ignite R/W optimization
        - [ ] NCM to Ignite profiling and latency data collection for both goal state provisioning and on-demand requests
        - [X] [NCM cache write optimization](https://github.com/futurewei-cloud/alcor/pull/659)
        - [ ] Batch cache write
-    - [X] [NCM-ACA communication channel optimization](https://github.com/futurewei-cloud/alcor/issues/638)
-       - [X] On-demand Query Channel optimization
-         - [X] [ACA async gRPC client for unblocking on-demand calls](https://github.com/futurewei-cloud/alcor-control-agent/pull/241)
-         - [X] [ACA intelligent thread sleep for pushed GS](https://github.com/futurewei-cloud/alcor-control-agent/pull/241)
-       - [ ] GoalState Push Channel optimization
-         - [X] [NCM gRPC client: gRPC channel/stub pool and keepalive for channels](https://github.com/futurewei-cloud/alcor/pull/637)
-         - [X] [Comparing performance for synchronous and asynchronous gRPC servers on ACA](https://github.com/futurewei-cloud/alcor-control-agent/issues/253)
-         - [X] [ACA Async gRPC server and thread pool implementation](https://github.com/futurewei-cloud/alcor-control-agent/pull/255)
-         - [X] [gRPC channel warm-up](https://github.com/futurewei-cloud/alcor/pull/670)
-         - [X] [ACA adjustable thread pool size based on host core number](https://github.com/futurewei-cloud/alcor-control-agent/pull/256) (stretch goal)
-         - [ ] [Host ip lookup optimization](https://github.com/futurewei-cloud/alcor-control-agent/pull/258)
-         - [ ] Change from shared completion queue to one completion queue (stretch goal)
-       - [X] [Performance report for channel optimization](https://github.com/futurewei-cloud/alcor-perf/pull/7)
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * [Alcor Control Agent major refactor for ultimate performance](https://github.com/futurewei-cloud/alcor/issues/639)
     - [ ] ACA perf profiling for aca/ovs interaction improvement
