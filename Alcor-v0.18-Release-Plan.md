@@ -61,13 +61,12 @@
          - [X] [gRPC channel warm-up](https://github.com/futurewei-cloud/alcor/pull/670)
          - [X] [ACA adjustable thread pool size based on host core number](https://github.com/futurewei-cloud/alcor-control-agent/pull/256) (stretch goal)
          - [X] [Host ip lookup optimization](https://github.com/futurewei-cloud/alcor-control-agent/pull/258)
-         - [ ] Change from shared completion queue to one completion queue (stretch goal)
+         - [X] Change from shared completion queue to one completion queue (stretch goal)
        - [X] [Performance report for channel optimization](https://github.com/futurewei-cloud/alcor-perf/pull/7)
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * [Alcor Control Agent major refactor for ultimate performance](https://github.com/futurewei-cloud/alcor/issues/639)
-    - [ ] ACA perf profiling for aca/ovs interaction improvement
+    - [X] ACA perf profiling for aca/ovs interaction improvement
        - [X] [perf profiling for new channel mechanism of ovs connection/flows](https://github.com/futurewei-cloud/alcor-perf/pull/8)
-       - [ ] perf profiling for new channel mechanism of ovsdb connection/records
     - [X] Flow table installation latency improvement
     - [X] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
        - [X] lib-fluid library (for connection control) importing and wrapper migration
@@ -76,11 +75,9 @@
        - [X] support of normal flow operations (add/mod/del etc.)
        - [X] support of advanced feature of bundling (requires OF1.4 and above)
     - [ ] Coding style alignment across ACA codes
-    - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251) (stretch goal)
-       - [ ] evaluation of cpp logic agnostic high performance framework
-       - [ ] migration of existing goal-state to flow manipulation to new mechanism
-    - [ ] ACA threading model to support high-concurrency (stretch goal)
-    - [ ] ACA memory footprint investigation and optimization (stretch goal)
+    - [ ] Integration with Alcor
+       - [ ] TC report
+       - [ ] Jenkins report
 
 ### New Features Development 
 - [X] Feature E2E Integration
@@ -95,9 +92,6 @@
          - [X] Scenario 2: Step 1 Create subnet/router and attach subnet with router, Step 2 create port, Step 3 add routing rule
          - [X] Scenario 3: Step 1 Create subnet/router and attach subnet with router, Step 2 add routing rule, Step 3 create port 
    - [X] Prototype per-VM multi ports scenarios
-   - [ ] UT enhancement for routing rule update in ACA and DPM
-   - [ ] ACA to support GS 2.0 for routing rule update (stretch goal)
-   - [ ] Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end (stretch goal)
 - [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
    - [ ] Topic I: Rule optimizer for fast lookup
    - [ ] Topic II: Topology-aware state reconciliation (stretch goal)
