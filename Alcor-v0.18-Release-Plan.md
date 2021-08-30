@@ -7,7 +7,7 @@
 
 ### Alcor Performance & Scalability
 * [OpenStack Cross-Service Request-Level Profiling](https://github.com/futurewei-cloud/alcor/issues/631)
-    - [ ] Environment Setup
+    - [X] Environment Setup
         - [x] Set up OpenStack cluster with kolla-ansible, and enable OSProfiler and Rally
         - [x] Set up Alcor Controller service with K8s
         - [X] [Set up ElasticSearch search and analytics cluster in Alcor's k8s deployment](https://github.com/futurewei-cloud/alcor/issues/628)
@@ -15,20 +15,19 @@
         - [X] Upgrade Rally version in Medina perf test cluster
         - [X] Upgrade OSProfiler version in Medina perf test cluster (Nova, KeyStone, Cinder, Glance)
         - [X] Install Jaeger in Medina perf test cluster
-    - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
+    - [X] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
         - [X] [Service level tracing support](https://github.com/futurewei-cloud/alcor/pull/651)
         - [X] Function level tracing support
-        - [X] Pass trace from PM to DPM (__Completed__)
+        - [X] Pass trace from PM to DPM
     - [ ] Tool and script development
         - [x] [Containerized ACA to replace Neutron-OpenvSwitch-agent container in kolla-ansible](https://github.com/futurewei-cloud/alcor/issues/630)
         - [X] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632) (__Completed__)
         - [ ] OSProfiler to Jaeger trace convertor
 * Run Alcor performance test via Rally
     - [X] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
-    - [ ] Routing rule update new scenario E2E
-       - [X] [Write new Rally plugin and test configuration for routing rule update](https://github.com/futurewei-cloud/rally-openstack-alcor/pull/1) (__Completed__)
-       - [X] [Customize Python Neutron client to support update/delete subnet route table](https://github.com/futurewei-cloud/python-alcorclient/pull/1) (__Completed__)
-       - [ ] Run new Rally test create-and-list-routers for L3 testing
+    - [X] Routing rule update new scenario E2E
+       - [X] [Write new Rally plugin and test configuration for routing rule update](https://github.com/futurewei-cloud/rally-openstack-alcor/pull/1)
+       - [X] [Customize Python Neutron client to support update/delete subnet route table](https://github.com/futurewei-cloud/python-alcorclient/pull/1)        - [ ] Run new Rally test create-and-list-routers for L3 testing
     - [ ] [Consolidate Rally test script to run all test at once](https://github.com/futurewei-cloud/alcor-perf/pull/6)
     - [ ] Fix existing Rally test cases and Alcor bugs
         - [ ] Router-related resource cleanup issue
@@ -83,7 +82,7 @@
     - [ ] ACA memory footprint investigation and optimization (stretch goal)
 
 ### New Features Development 
-- [ ] Feature E2E Integration
+- [X] Feature E2E Integration
     - [X] Routing rule update new scenario E2E
        - [X] [RM supports routing rule update](https://github.com/futurewei-cloud/alcor/pull/624)
        - [X] [DPM v2.0 supports routing rule update](https://github.com/futurewei-cloud/alcor/pull/664)
