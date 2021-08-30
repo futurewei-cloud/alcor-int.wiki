@@ -27,7 +27,8 @@
     - [X] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
     - [X] Routing rule update new scenario E2E
        - [X] [Write new Rally plugin and test configuration for routing rule update](https://github.com/futurewei-cloud/rally-openstack-alcor/pull/1)
-       - [X] [Customize Python Neutron client to support update/delete subnet route table](https://github.com/futurewei-cloud/python-alcorclient/pull/1)        - [ ] Run new Rally test create-and-list-routers for L3 testing
+       - [X] [Customize Python Neutron client to support update/delete subnet route table](https://github.com/futurewei-cloud/python-alcorclient/pull/1)        
+       - [X] Run new Rally test create-and-list-routers for L3 testing
     - [ ] [Consolidate Rally test script to run all test at once](https://github.com/futurewei-cloud/alcor-perf/pull/6)
     - [ ] Fix existing Rally test cases and Alcor bugs
         - [ ] Router-related resource cleanup issue
@@ -59,7 +60,7 @@
          - [X] [ACA Async gRPC server and thread pool implementation](https://github.com/futurewei-cloud/alcor-control-agent/pull/255)
          - [X] [gRPC channel warm-up](https://github.com/futurewei-cloud/alcor/pull/670)
          - [X] [ACA adjustable thread pool size based on host core number](https://github.com/futurewei-cloud/alcor-control-agent/pull/256) (stretch goal)
-         - [ ] [Host ip lookup optimization](https://github.com/futurewei-cloud/alcor-control-agent/pull/258) (__Under Review__)
+         - [X] [Host ip lookup optimization](https://github.com/futurewei-cloud/alcor-control-agent/pull/258)
          - [ ] Change from shared completion queue to one completion queue (stretch goal)
        - [X] [Performance report for channel optimization](https://github.com/futurewei-cloud/alcor-perf/pull/7)
     - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
@@ -97,21 +98,6 @@
    - [ ] UT enhancement for routing rule update in ACA and DPM
    - [ ] ACA to support GS 2.0 for routing rule update (stretch goal)
    - [ ] Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end (stretch goal)
-- [ ] Cloud Messaging Service Design
-   - [X] High-level requirement and challenges
-   - [ ] Client-to-service communication pattern
-   - [X] Service API
-   - [ ] Partitioned and cache service
-   - [ ] In-service messaging
-   - [ ] Service-to-host communication pattern
-   - [ ] Goal state communication
-   - [ ] Light-weighted agent
-   - [ ] Distributed tracing and monitoring
-   - [ ] Goal State reconciliation algorithm
-       - [ ] NCM ground-truth collector design
-       - [ ] NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
-       - [ ] Network Configuration Manager with GS reconciliation support (stretch goal)
-   - [ ] Performance investigation for new Ignite feature watch list
 - [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
    - [ ] Topic I: Rule optimizer for fast lookup
    - [ ] Topic II: Topology-aware state reconciliation (stretch goal)
@@ -121,8 +107,8 @@
 * Alcor DevOps and CI/CD enhancement
     - [ ] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
     - [X] Alcor busybox pingtest script fix and enhancement to support all existing E2E scenarios. 
-    - [X] Cover Alcor API GW in the busybox ping test
-    - [X] AWS Jenkins environment hot fix
+    - [X] [Cover Alcor API GW in the busybox ping test](https://github.com/futurewei-cloud/alcor/pull/641)
+    - [X] [AWS Jenkins environment hot fix](https://github.com/futurewei-cloud/alcor/pull/674)
 * Alcor autoscaling support
     - [ ] [Enable Horizontal Pod Autoscaler (HPA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/635) (__PR under review!__)
     - [ ] [Enable Cluster Autoscaler (CA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/636)
