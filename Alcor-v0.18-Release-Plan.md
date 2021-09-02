@@ -68,12 +68,13 @@
     - [X] ACA perf profiling for aca/ovs interaction improvement
        - [X] [perf profiling for new channel mechanism of ovs connection/flows](https://github.com/futurewei-cloud/alcor-perf/pull/8)
     - [X] Flow table installation latency improvement
-    - [X] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
+    - [X] [Driver communication layer that exchanges commands and events with ovs](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
        - [X] lib-fluid library (for connection control) importing and wrapper migration
        - [X] openvswitch library (for flow control) importing and wrapper migration 
        - [X] integration with existing ovs control based on vconn
        - [X] support of normal flow operations (add/mod/del etc.)
        - [X] support of advanced feature of bundling (requires OF1.4 and above)
+       - [X] integration with on-demand-engine monitor and packet-out mechanism for dhcp and arp (on-demand)
     - [ ] Coding style alignment across ACA codes
     - [ ] Integration with Alcor
        - [ ] TC report
@@ -93,9 +94,10 @@
          - [X] Scenario 3: Step 1 Create subnet/router and attach subnet with router, Step 2 add routing rule, Step 3 create port 
    - [X] Prototype per-VM multi ports scenarios
 - [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
-   - [ ] Topic I: Rule optimizer for fast lookup
-   - [ ] Topic II: Topology-aware state reconciliation (stretch goal)
-   - [ ] Topic III: Multi-service rule conflict detection and resolution (stretch goal)
+   - [ ] Topic I: Topology-aware policy based route reachability detection and lookup
+         - [X] Phase I: fundamental lookup data structure of consolidated reachability-adjusted routes
+         - [ ] Phase II: (enhancement) lookup path trimming and optimization (stretch goal)
+   - [ ] Topic II: Multi types input policy conflict detection and routes optimization (stretch goal)
 
 ### Alcor Fundamental
 * Alcor DevOps and CI/CD enhancement
