@@ -95,8 +95,8 @@
    - [X] Prototype per-VM multi ports scenarios
 - [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
    - [ ] Topic I: Topology-aware policy based route reachability detection and lookup
-         - [X] Phase I: fundamental lookup data structure of consolidated reachability-adjusted routes
-         - [ ] Phase II: (enhancement) lookup path trimming and optimization (stretch goal)
+       - [X] Phase I: fundamental lookup data structure of consolidated reachability-adjusted routes
+       - [ ] Phase II: (enhancement) lookup path trimming and optimization (stretch goal)
    - [ ] Topic II: Multi types input policy conflict detection and routes optimization (stretch goal)
 
 ### Alcor Fundamental
