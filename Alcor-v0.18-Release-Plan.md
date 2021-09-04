@@ -75,10 +75,11 @@
        - [X] support of normal flow operations (add/mod/del etc.)
        - [X] support of advanced feature of bundling (requires OF1.4 and above)
        - [X] integration with on-demand-engine monitor and packet-out mechanism for dhcp and arp (on-demand)
+    - [ ] Integration with Alcor test pipeline
+       - [X] TC testing
+       - [X] Kolla-ansible testing
+       - [ ] Jenkins testing
     - [ ] Coding style alignment across ACA codes
-    - [ ] Integration with Alcor
-       - [ ] TC report
-       - [ ] Jenkins report
 
 ### New Features Development 
 - [X] Feature E2E Integration
