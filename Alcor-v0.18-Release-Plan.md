@@ -39,8 +39,8 @@
        - [X] [Issue 656: Routing entry concurrent insertion can't be handled by RM](https://github.com/futurewei-cloud/alcor/issues/656) (fixed in [PR 658](https://github.com/futurewei-cloud/alcor/pull/658))
        - [X] [PR 661: Fix gateway port duplicated creation issue](https://github.com/futurewei-cloud/alcor/pull/661)
        - [X] [Issue 662: Fix race condition in subnet deletion API](https://github.com/futurewei-cloud/alcor/issues/662) (fixed in [PR 663]( https://github.com/futurewei-cloud/alcor/pull/663))
-       - [ ] [Issue 666: Ip address allocation not found, 404 error by IP manager](https://github.com/futurewei-cloud/alcor/issues/666) (__Under Test__)
-       - [ ] [Issue 667: 412 Precondition Failed Ip address conflict with exist](https://github.com/futurewei-cloud/alcor/issues/667) (__Under Test__)
+       - [X] [Issue 666: Ip address allocation not found, 404 error by IP manager](https://github.com/futurewei-cloud/alcor/issues/666) (__Under Test__)
+       - [X] [Issue 667: 412 Precondition Failed Ip address conflict with exist](https://github.com/futurewei-cloud/alcor/issues/667) (__Under Test__)
        - [X] [Issue 668: Fix handling of failed compute node in DPM](https://github.com/futurewei-cloud/alcor/issues/668)
        - [X] [Regression Fix: Allow empty routing table when creating router state](https://github.com/futurewei-cloud/alcor/pull/671)
 * On-demand perf profiling with test controller
