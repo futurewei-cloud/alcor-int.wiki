@@ -54,7 +54,7 @@
        - [X] On-demand Query Channel optimization
          - [X] [ACA async gRPC client for unblocking on-demand calls](https://github.com/futurewei-cloud/alcor-control-agent/pull/241)
          - [X] [ACA intelligent thread sleep for pushed GS](https://github.com/futurewei-cloud/alcor-control-agent/pull/241)
-       - [ ] GoalState Push Channel optimization
+       - [X] GoalState Push Channel optimization
          - [X] [NCM gRPC client: gRPC channel/stub pool and keepalive for channels](https://github.com/futurewei-cloud/alcor/pull/637)
          - [X] [Comparing performance for synchronous and asynchronous gRPC servers on ACA](https://github.com/futurewei-cloud/alcor-control-agent/issues/253)
          - [X] [ACA Async gRPC server and thread pool implementation](https://github.com/futurewei-cloud/alcor-control-agent/pull/255)
@@ -63,7 +63,7 @@
          - [X] [Host ip lookup optimization](https://github.com/futurewei-cloud/alcor-control-agent/pull/258)
          - [X] Change from shared completion queue to one completion queue (stretch goal)
        - [X] [Performance report for channel optimization](https://github.com/futurewei-cloud/alcor-perf/pull/7)
-    - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
+    - [X] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * [Alcor Control Agent major refactor for ultimate performance](https://github.com/futurewei-cloud/alcor/issues/639)
     - [X] ACA perf profiling for aca/ovs interaction improvement
        - [X] [perf profiling for new channel mechanism of ovs connection/flows](https://github.com/futurewei-cloud/alcor-perf/pull/8)
