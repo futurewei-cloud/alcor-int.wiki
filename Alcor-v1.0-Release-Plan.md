@@ -31,9 +31,10 @@
        - [ ] Network Configuration Manager with GS reconciliation support (stretch goal)
    - [ ] Performance investigation for new Ignite feature watch list
 - [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
-   - [ ] Topic I: Rule optimizer for fast lookup
-   - [ ] Topic II: Topology-aware state reconciliation (stretch goal)
-   - [ ] Topic III: Multi-service rule conflict detection and resolution (stretch goal)
+   - [ ] Topic I: Topology-aware policy based route reachability detection and lookup
+       - [X] Phase I: fundamental lookup data structure of consolidated reachability-adjusted routes
+       - [ ] Phase II: (enhancement) lookup path trimming and optimization (stretch goal)
+   - [ ] Topic II: Multi types input policy conflict detection and routes optimization (stretch goal)
 - [ ] Alcor Consolidated APIs
    - [ ] Investigate Nova-Neutron APIs workflow
    - [ ] Design new Alcor APIs to simplify VM boot process
@@ -99,3 +100,7 @@
 
 ### Nice to have 
 * [Rest Documents](https://github.com/futurewei-cloud/alcor/pull/177) 
+- [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
+   - [ ] Topic I: Rule optimizer for fast lookup
+   - [ ] Topic II: Topology-aware state reconciliation (stretch goal)
+   - [ ] Topic III: Multi-service rule conflict detection and resolution (stretch goal)
