@@ -5,12 +5,41 @@
 
 > **Release link: TBD**
 
+### New Features Development 
+- [ ] Feature E2E Integration
+   - [ ] Data Plane Manager v3.0
+        - [ ] Support GS 2.0
+        - [ ] Support L2/L3 end-to-end
+        - [ ] Support L3 routing rule update end-to-end
+   - [ ] ACA to support GS 2.0 for routing rule update
+   - [ ] Subnet Manager v2.0 for higher concurrency and throughput
+   - [ ] Route Manager v2.0 for higher concurrency and throughput
+   - [ ] UT enhancement for routing rule update in ACA and DPM
+- [ ] Cloud Messaging Service Design
+   - [X] High-level requirement and challenges
+   - [ ] Client-to-service communication pattern
+   - [X] Service API
+   - [ ] Partitioned and cache service
+   - [ ] In-service messaging
+   - [ ] Service-to-host communication pattern
+   - [ ] Goal state communication
+   - [ ] Light-weighted agent
+   - [ ] Distributed tracing and monitoring
+   - [ ] Goal State reconciliation algorithm
+       - [ ] NCM ground-truth collector design
+       - [ ] NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
+       - [ ] Network Configuration Manager with GS reconciliation support (stretch goal)
+   - [ ] Performance investigation for new Ignite feature watch list
+- [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
+   - [ ] Topic I: Rule optimizer for fast lookup
+   - [ ] Topic II: Topology-aware state reconciliation (stretch goal)
+   - [ ] Topic III: Multi-service rule conflict detection and resolution (stretch goal)
+- [ ] Alcor Consolidated APIs
+   - [ ] Investigate Nova-Neutron APIs workflow
+   - [ ] Design new Alcor APIs to simplify VM boot process
+   - [ ] Write python Nova Alcor client to utilize new APIs
+
 ### Alcor Performance & Scalability
-* [OpenStack Cross-Service Request-Level Profiling](https://github.com/futurewei-cloud/alcor/issues/631)
-    - [ ] Environment Setup
-    - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
-    - [ ] Tool and script development
-        - [ ] OSProfiler to Jaeger trace convertor
 * Run Alcor performance test via Rally
     - [X] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
     - [ ] Routing rule update new scenario E2E
@@ -43,35 +72,15 @@
     - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251) (stretch goal)
        - [ ] evaluation of cpp logic agnostic high performance framework
        - [ ] migration of existing goal-state to flow manipulation to new mechanism
-    - [ ] ACA threading model to support high-concurrency (stretch goal)
-    - [ ] ACA memory footprint investigation and optimization (stretch goal)
-
-### New Features Development 
-- [ ] Feature E2E Integration
-   - [ ] UT enhancement for routing rule update in ACA and DPM
-   - [ ] ACA to support GS 2.0 for routing rule update (stretch goal)
-   - [ ] Data Plane Manager 3.0 to support GS 2.0 and L2/L3 end-to-end (stretch goal)
-- [ ] Cloud Messaging Service Design
-   - [X] High-level requirement and challenges
-   - [ ] Client-to-service communication pattern
-   - [X] Service API
-   - [ ] Partitioned and cache service
-   - [ ] In-service messaging
-   - [ ] Service-to-host communication pattern
-   - [ ] Goal state communication
-   - [ ] Light-weighted agent
-   - [ ] Distributed tracing and monitoring
-   - [ ] Goal State reconciliation algorithm
-       - [ ] NCM ground-truth collector design
-       - [ ] NCM to ACA “watch” (continuous query) feature for ACA to learn GS changes and pull it down
-       - [ ] Network Configuration Manager with GS reconciliation support (stretch goal)
-   - [ ] Performance investigation for new Ignite feature watch list
-- [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
-   - [ ] Topic I: Rule optimizer for fast lookup
-   - [ ] Topic II: Topology-aware state reconciliation (stretch goal)
-   - [ ] Topic III: Multi-service rule conflict detection and resolution (stretch goal)
+    - [ ] ACA threading model to support high-concurrency
+    - [ ] ACA memory footprint investigation and optimization
 
 ### Alcor Fundamental
+* [OpenStack Cross-Service Request-Level Profiling](https://github.com/futurewei-cloud/alcor/issues/631)
+    - [ ] Environment Setup
+    - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
+    - [ ] Tool and script development
+        - [ ] OSProfiler to Jaeger trace convertor
 * Alcor DevOps and CI/CD enhancement
     - [ ] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
 * Alcor autoscaling support
