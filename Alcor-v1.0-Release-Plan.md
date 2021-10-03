@@ -81,6 +81,9 @@
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
     - [ ] Tool and script development
         - [ ] OSProfiler to Jaeger trace convertor
+* Alcor Monitoring by Prometheus and Grafana
+    - [ ] Metrics collector for K8s services, container, and bare metal 
+    - [ ] Set up Prometheus and Grafana
 * Alcor DevOps and CI/CD enhancement
     - [ ] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
 * Alcor autoscaling support
