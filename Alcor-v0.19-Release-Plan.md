@@ -102,7 +102,7 @@
 
 ### Alcor Fundamental
 * Alcor DevOps and CI/CD enhancement
-    - [ ] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
+    - [X] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
     - [X] Alcor busybox pingtest script fix and enhancement to support all existing E2E scenarios. 
     - [X] [Cover Alcor API GW in the busybox ping test](https://github.com/futurewei-cloud/alcor/pull/641)
     - [X] [AWS Jenkins environment hot fix](https://github.com/futurewei-cloud/alcor/pull/674)
