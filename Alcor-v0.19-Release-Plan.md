@@ -21,8 +21,8 @@
         - [X] Pass trace from PM to DPM
     - [ ] Tool and script development
         - [x] [Containerized ACA to replace Neutron-OpenvSwitch-agent container in kolla-ansible](https://github.com/futurewei-cloud/alcor/issues/630)
-        - [X] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632) (__Completed__)
-        - [ ] OSProfiler to Jaeger trace convertor
+        - [X] [Enable OSProfiler for Nova neutron client](https://github.com/futurewei-cloud/alcor/issues/632)
+        - [ ] OSProfiler to Jaeger trace convertor (moved to 12/30)
 * Run Alcor performance test via Rally
     - [X] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
     - [X] Routing rule update new scenario E2E
