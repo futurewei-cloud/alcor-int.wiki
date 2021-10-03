@@ -94,11 +94,7 @@
          - [X] Scenario 2: Step 1 Create subnet/router and attach subnet with router, Step 2 create port, Step 3 add routing rule
          - [X] Scenario 3: Step 1 Create subnet/router and attach subnet with router, Step 2 add routing rule, Step 3 create port 
    - [X] Prototype per-VM multi ports scenarios
-- [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
-   - [ ] Topic I: Topology-aware policy based route reachability detection and lookup
-       - [X] Phase I: fundamental lookup data structure of consolidated reachability-adjusted routes
-       - [ ] Phase II: (enhancement) lookup path trimming and optimization (stretch goal)
-   - [ ] Topic II: Multi types input policy conflict detection and routes optimization (stretch goal)
+
 
 ### Alcor Fundamental
 * Alcor DevOps and CI/CD enhancement
@@ -106,9 +102,6 @@
     - [X] Alcor busybox pingtest script fix and enhancement to support all existing E2E scenarios. 
     - [X] [Cover Alcor API GW in the busybox ping test](https://github.com/futurewei-cloud/alcor/pull/641)
     - [X] [AWS Jenkins environment hot fix](https://github.com/futurewei-cloud/alcor/pull/674)
-* Alcor autoscaling support
-    - [ ] [Enable Horizontal Pod Autoscaler (HPA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/635) (__PR under review!__)
-    - [ ] [Enable Cluster Autoscaler (CA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/636)
 * Fix bugs
     - [X] [VPC mgr: /segments/createDefaultTable API creating default segment table for network takes too long](https://github.com/futurewei-cloud/alcor/issues/626)
 
