@@ -45,7 +45,6 @@
        - [X] [Regression Fix: Allow empty routing table when creating router state](https://github.com/futurewei-cloud/alcor/pull/671)
 * On-demand perf profiling with test controller
     - [X] Latency measurement on on-demand E2E
-    - [ ] On-demand test automation script (stretch goal)
     - [ ] Ignite R/W optimization
        - [ ] NCM to Ignite profiling and latency data collection for both goal state provisioning and on-demand requests
        - [X] [NCM cache write optimization](https://github.com/futurewei-cloud/alcor/pull/659)
