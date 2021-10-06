@@ -79,7 +79,7 @@
    - Optimization techniques
       - [ ] Thin client Java API - async API
       - [ ] Thin client continuous query
-      - [ ] Prefix indexing
+      - [ ] Prefix query (__In process__)
    - [ ] NCM to Ignite profiling and latency data collection for both goal state provisioning and on-demand requests
    - [ ] Batch cache write
 
