@@ -1,18 +1,19 @@
 ## Open-Source Plan for v1.0 Release
-> **Tentative date: 12/30/2021**
+> **Tentative date: 01/31/2021**
 
 > **Release: Alcor v1.0**
 
 > **Release link: TBD**
 
-### New Features Development 
-- [ ] Feature E2E Integration
-   - [ ] Data Plane Manager v3.0
-        - [ ] Support GS 2.0
-        - [ ] Support L2/L3 end-to-end
-        - [ ] Support L3 routing rule update end-to-end
-   - [ ] ACA to support GS 2.0 for routing rule update
+### Feature Development and Component Upgrade
+- [ ] Microservice Development
+   - [ ] Goal State v2 E2E 
+        - [ ] DPM v2.1 to support GS 2.0
+        - [ ] ACA to support GS 2.0 for routing rule update
+        - [ ] DPM to support L2/L3 neighbor, and L3 routing rule update end-to-end
+        - [ ] DPM subnetPortCache optimization
    - [ ] Subnet Manager v2.0 for higher concurrency and throughput
+        - [ ] Upgrade with Alcor Process Chain for parallel processing
    - [ ] Route Manager v2.0 for higher concurrency and throughput
    - [ ] UT enhancement for routing rule update in ACA and DPM
 - [ ] Cloud Messaging Service Design
@@ -35,46 +36,52 @@
        - [X] Phase I: fundamental lookup data structure of consolidated reachability-adjusted routes
        - [ ] Phase II: (enhancement) lookup path trimming and optimization (stretch goal)
    - [ ] Topic II: Multi types input policy conflict detection and routes optimization (stretch goal)
-- [ ] Alcor Consolidated APIs
+- [ ] Alcor Consolidated APIs (stretch goal)
    - [ ] Investigate Nova-Neutron APIs workflow
    - [ ] Design new Alcor APIs to simplify VM boot process
    - [ ] Write python Nova Alcor client to utilize new APIs
 
 ### Alcor Performance & Scalability
-* Run Alcor performance test via Rally
-    - [X] [v0.17 perf test plan](https://github.com/futurewei-cloud/alcor/pull/643)
-    - [ ] Routing rule update new scenario E2E
+* Run Alcor performance test via Rally ([Alcor perf test plan](https://github.com/futurewei-cloud/alcor/blob/master/docs/test/perfTestPlan.adoc))
     - [ ] [Consolidate Rally test script to run all test at once](https://github.com/futurewei-cloud/alcor-perf/pull/6)
-    - [ ] Fix existing Rally test cases and Alcor bugs
-        - [ ] Router-related resource cleanup issue
-       - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647) 
-       - [ ] [Issue 666: Ip address allocation not found, 404 error by IP manager](https://github.com/futurewei-cloud/alcor/issues/666) (__Under Test__)
-       - [ ] [Issue 667: 412 Precondition Failed Ip address conflict with exist](https://github.com/futurewei-cloud/alcor/issues/667) (__Under Test__)
-* On-demand perf profiling with test controller
-    - [ ] Throughput measurement on on-demand E2E
-    - [ ] On-demand test automation script (stretch goal)
-    - [ ] Ignite R/W optimization
-       - [ ] NCM to Ignite profiling and latency data collection for both goal state provisioning and on-demand requests
-       - [X] [NCM cache write optimization](https://github.com/futurewei-cloud/alcor/pull/659)
-       - [ ] Batch cache write
-    - [ ] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
-* [Alcor Control Agent major refactor for ultimate performance](https://github.com/futurewei-cloud/alcor/issues/639)
+    - [ ] [Routing rule update new scenario E2E](https://github.com/futurewei-cloud/alcor/issues/669)
+        - [ ] Subnet-level routing table update (__In progress__)
+        - [ ] Network-level routing table update
+    - [ ] Subnet/VPC API perf test
+    - [ ] Alcor performance bugs
+    - [ ] Rally test script bugs
+* [ACA major refactor](https://github.com/futurewei-cloud/alcor/issues/639) & On-demand workflow perf profiling
+    - [ ] [ACA state computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251) that processes Goal State and orchestrates programming jobs to data plane 
+        - [ ] ACA threading model redesign to support high concurrency
+        - [ ] Implementation and perf test 1 million ports (target: 50+ seconds to 20 seconds)
+        - [ ] evaluation of cpp logic agnostic high performance framework
+        - [ ] migration of existing goal-state to flow manipulation to new mechanism
+    - [ ] Alcor benchmarking framework based on CBench 
+        - [ ] Investigate CBench (a OF controller benchmark) and leverage its packet in/out test mechanism for ACA and on-demand 
+        - [ ] Throughput measurement for on-demand E2E
+        - [ ] Performance measurement for ACA upper layer (GS communication) and medium layer (state programming)
     - [ ] ACA perf profiling for aca/ovs interaction improvement
-       - [X] perf profiling for new channel mechanism of ovs connection/flows
-       - [ ] perf profiling for new channel mechanism of ovsdb connection/records
-    - [X] Flow table installation latency improvement
-    - [ ] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
+        - [X] perf profiling for new channel mechanism of ovs connection/flows
+        - [ ] perf profiling for new channel mechanism of ovsdb connection/records
+        - [ ] ACA memory footprint investigation and optimization
+    - [ ] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252) (stretch goal)
        - [X] lib-fluid library (for connection control) importing and wrapper migration
        - [X] openvswitch library (for flow control) importing and wrapper migration 
        - [X] integration with existing ovs control based on vconn
        - [X] support of normal flow operations (add/mod/del etc.)
        - [ ] support of advanced feature of bundling (requires OF1.4 and above)
     - [ ] Coding style alignment across ACA codes
-    - [ ] [State computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251) (stretch goal)
-       - [ ] evaluation of cpp logic agnostic high performance framework
-       - [ ] migration of existing goal-state to flow manipulation to new mechanism
-    - [ ] ACA threading model to support high-concurrency
-    - [ ] ACA memory footprint investigation and optimization
+    - [ ] On-demand test automation script (stretch goal)
+    - [X] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
+- [ ] Database optimization
+   - [X] Ignite version upgraded to v2.10
+   - [ ] Ignite Control Center (setup in progress)
+   - Optimization techniques
+      - [ ] Thin client Java API - async API
+      - [ ] Thin client continuous query
+      - [ ] Prefix indexing
+   - [ ] NCM to Ignite profiling and latency data collection for both goal state provisioning and on-demand requests
+   - [ ] Batch cache write
 
 ### Alcor Fundamental
 * [OpenStack Cross-Service Request-Level Profiling](https://github.com/futurewei-cloud/alcor/issues/631)
@@ -104,3 +111,8 @@
    - [ ] Topic I: Rule optimizer for fast lookup
    - [ ] Topic II: Topology-aware state reconciliation (stretch goal)
    - [ ] Topic III: Multi-service rule conflict detection and resolution (stretch goal)
+- [ ] Fix existing Rally test cases and Alcor bugs
+   - [ ] Router-related resource cleanup issue
+   - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647) 
+   - [ ] [Issue 666: Ip address allocation not found, 404 error by IP manager](https://github.com/futurewei-cloud/alcor/issues/666) (__Under Test__)
+   - [ ] [Issue 667: 412 Precondition Failed Ip address conflict with exist](https://github.com/futurewei-cloud/alcor/issues/667) (__Under Test__)
