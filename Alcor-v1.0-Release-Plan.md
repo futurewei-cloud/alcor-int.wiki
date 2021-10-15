@@ -101,23 +101,24 @@
     - [X] [VPC mgr: /segments/createDefaultTable API creating default segment table for network takes too long](https://github.com/futurewei-cloud/alcor/issues/626)
 
 ### University Collaboration
-* VPC-based implementation for Message Queue scale path (Min Chen/Luyao)
+* VPC-based implementation for Message Queue scale path (Min Chen/Luyao Luo)
      - 10/13 Status:
         - Min: Submit PR #1 to upgrade GS v1.0 to GS v2.0 by 10/16 (Sat.)
-               Submit PR #2 to add Plusar support to DPM by 10/18 (Monday)
+               Submit PR #2 to add Pulsar support to DPM by 10/18 (Monday)
         - Luyao: Submit PR to ACA repo by 10/17 (Sunday)
      - Target: Start integration test by 10/22 (Wed.)
-* Scalability test framework for 1M nodes regions and 100K ports VPC (Jiawei/Min Chen)
+* Scalability test framework for 1M nodes regions and 100K ports VPC (Jiawei Liu/Hanfeng Zhan/Jing Fan)
      - 10/13 Status:
-        - Jiawei/Feng: Set up Maxinet in 3 nodes following quick setup guide; Hitting a blocking issue of a missing folder "pox"; 
+        - Jiawei/Hanfeng: Set up Maxinet in 3 nodes following quick setup guide; Hitting a blocking issue of a missing folder "pox"; 
      - Target: Prepare a Maxinet demo by next meeting 10/22 (Wed.)        
 * ML-based on-demand programming (Yan Yu/Shuang Liang/Chen Min)
      - 10/13 Status:
-         - Min: Present a draft design based on Recommendation system (VM-VM similarity)
-         - Shuang Liang: Working on a history data modeling based on VM-VM connectivity to cover network neighborhood, routing, security group
-         - Yu Yan: Working on modeling the history data as vectors and recommendation algorithm for GS recommendation
-     - Start a paper presentation starting from next week 10/22 (bi-weekly)
-     - ETA for ETA pending by 10/22
+         - Min: Present a draft design based on online retail recommendation system and leverage VM-VM similarity
+         - Shuang: Working on historical data modeling for VM-VM connectivity that covers network neighborhood, routing, security group
+         - Yu: Working on modeling historical data as vectors and GoalState recommendation algorithm
+     - Target: 
+         - Start a paper presentation starting from next week 10/22 (bi-weekly)
+         - ETA for project ETA: 10/22
     
 ### Nice to have 
 * [Rest Documents](https://github.com/futurewei-cloud/alcor/pull/177) 
