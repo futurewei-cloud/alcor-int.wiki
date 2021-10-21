@@ -106,20 +106,33 @@
         - Min: Submit PR #1 to upgrade GS v1.0 to GS v2.0 by 10/16 (Sat.)
                Submit PR #2 to add Pulsar support to DPM by 10/18 (Monday)
         - Luyao: Submit PR to ACA repo by 10/17 (Sunday)
-     - Target: Start integration test by 10/22 (Wed.)
+        - Target: Start integration test by 10/20 (Wed.)
+     - 10/20 Status:
+        - Min: PR #1 merged/Jenkins passed
+               PR #2 submitted (#695)
+        - Luyao: ACA PR submitted and under review
+          - Integration Test Plan:
+            - Step 1: Use PostMan to test basic API functionality (pub & sub)
+            - Step 2: Basic E2E test cases: port creation/update, routing rule etc.
+            - Step 3: Run Jenkins jobs (ping Liguang & Prasad on Slack)
 * Scalability test framework for 1M nodes regions and 100K ports VPC (Jiawei Liu/Hanfeng Zhan/Jing Fan)
      - 10/13 Status:
         - Jiawei/Hanfeng: Set up Maxinet in 3 nodes following quick setup guide; Hitting a blocking issue of a missing folder "pox"; 
-     - Target: Prepare a Maxinet demo by next meeting 10/22 (Wed.)        
+        - Target: Prepare a Maxinet demo by next meeting 10/21 (Wed.)
+     - 10/20 Status:
+        - Jiawei/Hanfeng: Maxinet Worker node registration failure (working version on Ubuntu 14.02) 
+        - Next Step: Distrinet is good alternative; Try MiniNet to get max # of containers per host; Reimage containers with truncated ACA.
 * ML-based on-demand programming (Yan Yu/Shuang Liang/Chen Min)
      - 10/13 Status:
          - Min: Present a draft design based on online retail recommendation system and leverage VM-VM similarity
          - Shuang: Working on historical data modeling for VM-VM connectivity that covers network neighborhood, routing, security group
          - Yu: Working on modeling historical data as vectors and GoalState recommendation algorithm
-     - Target: 
-         - Start a paper presentation starting from next week 10/22 (bi-weekly)
-         - ETA for project ETA: 10/22
-    
+         - Target: 
+              - Start a paper presentation starting from next week 10/20 (bi-weekly)
+              - ETA for project ETA: 10/20
+     - 10/20 Status:
+         - Yu: Present a paper for online retail recommendation system and its ML algorithm (static catalog + customer purchase history)
+         - Shuang: Discuss one example of public cloud deployment
 ### Nice to have 
 * [Rest Documents](https://github.com/futurewei-cloud/alcor/pull/177) 
 - [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
