@@ -137,7 +137,7 @@
         - Jiawei/Hanfeng: Set up Maxinet in 3 nodes following quick setup guide; Hitting a blocking issue of a missing folder "pox"; 
         - Target: Prepare a Maxinet demo by next meeting 10/21 (Wed.)
      - 10/20 Status:
-        - Jiawei/Hanfeng: Maxinet Worker node registration failure (working version on Ubuntu 14.02) 
+        - Jiawei/Hanfeng: Maxinet Worker node registration failure; Maxinet not well maintained and working only on Ubuntu 14.02 
         - Next Step: Distrinet is good alternative; Try MiniNet to get max # of containers per host; Reimage containers with truncated ACA.
 * ML-based on-demand programming (Yan Yu/Shuang Liang/Chen Min)
      - 10/13 Status:
