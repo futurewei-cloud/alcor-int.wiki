@@ -13,8 +13,8 @@
    - Port API latency cuts down to 200 ms when PRS = 100 and when the database is populated with 100K VPC and 1M Ports
 - ACA + NCM
    - Cut latency for 1 Million OVS rules/flows (local ports + neighbor ports) to single host from ~60 sec to 20 sec (50K ports/second)
-   - NCM on-demand throughput and latency measurement for single host (?)   
-   - NCM on-demand throughput (?) with 10K containerized nodes  
+   - Measure one host ACA on-demand throughput (Initial goal: 100K) and latency (under 100ms)
+   - Measure NCM + with 10K containerized nodes on-demand throughput and latency (pending on single host perf. number)
 - Large VPC provisioning
    - Build a large-scale emulation framework for large VPC up to 1M ports per VPC (MiniNet, MaxiNet, DistriNet)
 
