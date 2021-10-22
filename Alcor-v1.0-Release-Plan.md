@@ -8,13 +8,17 @@
 ### Feature Development and Component Upgrade
 - [ ] Microservice Development
    - [ ] Goal State v2 E2E 
-        - [ ] DPM v2.1 to support GS 2.0
-        - [ ] ACA to support GS 2.0 for routing rule update
+        - [ ] DPM v2.1 to support GS 2.0 (__Upgrade to GS 2.0 done, working on code fix and programming path change__)
+        - [ ] ACA to support GS 2.0 for routing rule update (__Ready for testing__)
         - [ ] DPM to support L2/L3 neighbor, and L3 routing rule update end-to-end
         - [ ] DPM subnetPortCache optimization
-   - [ ] Subnet Manager v2.0 for higher concurrency and throughput
-        - [ ] Upgrade with Alcor Process Chain for parallel processing
-   - [ ] Route Manager v2.0 for higher concurrency and throughput
+   - [ ] Cache/DB schema resign to improve latency for large scale
+        - [X] [Port/IP/VPC cache improvement](https://github.com/futurewei-cloud/alcor/pull/690)
+        - [ ] DPM cache new design and implementation (__design out for discussion__)
+   - [ ] VPC/Subnet/Route Manager v2.0 for higher concurrency and throughput(__VPC RPS improvement from 100 to 500, Subnet RPS from 40 to 300__)
+        - [ ] Upgrade VPC Manager with Alcor Process Chain for parallel processing
+        - [ ] Upgrade Subnet Manager with Alcor Process Chain for parallel processing
+        - [ ] Upgrade Route Manager with Alcor Process Chain for parallel processing
    - [ ] UT enhancement for routing rule update in ACA and DPM
 - [ ] Cloud Messaging Service Design
    - [X] High-level requirement and challenges
