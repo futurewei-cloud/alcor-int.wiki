@@ -21,8 +21,8 @@
 ### Feature Development and Component Upgrade
 - [ ] Microservice Development
    - [ ] Goal State v2 E2E 
-        - [ ] DPM v2.1 to support GS 2.0 (__Upgrade to GS 2.0 done, working on code fix and programming path change__)
-        - [ ] ACA to support GS 2.0 for routing rule update (__Ready for testing__)
+        - [ ] DPM v2.1 to support GS v2 (__Upgrade to GS v2 done, working on code fix and programming path change__)
+        - [ ] ACA to support GS v2 for routing rule update (__Ready for testing__)
         - [ ] DPM to support L2/L3 neighbor, and L3 routing rule update end-to-end
         - [ ] DPM subnetPortCache optimization
    - [ ] Cache/DB schema resign to improve latency for large scale
