@@ -5,6 +5,19 @@
 
 > **Release link: TBD**
 
+### Release Goal
+- E2E performance
+   - VPC API throughput reaches RPS 500
+   - Subnet API throughput reaches RPS 500
+   - Port API throughput reaches RPS 1000 (current RPS = 800)
+   - Port API latency cuts down to 200 ms when PRS = 100 and when the database is populated with 100K VPC and 1M Ports
+- ACA + NCM
+   - Cut latency for 1 Million OVS rules/flows (local ports + neighbor ports) to single host from ~60 sec to 20 sec (50K ports/second)
+   - NCM on-demand throughput and latency measurement for single host (?)   
+   - NCM on-demand throughput (?) with 10K containerized nodes  
+- Large VPC provisioning
+   - Build a large-scale emulation framework for large VPC up to 1M ports per VPC (MiniNet, MaxiNet, DistriNet)
+
 ### Feature Development and Component Upgrade
 - [ ] Microservice Development
    - [ ] Goal State v2 E2E 
