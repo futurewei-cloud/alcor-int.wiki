@@ -69,24 +69,27 @@
     - [ ] Rally test script bugs
 * [ACA major refactor](https://github.com/futurewei-cloud/alcor/issues/639) & On-demand workflow perf profiling
     - [ ] [ACA state computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251) that processes Goal State and orchestrates programming jobs to data plane 
-        - [ ] ACA threading model redesign to support high concurrency
-        - [ ] Implementation and perf test 1 million ports (target: 50+ seconds to 20 seconds)
         - [ ] evaluation of cpp logic agnostic high performance framework
+        - [ ] ACA threading model redesign to support high concurrency
         - [ ] migration of existing goal-state to flow manipulation to new mechanism
+        - [ ] Implementation and perf test 1 million ports (target: 50+ seconds to 20 seconds)
     - [ ] Alcor benchmarking framework based on CBench 
-        - [ ] Investigate CBench (a OF controller benchmark) and leverage its packet in/out test mechanism for ACA and on-demand 
-        - [ ] Throughput measurement for on-demand E2E
+        - [X] Investigate CBench (an OF controller benchmarking tool) and leverage its packet in/out test mechanism for ACA and on-demand 
+        - [ ] Throughput measurement for on-demand ACA standalone (within ACA, local cache + threading model)
+          - [ ] Throughput measurement for ACA current threading model, find bottleneck
+          - [ ] Throughput measurement evaluation and comparison, across upper layer threading pool candidates
+        - [ ] Throughput measurement for on-demand E2E (ACA + NCM)
         - [ ] Performance measurement for ACA upper layer (GS communication) and medium layer (state programming)
     - [ ] ACA perf profiling for aca/ovs interaction improvement
         - [X] perf profiling for new channel mechanism of ovs connection/flows
         - [ ] perf profiling for new channel mechanism of ovsdb connection/records
         - [ ] ACA memory footprint investigation and optimization
-    - [ ] [Driver communication layer that exchanges commands and events with ovs and ovsdb](https://github.com/futurewei-cloud/alcor-control-agent/issues/252) (stretch goal)
+    - [X] [Driver communication layer that exchanges commands and events](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
        - [X] lib-fluid library (for connection control) importing and wrapper migration
        - [X] openvswitch library (for flow control) importing and wrapper migration 
        - [X] integration with existing ovs control based on vconn
        - [X] support of normal flow operations (add/mod/del etc.)
-       - [ ] support of advanced feature of bundling (requires OF1.4 and above)
+       - [X] support of advanced feature of bundling (requires OF1.4 and above)
     - [ ] Coding style alignment across ACA codes
     - [ ] On-demand test automation script (stretch goal)
     - [X] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
