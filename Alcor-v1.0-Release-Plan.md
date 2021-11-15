@@ -75,9 +75,12 @@
         - [ ] Implementation and perf test 1 million ports (target: 50+ seconds to 20 seconds)
     - [ ] Alcor benchmarking framework based on CBench 
         - [X] Investigate CBench (an OF controller benchmarking tool) and leverage its packet in/out test mechanism for ACA and on-demand 
-        - [ ] Throughput measurement for on-demand ACA standalone (within ACA, local cache + threading model)
-          - [ ] Throughput measurement for ACA current threading model, find bottleneck
+        - [X] Throughput measurement for on-demand ACA standalone (within ACA, local cache + threading model)
+          - [X] Throughput measurement for ACA current threading model, find bottleneck
           - [ ] Throughput measurement evaluation and comparison, across upper layer threading pool candidates
+        - [ ] Throughput measurement for on-demand NCM standalone
+          - [ ] Measure grpc round trip latency
+          - [ ] Measure NCM internal latency
         - [ ] Throughput measurement for on-demand E2E (ACA + NCM)
         - [ ] Performance measurement for ACA upper layer (GS communication) and medium layer (state programming)
     - [ ] ACA perf profiling for aca/ovs interaction improvement
