@@ -53,6 +53,15 @@
     - [ ] Subnet/VPC API perf test
     - [ ] Alcor performance bugs
     - [ ] Rally test script bugs
+- [ ] Database optimization
+   - [X] Ignite version upgraded to v2.10
+   - [ ] Ignite Control Center (setup in progress)
+   - Optimization techniques
+      - [ ] Thin client Java API - async API
+      - [ ] Thin client continuous query
+      - [ ] Prefix query (__In process__)
+   - [ ] NCM to Ignite profiling and latency data collection for both goal state provisioning and on-demand requests
+   - [ ] Batch cache write
 * [ACA major refactor](https://github.com/futurewei-cloud/alcor/issues/639) & On-demand workflow perf profiling
     - [ ] [ACA state computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251) that processes Goal State and orchestrates programming jobs to data plane 
         - [ ] evaluation of cpp logic agnostic high performance framework
@@ -82,15 +91,15 @@
     - [ ] Coding style alignment across ACA codes
     - [ ] On-demand test automation script (stretch goal)
     - [X] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
-- [ ] Database optimization
-   - [X] Ignite version upgraded to v2.10
-   - [ ] Ignite Control Center (setup in progress)
-   - Optimization techniques
-      - [ ] Thin client Java API - async API
-      - [ ] Thin client continuous query
-      - [ ] Prefix query (__In process__)
-   - [ ] NCM to Ignite profiling and latency data collection for both goal state provisioning and on-demand requests
-   - [ ] Batch cache write
+* Build a large-scale emulation framework for large VPC up to 1M ports per VPC (MiniNet, MaxiNet, DistriNet)
+    - [ ] MiniNet stress test on single server
+         - [X] Setup a custom tree topology
+         - [ ] Stress test with Ryu controller
+         - [ ] Stress test with Alcor controller
+    - [ ] Distrinet stress test on multiple servers
+         - [ ] Deploy Distrinet on multiple vms
+         - [ ] Deploy Distrinet on multiple servers
+         - [ ] Stress test on a customized tree topology with Alcor controller
 
 ### Alcor Fundamental
 * [OpenStack Cross-Service Request-Level Profiling](https://github.com/futurewei-cloud/alcor/issues/631)
@@ -101,7 +110,7 @@
     - [ ] Tool and script development
         - [ ] OSProfiler to Jaeger trace convertor
 * Alcor DevOps and CI/CD enhancement
-    - [ ] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
+    - [X] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
 * Alcor autoscaling support
     - [ ] [Enable Horizontal Pod Autoscaler (HPA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/635) (__Under Testing!__)
     - [ ] [Enable Cluster Autoscaler (CA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/636)
@@ -141,6 +150,7 @@
      - 10/20 Status:
          - Yu: Present a paper for online retail recommendation system and its ML algorithm (static catalog + customer purchase history)
          - Shuang: Discuss one example of public cloud deployment
+
 ### Nice to have 
 * [Rest Documents](https://github.com/futurewei-cloud/alcor/pull/177) 
 - [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
