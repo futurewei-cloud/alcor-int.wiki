@@ -38,10 +38,6 @@
        - [X] Phase I: fundamental lookup data structure of consolidated reachability-adjusted routes
        - [ ] Phase II: (enhancement) lookup path trimming and optimization (stretch goal)
    - [ ] Topic II: Multi types input policy conflict detection and routes optimization (stretch goal)
-- [ ] Alcor Consolidated APIs (stretch goal)
-   - [ ] Investigate Nova-Neutron APIs workflow
-   - [ ] Design new Alcor APIs to simplify VM boot process
-   - [ ] Write python Nova Alcor client to utilize new APIs
 
 ### Alcor Performance & Scalability
 * Run Alcor performance test via Rally ([Alcor perf test plan](https://github.com/futurewei-cloud/alcor/blob/master/docs/test/perfTestPlan.adoc))
@@ -152,3 +148,7 @@
    - [ ] [Separate Neutron and VPC router scenarios for getSubnetRouteTable](https://github.com/futurewei-cloud/alcor/issues/647) 
    - [ ] [Issue 666: Ip address allocation not found, 404 error by IP manager](https://github.com/futurewei-cloud/alcor/issues/666) (__Under Test__)
    - [ ] [Issue 667: 412 Precondition Failed Ip address conflict with exist](https://github.com/futurewei-cloud/alcor/issues/667) (__Under Test__)
+- [ ] Alcor Consolidated APIs (stretch goal)
+   - [ ] Investigate Nova-Neutron APIs workflow
+   - [ ] Design new Alcor APIs to simplify VM boot process
+   - [ ] Write python Nova Alcor client to utilize new APIs
