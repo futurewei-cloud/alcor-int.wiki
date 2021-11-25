@@ -7,10 +7,10 @@
 
 ### Release Goal
 - E2E performance
-   - VPC API throughput reaches RPS 500
-   - Subnet API throughput reaches RPS 500
-   - Port API throughput reaches RPS 1000 (current RPS = 800)
-   - Port API latency cuts down to 200 ms when PRS = 100 and when the database is populated with 100K VPC and 1M Ports
+   - VPC API throughput reaches RPS 500 | Status: Achieved
+   - Subnet API throughput reaches RPS 500 | Status: Achieved
+   - Port API throughput reaches RPS 1000 (current RPS = 800) | Status: RPS reaches 1300
+   - Port API latency cuts down to 200 ms when PRS = 100 and when the database is populated with 100K VPC and 1M Ports | Status: Reaches 200~250 ms
 - ACA + NCM
    - Cut latency for 1 Million OVS rules/flows (local ports + neighbor ports) to single host from ~60 sec to 20 sec (50K ports/second)
    - Measure one host ACA on-demand throughput (Initial goal: 100K) and latency (under 100ms)
@@ -21,17 +21,22 @@
 ### Feature Development and Component Upgrade
 - [ ] Microservice Development
    - [ ] Goal State v2 E2E 
-        - [ ] DPM v2.1 to support GS v2 (__Upgrade to GS v2 done, working on code fix and programming path change__)
+        - [X] DPM v2.1 to support GS v2
+             - [X] new gRPC clients based on GS v2
+             - [X] new programming path from DPM to NCM 
         - [ ] ACA to support GS v2 for routing rule update (__Ready for testing__)
         - [ ] DPM to support L2/L3 neighbor, and L3 routing rule update end-to-end
-        - [ ] DPM subnetPortCache optimization
    - [ ] Cache/DB schema resign to improve latency for large scale
         - [X] [Port/IP/VPC cache improvement](https://github.com/futurewei-cloud/alcor/pull/690)
         - [ ] DPM cache new design and implementation (__design out for discussion__)
-   - [ ] VPC/Subnet/Route Manager v2.0 for higher concurrency and throughput(__VPC RPS improvement from 100 to 500, Subnet RPS from 40 to 300__)
-        - [ ] Upgrade VPC Manager with Alcor Process Chain for parallel processing
-        - [ ] Upgrade Subnet Manager with Alcor Process Chain for parallel processing
-        - [ ] Upgrade Route Manager with Alcor Process Chain for parallel processing
+            - [ ] DPM subnetPortCache optimization
+   - [X] VPC/Subnet/Route Manager v2.0 for higher concurrency and throughput(__VPC RPS improvement from 100 to 500, Subnet RPS from 40 to 500__)
+        - [X] VPC manager performance improvement
+            - [ ] Upgrade VPC Manager with Alcor Process Chain for parallel processing
+        - [X] Subnet manager performance improvement
+            - [ ] Upgrade Subnet Manager with Alcor Process Chain for parallel processing
+        - [X] Route manager performance improvement
+            - [ ] Upgrade Route Manager with Alcor Process Chain for parallel processing
    - [ ] UT enhancement for routing rule update in ACA and DPM
 - [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
    - [ ] Topic I: Topology-aware policy based route reachability detection and lookup
@@ -91,11 +96,10 @@
 * [OpenStack Cross-Service Request-Level Profiling](https://github.com/futurewei-cloud/alcor/issues/631)
     - [ ] Environment Setup
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
+        - [ ] Jaeger support in DPM
+        - [ ] Jaeger support in ACA
     - [ ] Tool and script development
         - [ ] OSProfiler to Jaeger trace convertor
-* Alcor Monitoring by Prometheus and Grafana
-    - [ ] Metrics collector for K8s services, container, and bare metal 
-    - [ ] Set up Prometheus and Grafana
 * Alcor DevOps and CI/CD enhancement
     - [ ] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
 * Alcor autoscaling support
@@ -152,3 +156,6 @@
    - [ ] Investigate Nova-Neutron APIs workflow
    - [ ] Design new Alcor APIs to simplify VM boot process
    - [ ] Write python Nova Alcor client to utilize new APIs
+* Alcor Monitoring by Prometheus and Grafana
+    - [ ] Metrics collector for K8s services, container, and bare metal 
+    - [ ] Set up Prometheus and Grafana
