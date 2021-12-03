@@ -92,12 +92,12 @@
     - [ ] On-demand test automation script (stretch goal)
     - [X] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * Build a large-scale emulation framework for large VPC up to 1M ports per VPC (MiniNet, MaxiNet, DistriNet)
-    - [ ] MiniNet stress test on single server
+    - [ ] MiniNet v2.0 stress test on single server
          - [X] Setup a custom tree topology
-         - [ ] Stress test with Ryu controller
+         - [X] Stress test with Ryu controller (reaches 1K nodes per server reliably)
          - [ ] Stress test with Alcor controller
     - [ ] Distrinet stress test on multiple servers
-         - [ ] Deploy Distrinet on multiple vms
+         - [X] Deploy Distrinet on multiple vms (deploy one master + 2 worker nodes)
          - [ ] Deploy Distrinet on multiple servers
          - [ ] Stress test on a customized tree topology with Alcor controller
 
