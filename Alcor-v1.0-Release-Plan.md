@@ -11,10 +11,11 @@
    - Subnet API throughput reaches RPS 500 | Status: Achieved
    - Port API throughput reaches RPS 1000 (current RPS = 800) | Status: RPS reaches 1300
    - Port API latency cuts down to 200 ms when PRS = 100 and when the database is populated with 100K VPC and 1M Ports | Status: Reaches 200~250 ms
+   - VM boot throughput | Status: Launch 700 VMs in one time, goal: 1000+ VMs
 - ACA + NCM
    - Performance testing for Hazelcast, Ignite and ETCD
-   - Cut latency for 1 Million OVS rules/flows (local ports + neighbor ports) to single host from ~60 sec to 20 sec (50K ports/second)
-   - Measure one host ACA on-demand throughput (Initial goal: 100K) and latency (under 100ms)
+   - Cut latency for 1 Million OVS rules/flows (local ports + neighbor ports) to single host from ~60 sec to 20 sec (50K ports/second) | Status: 22 seconds
+   - Measure one host ACA on-demand throughput (Initial goal: 100K) and latency (under 100ms) | Status: single-host throughout reaches 300K
    - Measure NCM + with 10K containerized nodes on-demand throughput and latency (pending on single host perf. number)
 - Large VPC provisioning
    - Build a large-scale emulation framework for large VPC up to 1M ports per VPC (MiniNet, MaxiNet, DistriNet)
