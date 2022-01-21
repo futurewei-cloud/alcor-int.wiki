@@ -14,8 +14,8 @@
    - VM boot throughput | Status: Launch 700 VMs in one time, goal: 1000+ VMs
 - ACA + NCM
    - Performance testing for Hazelcast, Ignite and ETCD
-   - Cut latency for 1 Million OVS rules/flows (local ports + neighbor ports) to single host from ~60 sec to 20 sec (50K ports/second) | Status: 22 seconds
-   - Measure one host ACA on-demand throughput (Initial goal: 100K) and latency (under 100ms) | Status: single-host throughout reaches 300K
+   - Cut latency for 1 Million OVS rules/flows (local ports + neighbor ports) to single host from ~60 sec to 20 sec (50K ports/second) | Status: Achieved, 13 seconds
+   - Measure one host ACA on-demand throughput (Initial goal: 100K) and latency (under 100ms) | Status: Achieved, single-host throughout reaches 300K
    - Measure NCM + with 10K containerized nodes on-demand throughput and latency (pending on single host perf. number)
 - Large VPC provisioning
    - Build a large-scale emulation framework for large VPC up to 1M ports per VPC (MiniNet, MaxiNet, DistriNet)
@@ -66,21 +66,22 @@
    - [ ] NCM to Ignite profiling and latency data collection for both goal state provisioning and on-demand requests
    - [ ] Batch cache write
 * [ACA major refactor](https://github.com/futurewei-cloud/alcor/issues/639) & On-demand workflow perf profiling
-    - [ ] [ACA state computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251) that processes Goal State and orchestrates programming jobs to data plane 
-        - [ ] evaluation of cpp logic agnostic high performance framework
-        - [ ] ACA threading model redesign to support high concurrency
-        - [ ] migration of existing goal-state to flow manipulation to new mechanism
-        - [ ] Implementation and perf test 1 million ports (target: 50+ seconds to 20 seconds)
-    - [ ] Alcor benchmarking framework based on CBench 
+    - [X] [ACA state computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251) that processes Goal State and orchestrates programming jobs to data plane 
+        - [X] evaluation of cpp logic agnostic high performance framework
+        - [X] ACA threading model redesign to support high concurrency
+        - [X] migration of existing goal-state to flow manipulation to new mechanism
+        - [X] Implementation and perf test 1 million ports (target: 50+ seconds to 20 seconds)
+    - [X] Alcor benchmarking framework based on CBench 
         - [X] Investigate CBench (an OF controller benchmarking tool) and leverage its packet in/out test mechanism for ACA and on-demand 
         - [X] Throughput measurement for on-demand ACA standalone (within ACA, local cache + threading model)
           - [X] Throughput measurement for ACA current threading model, find bottleneck
-          - [ ] Throughput measurement evaluation and comparison, across upper layer threading pool candidates
+          - [X] Throughput measurement evaluation and comparison, across upper layer threading pool candidates
+        - [X] Performance measurement for ACA upper layer (GS communication) and medium layer (state programming)
+    - [ ] Alcor benchmarking framework based on Dubhe
         - [ ] Throughput measurement for on-demand NCM standalone
-          - [ ] Measure grpc round trip latency
+          - [X] Measure grpc round trip latency
           - [ ] Measure NCM internal latency
         - [ ] Throughput measurement for on-demand E2E (ACA + NCM)
-        - [ ] Performance measurement for ACA upper layer (GS communication) and medium layer (state programming)
     - [ ] ACA perf profiling for aca/ovs interaction improvement
         - [X] perf profiling for new channel mechanism of ovs connection/flows
         - [ ] perf profiling for new channel mechanism of ovsdb connection/records
