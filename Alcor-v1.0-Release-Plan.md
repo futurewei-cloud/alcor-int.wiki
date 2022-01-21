@@ -14,8 +14,8 @@
    - VM boot throughput | Status: Launch 700 VMs in one time, goal: 1000+ VMs
 - ACA + NCM
    - Performance testing for Hazelcast, Ignite and ETCD
-   - Cut latency for 1 Million OVS rules/flows (local ports + neighbor ports) to single host from ~60 sec to 20 sec (50K ports/second) | Status: Achieved, 13 seconds
-   - Measure one host ACA on-demand throughput (Initial goal: 100K) and latency (under 100ms) | Status: Achieved, single-host throughout reaches 300K
+   - Cut latency for 1 Million OVS rules/flows (local ports + neighbor ports) to single host from ~60 sec to 20 sec (50K ports/second) | Status: Achieved, reduced to 13 seconds
+   - Measure one host ACA on-demand throughput (Initial goal: 100K) and latency (under 100ms) | Status: Achieved, single-host throughput reaches 300K
    - Measure NCM + with 10K containerized nodes on-demand throughput and latency (pending on single host perf. number)
 - Large VPC provisioning
    - Build a large-scale emulation framework for large VPC up to 1M ports per VPC (MiniNet, MaxiNet, DistriNet)
