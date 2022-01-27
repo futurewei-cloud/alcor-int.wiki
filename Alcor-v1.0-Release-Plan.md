@@ -11,13 +11,13 @@
    - Subnet API throughput reaches RPS 500 | Status: Achieved
    - Port API throughput reaches RPS 1000 (current RPS = 800) | Status: RPS reaches 1300
    - Port API latency cuts down to 200 ms when PRS = 100 and when the database is populated with 100K VPC and 1M Ports | Status: Reaches 200~250 ms
-   - VM boot throughput | Status: Launch 700 VMs in one time, goal: 1000+ VMs
+   - VM boot throughput | Status: Launch 1500 VMs in one time (success rate = 100%)
 - ACA + NCM
-   - Performance testing for Hazelcast, Ignite and ETCD
+   - Performance testing for Hazelcast, Ignite and ETCD | Status: test report ongoing (ETA: 1/30) 
    - Cut latency for 1 Million OVS rules/flows (local ports + neighbor ports) to single host from ~60 sec to 20 sec (50K ports/second) | Status: Achieved, reduced to 13 seconds
    - Measure one host ACA on-demand throughput (Initial goal: 100K) and latency (under 100ms) | Status: Achieved, single-host throughput reaches 300K
-   - Measure NCM + with 10K containerized nodes on-demand throughput and latency (pending on single host perf. number)
-- Large VPC provisioning
+   - Measure NCM + with stress gRPC clients on-demand throughput and latency | Status: Testing ongoing (ETA: 1/28)
+- Large VPC provisioning | Status: Research ongoing, multiple release
    - Build a large-scale emulation framework for large VPC up to 1M ports per VPC (MiniNet, MaxiNet, DistriNet)
       - MiniNet v2.0 stress test on single server (setup a custom tree topology, stress test with Ryu controller 
       - Setting up Distrinet cluster on multiple servers and build basic test cases.
@@ -28,17 +28,17 @@
         - [X] DPM v2.1 to support GS v2
              - [X] new gRPC clients based on GS v2
              - [X] new programming path from DPM to NCM 
-        - [X] ACA to support GS v2 for routing rule update (?)
-        - [X] DPM to support L2/L3 neighbor, and L3 routing rule update end-to-end (?)
-   - [ ] Cache/DB schema resign to improve latency for large scale
+        - [X] ACA to support GS v2 for routing rule update
+        - [X] DPM to support L2/L3 neighbor, and L3 routing rule update end-to-end
+   - [ ] Cache/DB schema redesign to improve latency for large scale
         - [X] [Port/IP/VPC cache improvement](https://github.com/futurewei-cloud/alcor/pull/690)
-        - [X] DPM cache new design and implementation (?)
-            - [X] DPM subnetPortCache optimization (?)
-   - [X] VPC/Subnet/Route Manager v2.0 for higher concurrency and throughput(__VPC RPS improvement from 100 to 500, Subnet RPS from 40 to 500__)
+        - [X] DPM cache new design and implementation
+           - [ ] Design doc (James/Dahai)
+           - [X] DPM subnetPortCache optimization
+   - [X] VPC/Subnet/Route Manager v2.0 for higher concurrency and throughput
         - [X] VPC manager performance improvement
         - [X] Subnet manager performance improvement
         - [X] Route manager performance improvement
-   - [ ] UT enhancement for routing rule update in ACA and DPM
 - [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
    - [ ] Topic I: Topology-aware policy based route reachability detection and lookup
        - [X] Phase I: fundamental lookup data structure of consolidated reachability-adjusted routes
@@ -47,22 +47,17 @@
 
 ### Alcor Performance & Scalability
 * Run Alcor performance test via Rally ([Alcor perf test plan](https://github.com/futurewei-cloud/alcor/blob/master/docs/test/perfTestPlan.adoc))
-    - [ ] [Consolidate Rally test script to run all test at once](https://github.com/futurewei-cloud/alcor-perf/pull/6) - Pending on Yan
-    - [ ] [Routing rule update new scenario E2E](https://github.com/futurewei-cloud/alcor/issues/669)
-        - [ ] Subnet-level routing table update (__In progress__) 
-        - [ ] Network-level routing table update
-    - [ ] Subnet/VPC API perf test
-    - [ ] Alcor performance bugs
-    - [ ] Rally test script bugs
+    - [ ] [Consolidate Rally test script to run all test at once](https://github.com/futurewei-cloud/alcor-perf/pull/6) - Yan (ETA: 1/30)
+        - [X] Upgrade Rally version
+        - [X] Update Rally scripts to be compatible with new Rally
+    - [X] Subnet/VPC API perf test
+    - [X] Alcor performance bugs (Issue list # - Dahai 2/2)
 - [ ] Database optimization
    - [X] Ignite version upgraded to v2.10
-   - [ ] Ignite Control Center | status: pending on Yan's test
    - Optimization techniques
-      - [ ] Thin client Java API - async API
-      - [ ] Thin client continuous query
-      - [ ] Prefix query (__In process__)
-   - [ ] NCM to Ignite profiling and latency data collection for both goal state provisioning and on-demand requests
-   - [ ] Batch cache write
+      - [X] Prefix query
+   - [ ] NCM to Ignite profiling and latency data collection for both goal state provisioning and on-demand requests (?)
+   - [X] NCM Ignite batch write
 * [ACA major refactor](https://github.com/futurewei-cloud/alcor/issues/639) & On-demand workflow perf profiling
     - [X] [ACA state computation/orchestration layer](https://github.com/futurewei-cloud/alcor-control-agent/issues/251) that processes Goal State and orchestrates programming jobs to data plane 
         - [X] evaluation of cpp logic agnostic high performance framework
@@ -79,19 +74,15 @@
         - [ ] Throughput measurement for on-demand NCM standalone
           - [X] Measure grpc round trip latency
           - [ ] Measure NCM internal latency
-        - [ ] Throughput measurement for on-demand E2E (ACA + NCM)
+        - [ ] Throughput measurement for on-demand E2E (ACA + NCM) (stretch goal)
     - [ ] ACA perf profiling for aca/ovs interaction improvement
         - [X] perf profiling for new channel mechanism of ovs connection/flows
-        - [ ] perf profiling for new channel mechanism of ovsdb connection/records
-        - [ ] ACA memory footprint investigation and optimization
     - [X] [Driver communication layer that exchanges commands and events](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
        - [X] lib-fluid library (for connection control) importing and wrapper migration
        - [X] openvswitch library (for flow control) importing and wrapper migration 
        - [X] integration with existing ovs control based on vconn
        - [X] support of normal flow operations (add/mod/del etc.)
        - [X] support of advanced feature of bundling (requires OF1.4 and above)
-    - [ ] Coding style alignment across ACA codes
-    - [ ] On-demand test automation script (stretch goal)
     - [X] [Fix ACA crash issue when concurrently processing a large number of GoalStates](https://github.com/futurewei-cloud/alcor-control-agent/issues/248)
 * Build a large-scale emulation framework for large VPC up to 1M ports per VPC (MiniNet, MaxiNet, DistriNet)
     - [ ] MiniNet v2.0 stress test on single server
@@ -171,3 +162,26 @@
 * Alcor Monitoring by Prometheus and Grafana
     - [ ] Metrics collector for K8s services, container, and bare metal 
     - [ ] Set up Prometheus and Grafana
+
+### Postpone to Next Release
+- Microservice development
+   - [ ] UT enhancement for routing rule update in ACA and DPM
+- [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
+   - [ ] Topic I: Topology-aware policy based route reachability detection and lookup
+       - [ ] Phase II: (enhancement) lookup path trimming and optimization
+   - [ ] Topic II: Multi types input policy conflict detection and routes optimization
+* Run Alcor performance test via Rally ([Alcor perf test plan](https://github.com/futurewei-cloud/alcor/blob/master/docs/test/perfTestPlan.adoc))
+    - [ ] [Routing rule update new scenario E2E](https://github.com/futurewei-cloud/alcor/issues/669)
+        - [ ] Subnet-level routing table update 
+        - [ ] Network-level routing table update
+- [ ] Database optimization
+   - [X] Ignite version upgraded to v2.10
+   - Optimization techniques
+      - [ ] Thin client Java API - async API
+      - [ ] Thin client continuous query
+* [ACA major refactor](https://github.com/futurewei-cloud/alcor/issues/639) & On-demand workflow perf profiling
+    - [ ] ACA perf profiling for aca/ovs interaction improvement
+        - [ ] perf profiling for new channel mechanism of ovsdb connection/records
+        - [ ] ACA memory footprint investigation and optimization
+    - [ ] Coding style alignment across ACA codes
+    - [ ] On-demand test automation script (stretch goal)
