@@ -21,25 +21,23 @@
    - Build a large-scale emulation framework for large VPC up to 1M ports per VPC (MiniNet, MaxiNet, DistriNet)
       - MiniNet v2.0 stress test on single server (setup a custom tree topology, stress test with Ryu controller 
       - Setting up Distrinet cluster on multiple servers and build basic test cases.
+
 ### Feature Development and Component Upgrade
 - [ ] Microservice Development
-   - [ ] Goal State v2 E2E 
+   - [X] Goal State v2 E2E 
         - [X] DPM v2.1 to support GS v2
              - [X] new gRPC clients based on GS v2
              - [X] new programming path from DPM to NCM 
-        - [ ] ACA to support GS v2 for routing rule update (__Ready for testing__)
-        - [ ] DPM to support L2/L3 neighbor, and L3 routing rule update end-to-end
+        - [X] ACA to support GS v2 for routing rule update (?)
+        - [X] DPM to support L2/L3 neighbor, and L3 routing rule update end-to-end (?)
    - [ ] Cache/DB schema resign to improve latency for large scale
         - [X] [Port/IP/VPC cache improvement](https://github.com/futurewei-cloud/alcor/pull/690)
-        - [ ] DPM cache new design and implementation (__design out for discussion__)
-            - [ ] DPM subnetPortCache optimization
+        - [X] DPM cache new design and implementation (?)
+            - [X] DPM subnetPortCache optimization (?)
    - [X] VPC/Subnet/Route Manager v2.0 for higher concurrency and throughput(__VPC RPS improvement from 100 to 500, Subnet RPS from 40 to 500__)
         - [X] VPC manager performance improvement
-            - [ ] Upgrade VPC Manager with Alcor Process Chain for parallel processing
         - [X] Subnet manager performance improvement
-            - [ ] Upgrade Subnet Manager with Alcor Process Chain for parallel processing
         - [X] Route manager performance improvement
-            - [ ] Upgrade Route Manager with Alcor Process Chain for parallel processing
    - [ ] UT enhancement for routing rule update in ACA and DPM
 - [ ] [Host network configuration optimization](https://github.com/tianyuan129/alcor-control-agent/blob/master/docs/on_demand_cache.adoc) 
    - [ ] Topic I: Topology-aware policy based route reachability detection and lookup
@@ -49,16 +47,16 @@
 
 ### Alcor Performance & Scalability
 * Run Alcor performance test via Rally ([Alcor perf test plan](https://github.com/futurewei-cloud/alcor/blob/master/docs/test/perfTestPlan.adoc))
-    - [ ] [Consolidate Rally test script to run all test at once](https://github.com/futurewei-cloud/alcor-perf/pull/6)
+    - [ ] [Consolidate Rally test script to run all test at once](https://github.com/futurewei-cloud/alcor-perf/pull/6) - Pending on Yan
     - [ ] [Routing rule update new scenario E2E](https://github.com/futurewei-cloud/alcor/issues/669)
-        - [ ] Subnet-level routing table update (__In progress__)
+        - [ ] Subnet-level routing table update (__In progress__) 
         - [ ] Network-level routing table update
     - [ ] Subnet/VPC API perf test
     - [ ] Alcor performance bugs
     - [ ] Rally test script bugs
 - [ ] Database optimization
    - [X] Ignite version upgraded to v2.10
-   - [ ] Ignite Control Center (setup in progress)
+   - [ ] Ignite Control Center | status: pending on Yan's test
    - Optimization techniques
       - [ ] Thin client Java API - async API
       - [ ] Thin client continuous query
@@ -109,13 +107,13 @@
 * [OpenStack Cross-Service Request-Level Profiling](https://github.com/futurewei-cloud/alcor/issues/631)
     - [ ] Environment Setup
     - [ ] [Use Jaeger's openstracing features in Alcor](https://github.com/futurewei-cloud/alcor/issues/633)
-        - [ ] Jaeger support in DPM
-        - [ ] Jaeger support in ACA
-    - [ ] Tool and script development
+        - [ ] Jaeger support in DPM (PR under review)
+        - [ ] Jaeger support in ACA (PR under review)
+    - [ ] Tool and script development - move to next release
         - [ ] OSProfiler to Jaeger trace convertor
 * Alcor DevOps and CI/CD enhancement
     - [X] [Support ACA build and deployment in Jenkins pipeline](https://github.com/futurewei-cloud/alcor/issues/615)
-* Alcor autoscaling support
+* Alcor autoscaling support | status: pending on Yan's test, move to next release 
     - [ ] [Enable Horizontal Pod Autoscaler (HPA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/635) (__Under Testing!__)
     - [ ] [Enable Cluster Autoscaler (CA) for Alcor deployment](https://github.com/futurewei-cloud/alcor/issues/636)
 * Fix bugs
