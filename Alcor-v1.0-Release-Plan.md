@@ -71,11 +71,11 @@
           - [X] Throughput measurement evaluation and comparison, across upper layer threading pool candidates
         - [X] Performance measurement for ACA upper layer (GS communication) and medium layer (state programming)
     - [ ] Alcor benchmarking framework based on Dubhe
-        - [ ] Throughput measurement for on-demand NCM standalone
+        - [X] Throughput measurement for on-demand NCM standalone
           - [X] Measure grpc round trip latency
-          - [ ] Measure NCM internal latency
+          - [X] Measure NCM internal latency
         - [ ] Throughput measurement for on-demand E2E (ACA + NCM) (stretch goal)
-    - [ ] ACA perf profiling for aca/ovs interaction improvement
+    - [X] ACA perf profiling for aca/ovs interaction improvement
         - [X] perf profiling for new channel mechanism of ovs connection/flows
     - [X] [Driver communication layer that exchanges commands and events](https://github.com/futurewei-cloud/alcor-control-agent/issues/252)
        - [X] lib-fluid library (for connection control) importing and wrapper migration
